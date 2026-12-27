@@ -1,0 +1,422 @@
+{
+  "schema_version": "1.0",
+  "region": "CA",
+  "currency": "CAD",
+  "last_updated_iso": "2026-12-27T11:00:00Z",
+  "last_updated_label": "Dec 27, 2026",
+  "source_mode": "verified_seed",
+  "products": [
+    {
+      "id": "bissell-little-green",
+      "name": "BISSELL Little Green Portable Carpet & Upholstery Cleaner",
+      "brand": "BISSELL",
+      "category": "Cleaning & Reset",
+      "price": 129.98,
+      "priceNote": "Typical CA price",
+      "trendScore": 98,
+      "interestDelta": 142,
+      "whyTrending": "Post-holiday spill resets & winter boot salt stains driving #1 cleaning searches.",
+      "stores": [
+        {
+          "name": "Walmart.ca",
+          "url": "https://www.walmart.ca/en/c/kp/bissell-little-green"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=BISSELL+Little+Green+Portable+Carpet+Cleaner"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=bissell+little+green"
+        },
+        {
+          "name": "Best Buy CA",
+          "url": "https://www.bestbuy.ca/en-ca/search?search=bissell+little+green"
+        }
+      ]
+    },
+    {
+      "id": "ninja-crispi-fn100cwh",
+      "name": "Ninja Crispi Portable Cooking System (FN100CWH)",
+      "brand": "Ninja",
+      "category": "Kitchen",
+      "price": 139.98,
+      "priceNote": "Boxing Week price",
+      "trendScore": 96,
+      "interestDelta": 128,
+      "whyTrending": "Compact glass-container air frying saves counter space in condos and apartments.",
+      "stores": [
+        {
+          "name": "Walmart.ca",
+          "url": "https://www.walmart.ca/en/browse/appliances/small-appliances/fryers/air-fryers/10018_21074_32669_6000198293789?facet=brand%3ANinja"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Ninja+Crispi+FN100CWH"
+        },
+        {
+          "name": "Best Buy CA",
+          "url": "https://www.bestbuy.ca/en-ca/shop/kitchen-air-fryers-for-roasting"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=ninja+air+fryer"
+        }
+      ]
+    },
+    {
+      "id": "vileda-easywring-rinseclean",
+      "name": "Vileda EasyWring RinseClean Spin Mop System",
+      "brand": "Vileda",
+      "category": "Cleaning & Reset",
+      "price": 49.97,
+      "priceNote": "Rollback from $69.97",
+      "trendScore": 94,
+      "interestDelta": 114,
+      "whyTrending": "Separate clean-and-dirty water tank system going viral for winter slush cleanups.",
+      "stores": [
+        {
+          "name": "Walmart.ca",
+          "url": "https://www.walmart.ca/en/c/kp/vileda-spin-mop"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=vileda+easywring+rinseclean"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Vileda+EasyWring+RinseClean+Spin+Mop"
+        }
+      ]
+    },
+    {
+      "id": "ecobee-smart-enhanced",
+      "name": "ecobee Smart Thermostat Enhanced",
+      "brand": "ecobee",
+      "category": "Smart Home",
+      "price": 209.99,
+      "priceNote": "ENERGY STAR certified",
+      "trendScore": 92,
+      "interestDelta": 96,
+      "whyTrending": "Canadian homeowners cutting peak winter heating bills with smart scheduling.",
+      "stores": [
+        {
+          "name": "Home Depot CA",
+          "url": "https://www.homedepot.ca/en/home/categories/appliances/heating-cooling-and-air-quality/thermostats/f/ecobee/ubq-l7v"
+        },
+        {
+          "name": "Best Buy CA",
+          "url": "https://www.bestbuy.ca/en-ca/search?search=ecobee+smart+thermostat"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=ecobee+Smart+Thermostat+Enhanced"
+        },
+        {
+          "name": "Costco.ca",
+          "url": "https://www.costco.ca/CatalogSearch?dept=All&keyword=ecobee"
+        }
+      ]
+    },
+    {
+      "id": "levoit-classic-160",
+      "name": "Levoit Classic 160 Top-Fill Humidifier (2.5L)",
+      "brand": "Levoit",
+      "category": "Cozy Living",
+      "price": 44.99,
+      "priceNote": "On sale from $59.99",
+      "trendScore": 90,
+      "interestDelta": 109,
+      "whyTrending": "Top-fill cool mist relief as dry furnace air peaks across Canadian provinces.",
+      "stores": [
+        {
+          "name": "Walmart.ca",
+          "url": "https://www.walmart.ca/en/c/brand/levoit"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Levoit+Classic+160+humidifier"
+        },
+        {
+          "name": "Best Buy CA",
+          "url": "https://www.bestbuy.ca/en-ca/shop/appliances/levoit-air-purifier"
+        }
+      ]
+    },
+    {
+      "id": "pink-stuff-paste",
+      "name": "The Pink Stuff Miracle Cleaning Paste",
+      "brand": "Star Drops",
+      "category": "Cleaning & Reset",
+      "price": 8.98,
+      "priceNote": "Under $10 staple",
+      "trendScore": 89,
+      "interestDelta": 88,
+      "whyTrending": "Repeat #CleanTok favourite for stovetops, baked-on sheet pans, and grout.",
+      "stores": [
+        {
+          "name": "Walmart.ca",
+          "url": "https://www.walmart.ca/en/ip/Bar-Keepers-Friend-26-oz-Soft-Cleanser/6000196001924"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=The+Pink+Stuff+Miracle+Cleaning+Paste"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=the+pink+stuff"
+        },
+        {
+          "name": "Well.ca",
+          "url": "https://well.ca/searchresult.html?keyword=pink+stuff"
+        }
+      ]
+    },
+    {
+      "id": "ikea-nissafors",
+      "name": "NISSAFORS Rolling Utility Cart",
+      "brand": "IKEA",
+      "category": "Organization",
+      "price": 29.99,
+      "priceNote": "Regular IKEA CA price",
+      "trendScore": 87,
+      "interestDelta": 74,
+      "whyTrending": "Small-space steel cart trending for coffee stations, pantries, and craft nooks.",
+      "stores": [
+        {
+          "name": "IKEA Canada",
+          "url": "https://www.ikea.com/ca/en/p/nissafors-utility-cart-black-20399777/"
+        }
+      ]
+    },
+    {
+      "id": "moss-creek-dryer-balls",
+      "name": "Pure Wool Dryer Balls in Natural Grey (3-Pack)",
+      "brand": "Moss Creek Wool Works",
+      "category": "Laundry",
+      "price": 19.99,
+      "priceNote": "Handmade in Canada",
+      "trendScore": 85,
+      "interestDelta": 69,
+      "whyTrending": "Low-waste dryer sheet swap that cuts drying time and winter static.",
+      "stores": [
+        {
+          "name": "Well.ca",
+          "url": "https://well.ca/products/moss-creek-wool-works-wool-dryer_106587.html"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Moss+Creek+Wool+Dryer+Balls"
+        }
+      ]
+    },
+    {
+      "id": "tp-link-tapo-plug-4pk",
+      "name": "TP-Link Tapo Mini Smart Wi-Fi Plug (4-Pack)",
+      "brand": "TP-Link",
+      "category": "Smart Home",
+      "price": 34.99,
+      "priceNote": "Under $9 per plug",
+      "trendScore": 84,
+      "interestDelta": 81,
+      "whyTrending": "Easy automation for holiday lights, floor lamps, and winter space-saving routines.",
+      "stores": [
+        {
+          "name": "Best Buy CA",
+          "url": "https://www.bestbuy.ca/en-ca/product/smart-plug-mini-by-tp-link-smart-home-wifi-outlet-works-with-alexa-echo-and-google-home-no-hub-required-remote-control-2-4ghz-wifi-required-15-amp-ul-certified-2-pack/19363326"
+        },
+        {
+          "name": "Home Depot CA",
+          "url": "https://www.homedepot.ca/product/tp-link-kasa-smart-wi-fi-plug-lite-3-pack-white/1001650045"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=TP-Link+Tapo+Mini+Smart+Plug+4+pack"
+        }
+      ]
+    },
+    {
+      "id": "bar-keepers-friend-soft",
+      "name": "Bar Keepers Friend Soft Cleanser (26 oz)",
+      "brand": "Bar Keepers Friend",
+      "category": "Cleaning & Reset",
+      "price": 6.98,
+      "priceNote": "Everyday value",
+      "trendScore": 83,
+      "interestDelta": 65,
+      "whyTrending": "Squeeze-bottle favourite for stainless sinks, cookware, and hard-water rings.",
+      "stores": [
+        {
+          "name": "Walmart.ca",
+          "url": "https://www.walmart.ca/en/ip/Bar-Keepers-Friend-26-oz-Soft-Cleanser/6000196001924"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Bar+Keepers+Friend+Soft+Cleanser"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=bar+keepers+friend"
+        }
+      ]
+    },
+    {
+      "id": "nespresso-vertuo-next",
+      "name": "Nespresso Vertuo Next Deluxe Bundle",
+      "brand": "De'Longhi / Nespresso",
+      "category": "Kitchen",
+      "price": 99.99,
+      "priceNote": "Costco $30 off deal",
+      "trendScore": 82,
+      "interestDelta": 93,
+      "whyTrending": "Home café upgrade surging as shoppers brew lattes instead of daily takeout.",
+      "stores": [
+        {
+          "name": "Costco.ca",
+          "url": "https://www.costco.ca/coffee-espresso-makers.html"
+        },
+        {
+          "name": "Walmart.ca",
+          "url": "https://www.walmart.ca/en/browse/appliances/small-appliances/coffee-espresso-tea/coffee-makers/10018_21074_6000198663483_6000209085672"
+        },
+        {
+          "name": "Best Buy CA",
+          "url": "https://www.bestbuy.ca/en-ca/search?search=nespresso+vertuo+next"
+        }
+      ]
+    },
+    {
+      "id": "ikea-raskog-cart",
+      "name": "RÅSKOG Compact Utility Cart (Lockable Casters)",
+      "brand": "IKEA",
+      "category": "Organization",
+      "price": 29.99,
+      "priceNote": "Refreshed compact size",
+      "trendScore": 80,
+      "interestDelta": 58,
+      "whyTrending": "Popular rolling organizer for entryways, bathroom resets, and home desks.",
+      "stores": [
+        {
+          "name": "IKEA Canada",
+          "url": "https://www.ikea.com/ca/en/p/raskog-utility-cart-white-00586789/"
+        }
+      ]
+    },
+    {
+      "id": "tru-earth-eco-strips",
+      "name": "Tru Earth Laundry Detergent Eco-Strips (64 Loads)",
+      "brand": "Tru Earth",
+      "category": "Laundry",
+      "price": 28.16,
+      "priceNote": "~$0.44/load at Well.ca",
+      "trendScore": 79,
+      "interestDelta": 62,
+      "whyTrending": "Plastic-free, space-saving Canadian detergent strips trending for condo laundry.",
+      "stores": [
+        {
+          "name": "Well.ca",
+          "url": "https://well.ca/searchresult.html?keyword=tru+earth+laundry+strips"
+        },
+        {
+          "name": "Walmart.ca",
+          "url": "https://www.walmart.ca/en/ip/Smart-Strips-Laundry-Detergent-Strips-100-Loads-FRESH-BREEZE-Hypoallergenic-Eco-Friendly-Plastic-Free-Compostable-Sheets-Ultra-Concentrated-Sensitive/70YNVLG5TVJ4"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Tru+Earth+Laundry+Detergent+Eco-Strips"
+        }
+      ]
+    },
+    {
+      "id": "govee-uplighter-lamp",
+      "name": "Govee Uplighter Smart Floor Lamp (Matter)",
+      "brand": "Govee",
+      "category": "Smart Home",
+      "price": 169.99,
+      "priceNote": "Down from $199.99",
+      "trendScore": 77,
+      "interestDelta": 79,
+      "whyTrending": "Tri-zone ripple wall lighting brightening short December evenings indoors.",
+      "stores": [
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Govee+Uplighter+Floor+Lamp"
+        },
+        {
+          "name": "Best Buy CA",
+          "url": "https://www.bestbuy.ca/en-ca/search?search=govee+floor+lamp"
+        },
+        {
+          "name": "Govee CA",
+          "url": "https://ca.govee.com/products/govee-uplighter-floor-lamp"
+        }
+      ]
+    },
+    {
+      "id": "sunbeam-heated-blanket",
+      "name": "Sunbeam Connected Heated Blanket (Queen)",
+      "brand": "Sunbeam",
+      "category": "Cozy Living",
+      "price": 119.97,
+      "priceNote": "Voice & app control",
+      "trendScore": 76,
+      "interestDelta": 84,
+      "whyTrending": "Cozy winter essential for warming beds fast before turning the thermostat down.",
+      "stores": [
+        {
+          "name": "Walmart.ca",
+          "url": "https://www.walmart.ca/en/browse/home/bedding-bedding-sets/blankets-throws/electric-blankets/10006_20065_6000199762805_6000199762815"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=sunbeam+heated+blanket"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Sunbeam+Connected+Heated+Blanket"
+        }
+      ]
+    },
+    {
+      "id": "dyson-v8-cyclone",
+      "name": "Dyson V8 Cyclone Cordless Stick Vacuum",
+      "brand": "Dyson",
+      "category": "Cleaning & Reset",
+      "price": 349.99,
+      "priceNote": "Costco $200 off deal",
+      "trendScore": 75,
+      "interestDelta": 102,
+      "whyTrending": "Deep post-holiday markdown making cordless pet-hair cleanup more accessible.",
+      "stores": [
+        {
+          "name": "Costco.ca",
+          "url": "https://www.costco.ca/handheld-stick-vacuums.html?refine=%7C%7CBrand_attr-Dyson"
+        },
+        {
+          "name": "Best Buy CA",
+          "url": "https://www.bestbuy.ca/en-ca/search?search=dyson+v8+cordless"
+        },
+        {
+          "name": "Walmart.ca",
+          "url": "https://www.walmart.ca/en/search?q=dyson+v8"
+        }
+      ]
+    }
+  ],
+  "featured": {
+    "product_id": "ecobee-smart-enhanced",
+    "badge": "Sponsored / Featured Pick",
+    "headline": "ecobee Smart Thermostat Enhanced",
+    "brand": "ecobee",
+    "category": "Smart Home",
+    "price": 209.99,
+    "priceNote": "ENERGY STAR certified • Winter energy saver",
+    "whyFeatured": "Cut peak Canadian winter heating bills with automatic occupancy sensing and app scheduling — compatible with most HVAC systems.",
+    "ctaLabel": "Shop at Home Depot CA",
+    "ctaUrl": "https://www.homedepot.ca/en/home/categories/appliances/heating-cooling-and-air-quality/thermostats/f/ecobee/ubq-l7v",
+    "secondaryStore": {
+      "name": "Amazon.ca",
+      "url": "https://www.amazon.ca/s?k=ecobee+Smart+Thermostat+Enhanced"
+    }
+  }
+}
