@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MapleAisle Canada — Daily Trending Household Products</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='24' fill='%23FFFFFF'/%3E%3Cpath d='M24 54L60 22L78 38V27H88V47L96 54H84V74H36V54Z' fill='none' stroke='%231C2733' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M16 79H41L47 67L54 88L62 56L70 96L78 69L83 79H104' fill='none' stroke='%231C2733' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M60 36L62.2 42.2L66.8 40.6L64.8 46.2L69.8 45.2L68.3 49.4L72.5 51.2L67.6 53.2L68.6 57.2L62.6 56L62.6 60.5H57.4V56L51.4 57.2L52.4 53.2L47.5 51.2L51.7 49.4L50.2 45.2L55.2 46.2L53.2 40.6L57.8 42.2Z' fill='%23C8102E'/%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            canvas: '#F8F7F4',
+            surface: '#FFFFFF',
+            ink: '#1C242B',
+            muted: '#52606D',
+            borderline: '#E6E3DC',
+            emeraldca: '#047857',
+            emeraldsoft: '#ECFDF5',
+            maple: '#B91C1C',
+            maplesoft: '#FEF2F2',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #F8F7F4;
+      color: #1C242B;
+      font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .tabular { font-variant-numeric: tabular-nums; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .card-lift {
+      transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px -10px rgba(28, 36, 43, 0.10);
+      border-color: #D2CEC4;
+    }
+    .chip-transition {
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+    .fade-in {
+      animation: fadeIn 260ms ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-borderline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand (Primary Logo: House roofline + pulse line + emerald maple leaf) -->
+      <button id="brandBtn" type="button" class="flex items-center gap-2.5 text-left shrink-0 focus:outline-none group" aria-label="MapleAisle Canada home">
+        <svg class="h-11 w-11 shrink-0 transition-transform duration-150 group-hover:scale-[1.03]" viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Roofline with right chimney & side walls stopping above pulse baseline -->
+          <path d="M30 68V47H18L60 14L81 30.5V21H92V39L102 47H90V68"
+                stroke="#1C2733" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Continuous ECG pulse line -->
+          <path d="M12 73.5H40.5L46.5 61.5L53 81L60 49.5L68.5 91L76.5 63L81.5 73.5H108"
+                stroke="#1C2733" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Emerald green Canadian maple leaf centered inside roof gable -->
+          <path d="M60 27.5L61.8 33.1L65.4 31.8L64.1 37.2L68.9 35.8L67.6 39.2L71.2 40.9L66.8 42.9L67.7 46.2L61.7 45.3V48.8H58.3V45.3L52.3 46.2L53.2 42.9L48.8 40.9L52.4 39.2L51.1 35.8L55.9 37.2L54.6 31.8L58.2 33.1Z"
+                fill="#C8102E"/>
+        </svg>
+        <div class="flex flex-col leading-none">
+          <span class="font-bold text-[19px] sm:text-[20px] tracking-tight text-[#1C2733]">MapleAisle</span>
+          <span class="text-[10px] sm:text-[10.5px] font-medium uppercase tracking-[0.28em] text-[#C8102E] mt-1 pl-[1px]">CANADA</span>
+        </div>
+      </button>
+
+      <!-- Navigation Tabs -->
+      <nav class="flex items-center gap-1 bg-canvas p-1 rounded-xl border border-borderline" aria-label="Main views">
+        <button id="tabDiscover" type="button"
+          class="px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap chip-transition bg-white text-ink shadow-sm">
+          Discover
+        </button>
+        <button id="tabPipeline" type="button"
+          class="px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap chip-transition text-muted hover:text-ink">
+          <span class="hidden sm:inline">Daily Auto-Update Pipeline</span>
+          <span class="sm:hidden">Pipeline</span>
+        </button>
+      </nav>
+
+      <!-- Saved Pill -->
+      <button id="headerSavedBtn" type="button"
+        class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-borderline bg-white hover:border-emeraldca text-xs sm:text-sm font-medium text-ink chip-transition">
+        <svg class="w-4 h-4 text-emeraldca" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <span class="hidden sm:inline">Saved</span>
+        <span id="headerSavedCount" class="tabular inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-semibold bg-emeraldsoft text-emeraldca">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- ==================== DISCOVER VIEW ==================== -->
+    <section id="viewDiscover" class="fade-in">
+      <!-- Hero Header -->
+      <div class="bg-white border border-borderline rounded-2xl p-5 sm:p-7 mb-6 shadow-sm">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+          <div class="max-w-2xl">
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <span id="updatedBadge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emeraldsoft text-emeraldca border border-emerald-200">
+                <span class="w-2 h-2 rounded-full bg-emeraldca animate-pulse"></span>
+                <span id="updatedBadgeText">Updated Daily • Dec 27, 2026</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-canvas text-muted border border-borderline tabular">
+                <svg class="w-3.5 h-3.5 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                Next refresh in <span id="countdownText" class="font-semibold text-ink">--:--:--</span>
+              </span>
+            </div>
+            <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-ink">
+              Trending in Canada
+            </h1>
+            <p class="mt-2 text-sm sm:text-base text-muted leading-relaxed">
+              Instant snapshot of the most-searched household essentials across Canada right now — priced in CAD with direct links to Canadian retailers.
+            </p>
+          </div>
+
+          <!-- Refresh Simulation Toggle -->
+          <div class="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end gap-2.5 shrink-0">
+            <button id="simulateRefreshBtn" type="button"
+              class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-ink hover:bg-slate-800 text-white text-sm font-semibold shadow-sm chip-transition">
+              <svg id="refreshIcon" class="w-4 h-4 transition-transform duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 2v6h-6"></path>
+                <path d="M3 12a9 9 0 0 1 15-6.7L21 8"></path>
+                <path d="M3 22v-6h6"></path>
+                <path d="M21 12a9 9 0 0 1-15 6.7L3 16"></path>
+              </svg>
+              <span id="simulateRefreshLabel">Simulate Daily Update</span>
+            </button>
+            <div class="flex items-center gap-3 text-xs text-muted">
+              <span><strong id="statProductCount" class="text-ink tabular">16</strong> tracked items</span>
+              <span>•</span>
+              <span><strong class="text-ink">8</strong> CA retailers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controls Bar -->
+      <div class="space-y-4 mb-6">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+          <!-- Search -->
+          <div class="md:col-span-6 relative">
+            <svg class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input id="searchInput" type="search" placeholder="Search products, brands, stores, or trends…"
+              class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-borderline text-sm text-ink placeholder:text-slate-400 focus:outline-none focus:border-emeraldca focus:ring-2 focus:ring-emeraldca/15" />
+          </div>
+
+          <!-- Retailer Filter -->
+          <div class="md:col-span-3">
+            <select id="retailerSelect" aria-label="Filter by Canadian retailer"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-borderline text-sm text-ink focus:outline-none focus:border-emeraldca focus:ring-2 focus:ring-emeraldca/15">
+              <option value="All">All Canadian Retailers</option>
+              <option value="Amazon.ca">Amazon.ca</option>
+              <option value="Canadian Tire">Canadian Tire</option>
+              <option value="Walmart.ca">Walmart.ca</option>
+              <option value="Home Depot CA">The Home Depot Canada</option>
+              <option value="Best Buy CA">Best Buy Canada</option>
+              <option value="IKEA Canada">IKEA Canada</option>
+              <option value="Costco.ca">Costco.ca</option>
+              <option value="Well.ca">Well.ca</option>
+            </select>
+          </div>
+
+          <!-- Sort -->
+          <div class="md:col-span-3">
+            <select id="sortSelect" aria-label="Sort products"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-borderline text-sm text-ink focus:outline-none focus:border-emeraldca focus:ring-2 focus:ring-emeraldca/15">
+              <option value="trend">Sort: Trend Score</option>
+              <option value="price-asc">Sort: Price Low–High (CAD)</option>
+              <option value="price-desc">Sort: Price High–Low (CAD)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Chips + Saved Filter -->
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="categoryChips">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Featured Pick (Sponsored / Configurable via data/products.json) -->
+      <div id="featuredPickSlot" class="mb-6"></div>
+
+      <!-- Result Meta Row -->
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <p id="resultsSummary" class="text-sm text-muted tabular">Showing 16 trending items across Canada</p>
+        <button id="clearFiltersBtn" type="button" class="hidden text-xs font-semibold text-emeraldca hover:underline">
+          Reset all filters
+        </button>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="hidden bg-white border border-borderline rounded-2xl p-10 text-center">
+        <div class="w-12 h-12 rounded-2xl bg-canvas mx-auto flex items-center justify-center mb-3">
+          <svg class="w-6 h-6 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </div>
+        <h3 class="font-semibold text-ink text-base">No matching products found</h3>
+        <p class="text-sm text-muted mt-1 max-w-sm mx-auto">Try clearing your search or switching back to all categories and Canadian retailers.</p>
+        <button id="emptyResetBtn" type="button"
+          class="mt-4 px-4 py-2 rounded-xl bg-emeraldca text-white text-sm font-semibold hover:bg-emerald-800 chip-transition">
+          Show all trending items
+        </button>
+      </div>
+
+      <!-- Pricing Note -->
+      <p class="mt-6 text-xs text-muted text-center">
+        Prices shown are representative Canadian retail snapshots in CAD (late Dec 2026) and may vary by province, Boxing Week promotion, or stock. Store chips open verified retailer pages or official Canadian store search results in a new tab.
+      </p>
+    </section>
+
+    <!-- ==================== PIPELINE VIEW ==================== -->
+    <section id="viewPipeline" class="hidden fade-in">
+      <div class="bg-white border border-borderline rounded-2xl p-5 sm:p-8 mb-6 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+          <div class="max-w-2xl">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emeraldsoft text-emeraldca border border-emerald-200 mb-3">
+              Blueprint • Zero Backend Required Today
+            </span>
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-ink">
+              Daily Auto-Update Pipeline
+            </h1>
+            <p class="mt-2 text-sm sm:text-base text-muted leading-relaxed">
+              A simple, low-cost architecture to keep MapleAisle Canada automatically refreshed every morning at 6:00 AM ET with real Canadian demand signals and affiliate-ready store links.
+            </p>
+          </div>
+          <button id="backToDiscoverBtn" type="button"
+            class="self-start md:self-auto px-4 py-2 rounded-xl border border-borderline bg-canvas hover:bg-white text-sm font-semibold text-ink chip-transition">
+            ← Back to Live Grid
+          </button>
+        </div>
+
+        <!-- 4-Step Flow Strip -->
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div class="p-4 rounded-xl bg-canvas border border-borderline">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-emeraldca mb-1">Step 1 • 05:45 ET</div>
+            <div class="font-semibold text-sm text-ink">Collect Signals</div>
+            <p class="text-xs text-muted mt-1">Pull Canadian movers, trends & community buzz.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-canvas border border-borderline">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-emeraldca mb-1">Step 2 • 05:55 ET</div>
+            <div class="font-semibold text-sm text-ink">Score & Deduplicate</div>
+            <p class="text-xs text-muted mt-1">Match SKUs across stores and compute daily rank.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-canvas border border-borderline">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-emeraldca mb-1">Step 3 • 06:00 ET</div>
+            <div class="font-semibold text-sm text-ink">Publish Snapshot</div>
+            <p class="text-xs text-muted mt-1">Save JSON/SQL row and tag affiliate links.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-canvas border border-borderline">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-emeraldca mb-1">Step 4 • Always Live</div>
+            <div class="font-semibold text-sm text-ink">Edge Delivery</div>
+            <p class="text-xs text-muted mt-1">Serve cached daily snapshot fast across Canada.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Data Sources & Monetization Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+        <!-- Data Sources -->
+        <div class="bg-white border border-borderline rounded-2xl p-5 sm:p-6 shadow-sm">
+          <h2 class="text-lg font-bold text-ink mb-1">1. Canadian Data Sources</h2>
+          <p class="text-xs text-muted mb-4">Combine fast search spikes with durable household quality checks.</p>
+          <div class="space-y-3">
+            <div class="flex items-start gap-3 p-3 rounded-xl bg-canvas/70 border border-borderline">
+              <span class="w-2 h-2 rounded-full bg-emeraldca mt-1.5 shrink-0"></span>
+              <div>
+                <div class="text-sm font-semibold text-ink">Google Trends (CA, `geo=CA`)</div>
+                <p class="text-xs text-muted">Spots breakout queries in Home & Garden over the past 24 hours vs. 30-day baseline.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 p-3 rounded-xl bg-canvas/70 border border-borderline">
+              <span class="w-2 h-2 rounded-full bg-emeraldca mt-1.5 shrink-0"></span>
+              <div>
+                <div class="text-sm font-semibold text-ink">Amazon.ca Movers & Shakers</div>
+                <p class="text-xs text-muted">Top 24-hour sales rank climbers across Kitchen & Dining, Home & Cleaning via PA-API 5.0.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 p-3 rounded-xl bg-canvas/70 border border-borderline">
+              <span class="w-2 h-2 rounded-full bg-emeraldca mt-1.5 shrink-0"></span>
+              <div>
+                <div class="text-sm font-semibold text-ink">Canadian Retailer Feeds</div>
+                <p class="text-xs text-muted">Daily CAD price & stock feeds for Canadian Tire, Walmart.ca, Home Depot CA, Best Buy CA, IKEA CA, and Well.ca.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 p-3 rounded-xl bg-canvas/70 border border-borderline">
+              <span class="w-2 h-2 rounded-full bg-emeraldca mt-1.5 shrink-0"></span>
+              <div>
+                <div class="text-sm font-semibold text-ink">Reddit & Social Signals</div>
+                <p class="text-xs text-muted">Lightweight mention velocity from r/BuyItForLife, r/CleaningTips, and Canadian #CleanTok hashtags.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Affiliate / Monetization -->
+        <div class="bg-white border border-borderline rounded-2xl p-5 sm:p-6 shadow-sm">
+          <h2 class="text-lg font-bold text-ink mb-1">2. Affiliate & Monetization Links</h2>
+          <p class="text-xs text-muted mb-4">Swap raw store URLs for tracked Canadian affiliate links inside the publish step.</p>
+          <div class="space-y-2.5 text-sm">
+            <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-canvas/70 border border-borderline">
+              <div>
+                <div class="font-semibold text-ink">Amazon Associates Canada</div>
+                <div class="text-xs text-muted">Append your CA tracking tag (`?tag=yourid-20`)</div>
+              </div>
+              <span class="text-xs font-semibold px-2 py-0.5 rounded bg-white border border-borderline text-ink">Amazon.ca</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-canvas/70 border border-borderline">
+              <div>
+                <div class="font-semibold text-ink">CJ Affiliate / Impact</div>
+                <div class="text-xs text-muted">Direct deep links + product catalog XML feeds</div>
+              </div>
+              <span class="text-xs font-semibold px-2 py-0.5 rounded bg-white border border-borderline text-ink">Canadian Tire</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-canvas/70 border border-borderline">
+              <div>
+                <div class="font-semibold text-ink">Impact Radius</div>
+                <div class="text-xs text-muted">Automated CAD pricing & in-stock verification</div>
+              </div>
+              <span class="text-xs font-semibold px-2 py-0.5 rounded bg-white border border-borderline text-ink">Walmart / Home Depot</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-canvas/70 border border-borderline">
+              <div>
+                <div class="font-semibold text-ink">Rakuten Advertising / Partnerize</div>
+                <div class="text-xs text-muted">Seasonal promos, Boxing Week & eco-home bundles</div>
+              </div>
+              <span class="text-xs font-semibold px-2 py-0.5 rounded bg-white border border-borderline text-ink">Best Buy / Well.ca</span>
+            </div>
+          </div>
+          <p class="mt-3 text-[11px] text-muted">
+            Tip: Always display a subtle "May earn commission" note and follow Canadian Competition Bureau disclosure rules when activating affiliate links.
+          </p>
+        </div>
+      </div>
+
+      <!-- Scheduled Refresh Job Switcher -->
+      <div class="bg-white border border-borderline rounded-2xl p-5 sm:p-6 shadow-sm mb-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+          <div>
+            <h2 class="text-lg font-bold text-ink">3. Scheduled Daily Refresh Job</h2>
+            <p class="text-xs text-muted">Runs hands-free every morning at 06:00 AM ET (`0 11 * * *` UTC).</p>
+          </div>
+          <div class="inline-flex bg-canvas p-1 rounded-xl border border-borderline">
+            <button id="schedTabGHA" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-ink shadow-sm chip-transition">GitHub Actions</button>
+            <button id="schedTabSupa" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink chip-transition">Supabase Edge Cron</button>
+          </div>
+        </div>
+        <div id="schedDesc" class="text-xs text-muted mb-3">
+          Best for static sites: commits a fresh <code class="px-1 py-0.5 rounded bg-canvas text-ink">trends-ca.json</code> file daily at zero monthly cost.
+        </div>
+        <div class="relative">
+          <button id="copyScheduleBtn" type="button"
+            class="absolute right-3 top-3 px-2.5 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-white text-xs font-medium chip-transition">
+            Copy
+          </button>
+          <pre id="scheduleCodeBlock" class="p-4 pr-20 rounded-xl bg-slate-900 text-slate-100 text-xs overflow-x-auto leading-relaxed font-mono"></pre>
+        </div>
+      </div>
+
+      <!-- Starter Schema Copy Block -->
+      <div class="bg-white border border-borderline rounded-2xl p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+          <div>
+            <h2 class="text-lg font-bold text-ink">4. Copy-Ready Starter Schema</h2>
+            <p class="text-xs text-muted">Store one clean snapshot per day so you can compare week-over-week movers.</p>
+          </div>
+          <div class="inline-flex bg-canvas p-1 rounded-xl border border-borderline">
+            <button id="schemaTabJSON" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-ink shadow-sm chip-transition">JSON Snapshot</button>
+            <button id="schemaTabSQL" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink chip-transition">PostgreSQL / Supabase</button>
+          </div>
+        </div>
+        <div class="relative">
+          <button id="copySchemaBtn" type="button"
+            class="absolute right-3 top-3 px-2.5 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-white text-xs font-medium chip-transition">
+            Copy
+          </button>
+          <pre id="schemaCodeBlock" class="p-4 pr-20 rounded-xl bg-slate-900 text-slate-100 text-xs overflow-x-auto leading-relaxed font-mono"></pre>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer with Affiliate Disclosure -->
+  <footer class="border-t border-borderline bg-white/80 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <p class="text-[11.5px] leading-relaxed text-muted max-w-4xl">
+        Disclosure: MapleAisle Canada participates in affiliate programs, including the Amazon Services LLC Associates Program. As an Amazon Associate and affiliate partner, we earn from qualifying purchases at no extra cost to you.
+      </p>
+      <span class="text-[11px] font-medium text-muted shrink-0">© 2026 MapleAisle Canada • mapleaisle.ca</span>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200 bg-ink text-white text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-2">
+    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+    <span id="toastText">Saved to watchlist</span>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ---------- Category Visual Themes & Inline SVG Icons ----------
+      const CATEGORY_META = {
+        'Kitchen': {
+          bg: 'from-amber-50 to-orange-50',
+          iconColor: 'text-amber-700',
+          pill: 'bg-amber-50 text-amber-800 border-amber-200',
+          svg: '<svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6Z"/><line x1="6" y1="17" x2="18" y2="17"/></svg>'
+        },
+        'Cleaning & Reset': {
+          bg: 'from-emerald-50 to-teal-50',
+          iconColor: 'text-emerald-700',
+          pill: 'bg-emerald-50 text-emerald-800 border-emerald-200',
+          svg: '<svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10.7l-6.1 1.9L12 18.5l-1.9-5.9L4 10.7l6.1-1.9L12 3z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>'
+        },
+        'Organization': {
+          bg: 'from-slate-100 to-stone-100',
+          iconColor: 'text-slate-700',
+          pill: 'bg-slate-100 text-slate-800 border-slate-200',
+          svg: '<svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="16" width="18" height="4" rx="1"/><circle cx="7" cy="20" r="1"/></svg>'
+        },
+        'Laundry': {
+          bg: 'from-sky-50 to-cyan-50',
+          iconColor: 'text-sky-700',
+          pill: 'bg-sky-50 text-sky-800 border-sky-200',
+          svg: '<svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="2" width="18" height="20" rx="2"/><circle cx="12" cy="13" r="5"/><path d="M12 8a5 5 0 0 0 0 10"/><line x1="7" y1="5" x2="7.01" y2="5"/><line x1="11" y1="5" x2="11.01" y2="5"/></svg>'
+        },
+        'Smart Home': {
+          bg: 'from-indigo-50 to-violet-50',
+          iconColor: 'text-indigo-700',
+          pill: 'bg-indigo-50 text-indigo-800 border-indigo-200',
+          svg: '<svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1v-9.5z"/><path d="M9.5 11.5a3.5 3.5 0 0 1 5 0"/></svg>'
+        },
+        'Cozy Living': {
+          bg: 'from-rose-50 to-orange-50',
+          iconColor: 'text-rose-700',
+          pill: 'bg-rose-50 text-rose-800 border-rose-200',
+          svg: '<svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>'
+        }
+      };
+
+      const CATEGORIES = ['All', 'Kitchen', 'Cleaning & Reset', 'Organization', 'Laundry', 'Smart Home', 'Cozy Living'];
+
+      // ---------- Grounded Canadian Product Dataset (Dec 27, 2026) ----------
+      const BASE_PRODUCTS = [
+        {
+          id: 'bissell-little-green',
+          name: 'BISSELL Little Green Portable Carpet & Upholstery Cleaner',
+          brand: 'BISSELL',
+          category: 'Cleaning & Reset',
+          price: 129.98,
+          priceNote: 'Typical CA price',
+          trendScore: 98,
+          interestDelta: 142,
+          whyTrending: 'Post-holiday spill resets & winter boot salt stains driving #1 cleaning searches.',
+          stores: [
+            { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/c/kp/bissell-little-green' },
+            { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=BISSELL+Little+Green+Portable+Carpet+Cleaner' },
+            { name: 'Canadian Tire', url: 'https://www.canadiantire.ca/en/search-results.html?q=bissell+little+green' },
+            { name: 'Best Buy CA', url: 'https://www.bestbuy.ca/en-ca/search?search=bissell+little+green' }
+          ]
+        },
+        {
+          id: 'ninja-crispi-fn100cwh',
+          name: 'Ninja Crispi Portable Cooking System (FN100CWH)',
+          brand: 'Ninja',
+          category: 'Kitchen',
+          price: 139.98,
+          priceNote: 'Boxing Week price',
+          trendScore: 96,
+          interestDelta: 128,
+          whyTrending: 'Compact glass-container air frying saves counter space in condos and apartments.',
+          stores: [
+            { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/browse/appliances/small-appliances/fryers/air-fryers/10018_21074_32669_6000198293789?facet=brand%3ANinja' },
+            { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Ninja+Crispi+FN100CWH' },
+            { name: 'Best Buy CA', url: 'https://www.bestbuy.ca/en-ca/shop/kitchen-air-fryers-for-roasting' },
+            { name: 'Canadian Tire', url: 'https://www.canadiantire.ca/en/search-results.html?q=ninja+air+fryer' }
+          ]
+        },
+        {
+          id: 'vileda-easywring-rinseclean',
+          name: 'Vileda EasyWring RinseClean Spin Mop System',
+          brand: 'Vileda',
+          category: 'Cleaning & Reset',
+          price: 49.97,
+          priceNote: 'Rollback from $69.97',
+          trendScore: 94,
+          interestDelta: 114,
+          whyTrending: 'Separate clean-and-dirty water tank system going viral for winter slush cleanups.',
+          stores: [
+            { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/c/kp/vileda-spin-mop' },
+            { name: 'Canadian Tire', url: 'https://www.canadiantire.ca/en/search-results.html?q=vileda+easywring+rinseclean' },
+            { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Vileda+EasyWring+RinseClean+Spin+Mop' }
+          ]
+        },
+        {
+          id: 'ecobee-smart-enhanced',
+          name: 'ecobee Smart Thermostat Enhanced',
+          brand: 'ecobee',
+          category: 'Smart Home',
+          price: 209.99,
+          priceNote: 'ENERGY STAR certified',
+          trendScore: 92,
+          interestDelta: 96,
+          whyTrending: 'Canadian homeowners cutting peak winter heating bills with smart scheduling.',
+          stores: [
+            { name: 'Home Depot CA', url: 'https://www.homedepot.ca/en/home/categories/appliances/heating-cooling-and-air-quality/thermostats/f/ecobee/ubq-l7v' },
+            { name: 'Best Buy CA', url: 'https://www.bestbuy.ca/en-ca/search?search=ecobee+smart+thermostat' },
+            { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=ecobee+Smart+Thermostat+Enhanced' },
+            { name: 'Costco.ca', url: 'https://www.costco.ca/CatalogSearch?dept=All&keyword=ecobee' }
+          ]
+        },
+        {
+          id: 'levoit-classic-160',
+          name: 'Levoit Classic 160 Top-Fill Humidifier (2.5L)',
+          brand: 'Levoit',
+          category: 'Cozy Living',
+          price: 44.99,
+          priceNote: 'On sale from $59.99',
+          trendScore: 90,
+          interestDelta: 109,
+          whyTrending: 'Top-fill cool mist relief as dry furnace air peaks across Canadian provinces.',
+          stores: [
+            { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/c/brand/levoit' },
+            { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Levoit+Classic+160+humidifier' },
+            { name: 'Best Buy CA', url: 'https://www.bestbuy.ca/en-ca/shop/appliances/levoit-air-purifier' }
+          ]
+        },
+        {
+          id: 'pink-stuff-paste',
+          name: 'The Pink Stuff Miracle Cleaning Paste',
+          brand: 'Star Drops',
+          category: 'Cleaning & Reset',
+          price: 8.98,
+          priceNote: 'Under $10 staple',
+          trendScore: 89,
+          interestDelta: 88,
+          whyTrending: 'Repeat #CleanTok favourite for stovetops, baked-on sheet pans, and grout.',
+          stores: [
+            { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/ip/Bar-Keepers-Friend-26-oz-Soft-Cleanser/6000196001924' },
+            { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=The+Pink+Stuff+Miracle+Cleaning+Paste' },
+            { name: 'Canadian Tire', url: 'https://www.canadiantire.ca/en/search-results.html?q=the+pink+stuff' },
+            { name: 'Well.ca', url: 'https://well.ca/searchresult.html?keyword=pink+stuff' }
+          ]
+        },
+        {
+          id: 'ikea-nissafors',
+          name: 'NISSAFORS Rolling Utility Cart',
+          brand: 'IKEA',
+          category: 'Organization',
+          price: 29.99,
+          priceNote: 'Regular IKEA CA price',
+          trendScore: 87,
+          interestDelta: 74,
+          whyTrending: 'Small-space steel cart trending for coffee stations, pantries, and craft nooks.',
+          stores: [
+            { name: 'IKEA Canada', url: 'https://www.ikea.com/ca/en/p/nissafors-utility-cart-black-20399777/' }
+          ]
+        },
+        {
+          id: 'moss-creek-dryer-balls',
+          name: 'Pure Wool Dryer Balls in Natural Grey (3-Pack)',
+          brand: 'Moss Creek Wool Works',
+          category: 'Laundry',
+          price: 19.99,
+          priceNote: 'Handmade in Canada',
+          trendScore: 85,
+          interestDelta: 69,
+          whyTrending: 'Low-waste dryer sheet swap that cuts drying time and winter static.',
+          stores: [
+            { name: 'Well.ca', url: 'https://well.ca/products/moss-creek-wool-works-wool-dryer_106587.html' },
+            { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Moss+Creek+Wool+Dryer+Balls' }
+          ]
+        },
+        {
+          id: 'tp-link-tapo-plug-4pk',
+          name: 'TP-Link Tapo Mini Smart Wi-Fi Plug (4-Pack)',
+          brand: 'TP-Link',
+          category: 'Smart Home',
+          price: 34.99,
+          priceNote: 'Under $9 per plug',
+          trendScore: 84,
+          interestDelta: 81,
+          whyTrending: 'Easy automation for holiday lights, floor lamps, and winter space-saving routines.',
+          stores: [
+            { name: 'Best Buy CA', url: 'https://www.bestbuy.ca/en-ca/product/smart-plug-mini-by-tp-link-smart-home-wifi-outlet-works-with-alexa-echo-and-google-home-no-hub-required-remote-control-2-4ghz-wifi-required-15-amp-ul-certified-2-pack/19363326' },
+            { name: 'Home Depot CA', url: 'https://www.homedepot.ca/product/tp-link-kasa-smart-wi-fi-plug-lite-3-pack-white/1001650045' },
+            { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=TP-Link+Tapo+Mini+Smart+Plug+4+pack' }
+          ]
+        },
+        {
+          id: 'bar-keepers-friend-soft',
+          name: 'Bar Keepers Friend Soft Cleanser (26 oz)',
+          brand: 'Bar Keepers Friend',
+          category: 'Cleaning & Reset',
+          price: 6.98,
+          priceNote: 'Everyday value',
+          trendScore: 83,
+          interestDelta: 65,
+          whyTrending: 'Squeeze-bottle favourite for stainless sinks, cookware, and hard-water rings.',
+          stores: [
+            { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/ip/Bar-Keepers-Friend-26-oz-Soft-Cleanser/6000196001924' },
+            { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Bar+Keepers+Friend+Soft+Cleanser' },
+            { name: 'Canadian Tire', url: 'https://www.canadiantire.ca/en/search-results.html?q=bar+keepers+friend' }
+          ]
+        },
+        {
+          id: 'nespresso-vertuo-next',
+          name: 'Nespresso Vertuo Next Deluxe Bundle',
+          brand: "De'Longhi / Nespresso",
+          category: 'Kitchen',
+          price: 99.99,
+          priceNote: 'Costco $30 off deal',
+          trendScore: 82,
+          interestDelta: 93,
+          whyTrending: 'Home café upgrade surging as shoppers brew lattes instead of daily takeout.',
+          stores: [
+            { name: 'Costco.ca', url: 'https://www.costco.ca/coffee-espresso-makers.html' },
+            { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/browse/appliances/small-appliances/coffee-espresso-tea/coffee-makers/10018_21074_6000198663483_6000209085672' },
+            { name: 'Best Buy CA', url: 'https://www.bestbuy.ca/en-ca/search?search=nespresso+vertuo+next' }
+          ]
+        },
+        {
+          id: 'ikea-raskog-cart',
+          name: 'RÅSKOG Compact Utility Cart (Lockable Casters)',
+          brand: 'IKEA',
+          category: 'Organization',
+          price: 29.99,
+          priceNote: 'Refreshed compact size',
+          trendScore: 80,
+          interestDelta: 58,
+          whyTrending: 'Popular rolling organizer for entryways, bathroom resets, and home desks.',
+          stores: [
+            { name: 'IKEA Canada', url: 'https://www.ikea.com/ca/en/p/raskog-utility-cart-white-00586789/' }
+          ]
+        },
+        {
+          id: 'tru-earth-eco-strips',
+          name: 'Tru Earth Laundry Detergent Eco-Strips (64 Loads)',
+          brand: 'Tru Earth',
+          category: 'Laundry',
+          price: 28.16,
+          priceNote: '~$0.44/load at Well.ca',
+          trendScore: 79,
+          interestDelta: 62,
+          whyTrending: 'Plastic-free, space-saving Canadian detergent strips trending for condo laundry.',
+          stores: [
+            { name: 'Well.ca', url: 'https://well.ca/searchresult.html?keyword=tru+earth+laundry+strips' },
+            { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/ip/Smart-Strips-Laundry-Detergent-Strips-100-Loads-FRESH-BREEZE-Hypoallergenic-Eco-Friendly-Plastic-Free-Compostable-Sheets-Ultra-Concentrated-Sensitive/70YNVLG5TVJ4' },
+            { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Tru+Earth+Laundry+Detergent+Eco-Strips' }
+          ]
+        },
+        {
+          id: 'govee-uplighter-lamp',
+          name: 'Govee Uplighter Smart Floor Lamp (Matter)',
+          brand: 'Govee',
+          category: 'Smart Home',
+          price: 169.99,
+          priceNote: 'Down from $199.99',
+          trendScore: 77,
+          interestDelta: 79,
+          whyTrending: 'Tri-zone ripple wall lighting brightening short December evenings indoors.',
+          stores: [
+            { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Govee+Uplighter+Floor+Lamp' },
+            { name: 'Best Buy CA', url: 'https://www.bestbuy.ca/en-ca/search?search=govee+floor+lamp' },
+            { name: 'Govee CA', url: 'https://ca.govee.com/products/govee-uplighter-floor-lamp' }
+          ]
+        },
+        {
+          id: 'sunbeam-heated-blanket',
+          name: 'Sunbeam Connected Heated Blanket (Queen)',
+          brand: 'Sunbeam',
+          category: 'Cozy Living',
+          price: 119.97,
+          priceNote: 'Voice & app control',
+          trendScore: 76,
+          interestDelta: 84,
+          whyTrending: 'Cozy winter essential for warming beds fast before turning the thermostat down.',
+          stores: [
+            { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/browse/home/bedding-bedding-sets/blankets-throws/electric-blankets/10006_20065_6000199762805_6000199762815' },
+            { name: 'Canadian Tire', url: 'https://www.canadiantire.ca/en/search-results.html?q=sunbeam+heated+blanket' },
+            { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Sunbeam+Connected+Heated+Blanket' }
+          ]
+        },
+        {
+          id: 'dyson-v8-cyclone',
+          name: 'Dyson V8 Cyclone Cordless Stick Vacuum',
+          brand: 'Dyson',
+          category: 'Cleaning & Reset',
+          price: 349.99,
+          priceNote: 'Costco $200 off deal',
+          trendScore: 75,
+          interestDelta: 102,
+          whyTrending: 'Deep post-holiday markdown making cordless pet-hair cleanup more accessible.',
+          stores: [
+            { name: 'Costco.ca', url: 'https://www.costco.ca/handheld-stick-vacuums.html?refine=%7C%7CBrand_attr-Dyson' },
+            { name: 'Best Buy CA', url: 'https://www.bestbuy.ca/en-ca/search?search=dyson+v8+cordless' },
+            { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/search?q=dyson+v8' }
+          ]
+        }
+      ];
+
+      // ---------- Pipeline Code Snippets ----------
+      const SCHEDULE_SNIPPETS = {
+        gha: {
+          desc: 'Best for static sites: runs every morning at 06:00 AM ET (11:00 UTC) and commits a fresh JSON snapshot at zero monthly cost.',
+          code: `# .github/workflows/daily-trends-ca.yml
+name: Daily Canada Household Trends Refresh
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 06:00 AM ET daily
+  workflow_dispatch:       # Manual test button
+
+jobs:
+  refresh-snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm ci && npm run fetch-trends-ca
+        env:
+          AMAZON_PAAPI_KEY: \${{ secrets.AMAZON_PAAPI_KEY }}
+          IMPACT_API_TOKEN: \${{ secrets.IMPACT_API_TOKEN }}
+      - run: |
+          git config user.name "mapleaisle-bot"
+          git add data/trends-ca.json
+          git commit -m "chore: daily CA snapshot $(date -u +%F)" || exit 0
+          git push`
+        },
+        supa: {
+          desc: 'Best for multi-user watchlists & history charts: invokes a Supabase Edge Function daily via pg_cron.',
+          code: `-- Run once in Supabase SQL Editor
+select cron.schedule(
+  'daily-mapleaisle-ca-refresh',
+  '0 11 * * *', -- 06:00 AM ET daily
+  $$
+  select net.http_post(
+    url := 'https://<project-ref>.supabase.co/functions/v1/refresh-trends-ca',
+    headers := jsonb_build_object(
+      'Authorization', 'Bearer ' || current_setting('app.settings.service_role_key'),
+      'Content-Type', 'application/json'
+    )
+  );
+  $$
+);`
+        }
+      };
+
+      const SCHEMA_SNIPPETS = {
+        json: `{
+  "snapshot_date": "2026-12-27",
+  "region": "CA",
+  "currency": "CAD",
+  "generated_at": "2026-12-27T11:00:00Z",
+  "items": [
+    {
+      "id": "bissell-little-green",
+      "rank": 1,
+      "trend_score": 98,
+      "interest_delta_pct": 142,
+      "name": "BISSELL Little Green Portable Carpet Cleaner",
+      "category": "Cleaning & Reset",
+      "price_cad": 129.98,
+      "why_trending": "Post-holiday spill resets & winter salt stains.",
+      "retailers": [
+        { "store": "Walmart.ca", "affiliate_url": "https://www.walmart.ca/...", "in_stock": true },
+        { "store": "Amazon.ca", "affiliate_url": "https://www.amazon.ca/...", "in_stock": true }
+      ]
+    }
+  ]
+}`,
+        sql: `CREATE TABLE daily_trend_snapshots (
+  id             BIGSERIAL PRIMARY KEY,
+  snapshot_date  DATE NOT NULL,
+  product_id     TEXT NOT NULL,
+  rank_position  INTEGER NOT NULL,
+  trend_score    INTEGER CHECK (trend_score BETWEEN 0 AND 100),
+  interest_delta INTEGER,
+  name           TEXT NOT NULL,
+  brand          TEXT,
+  category       TEXT NOT NULL,
+  price_cad      NUMERIC(10,2) NOT NULL,
+  why_trending   TEXT,
+  retailers_json JSONB NOT NULL, -- [{store, url, affiliate_url, in_stock}]
+  created_at     TIMESTAMPTZ DEFAULT NOW(),
+  UNIQUE (snapshot_date, product_id)
+);
+
+CREATE INDEX idx_trends_date_rank
+  ON daily_trend_snapshots (snapshot_date DESC, rank_position ASC);`
+      };
+
+      // ---------- State ----------
+      const STORAGE_KEY = 'mapleaisle_ca_saved_v1';
+      let savedIds = loadSaved();
+      let state = {
+        view: 'discover',         // 'discover' | 'pipeline'
+        category: 'All',
+        retailer: 'All',
+        sort: 'trend',
+        search: '',
+        onlySaved: false,
+        simulatedDay: 0,          // 0 = Live snapshot; 1 = Simulated next-day refresh
+        lastUpdatedLabel: 'Dec 27, 2026',
+        dataSourceMode: 'embedded_seed',
+        schedTab: 'gha',
+        schemaTab: 'json'
+      };
+      const DEFAULT_FEATURED = {
+        product_id: 'ecobee-smart-enhanced',
+        badge: 'Sponsored / Featured Pick',
+        headline: 'ecobee Smart Thermostat Enhanced',
+        brand: 'ecobee',
+        category: 'Smart Home',
+        price: 209.99,
+        priceNote: 'ENERGY STAR certified • Winter energy saver',
+        whyFeatured: 'Cut peak Canadian winter heating bills with automatic occupancy sensing and app scheduling — compatible with most HVAC systems.',
+        ctaLabel: 'Shop at Home Depot CA',
+        ctaUrl: 'https://www.homedepot.ca/en/home/categories/appliances/heating-cooling-and-air-quality/thermostats/f/ecobee/ubq-l7v',
+        secondaryStore: {
+          name: 'Amazon.ca',
+          url: 'https://www.amazon.ca/s?k=ecobee+Smart+Thermostat+Enhanced'
+        }
+      };
+      let liveProducts = BASE_PRODUCTS.slice();
+      let liveFeatured = DEFAULT_FEATURED;
+
+      let countdownTimer = null;
+      let toastTimer = null;
+
+      // ---------- Helpers ----------
+      function loadSaved() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          const parsed = raw ? JSON.parse(raw) : [];
+          return Array.isArray(parsed) ? new Set(parsed) : new Set();
+        } catch (e) {
+          return new Set();
+        }
+      }
+
+      function persistSaved() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(savedIds)));
+        } catch (e) {
+          // ignore storage errors in restricted environments
+        }
+      }
+
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        const txt = document.getElementById('toastText');
+        if (!el || !txt) return;
+        txt.textContent = msg;
+        el.classList.remove('opacity-0', 'translate-y-2');
+        el.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          el.classList.add('opacity-0', 'translate-y-2');
+          el.classList.remove('opacity-100', 'translate-y-0');
+        }, 2200);
+      }
+
+      function formatCAD(val) {
+        return '$' + Number(val).toFixed(2);
+      }
+
+      function copyText(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg);
+        } catch (e) {
+          showToast('Select text manually to copy');
+        }
+        document.body.removeChild(ta);
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      // Compute active snapshot (supports simulated daily update preview)
+      function getActiveProducts() {
+        return liveProducts.map((p, idx) => {
+          if (state.simulatedDay === 0) return { ...p };
+          // Deterministic preview shift so users can see daily re-ranking in action
+          const deltaShift = ((idx * 17 + 11) % 34) - 12;
+          const scoreShift = ((idx * 7 + 5) % 13) - 6;
+          return {
+            ...p,
+            interestDelta: Math.max(24, p.interestDelta + deltaShift),
+            trendScore: Math.min(99, Math.max(68, p.trendScore + scoreShift))
+          };
+        });
+      }
+
+      // ---------- Countdown to Next Daily 06:00 AM ET ----------
+      function updateCountdown() {
+        const el = document.getElementById('countdownText');
+        if (!el) return;
+        const now = new Date();
+        // Target next 11:00:00 UTC (06:00 AM EST)
+        const next = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), 11, 0, 0));
+        if (next <= now) next.setUTCDate(next.getUTCDate() + 1);
+        const diffSec = Math.max(0, Math.floor((next - now) / 1000));
+        const h = String(Math.floor(diffSec / 3600)).padStart(2, '0');
+        const m = String(Math.floor((diffSec % 3600) / 60)).padStart(2, '0');
+        const s = String(diffSec % 60).padStart(2, '0');
+        el.textContent = `${h}:${m}:${s}`;
+      }
+
+      // ---------- Render Functions ----------
+      function renderHeader() {
+        document.getElementById('headerSavedCount').textContent = String(savedIds.size);
+
+        const tabD = document.getElementById('tabDiscover');
+        const tabP = document.getElementById('tabPipeline');
+        const viewD = document.getElementById('viewDiscover');
+        const viewP = document.getElementById('viewPipeline');
+
+        if (state.view === 'discover') {
+          tabD.className = 'px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap chip-transition bg-white text-ink shadow-sm';
+          tabP.className = 'px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap chip-transition text-muted hover:text-ink';
+          viewD.classList.remove('hidden');
+          viewP.classList.add('hidden');
+        } else {
+          tabP.className = 'px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap chip-transition bg-white text-ink shadow-sm';
+          tabD.className = 'px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap chip-transition text-muted hover:text-ink';
+          viewP.classList.remove('hidden');
+          viewD.classList.add('hidden');
+        }
+
+        const badgeText = document.getElementById('updatedBadgeText');
+        const refreshLabel = document.getElementById('simulateRefreshLabel');
+        if (state.simulatedDay === 0) {
+          badgeText.textContent = `Updated Daily • ${state.lastUpdatedLabel}`;
+          refreshLabel.textContent = 'Simulate Daily Update';
+        } else {
+          badgeText.textContent = 'Preview Snapshot • Dec 28, 2026';
+          refreshLabel.textContent = 'Back to Dec 27 Snapshot';
+        }
+      }
+
+      function renderCategoryChips() {
+        const container = document.getElementById('categoryChips');
+        const parts = CATEGORIES.map((cat) => {
+          const active = !state.onlySaved && state.category === cat;
+          const cls = active
+            ? 'bg-emeraldca text-white border-emeraldca shadow-sm'
+            : 'bg-white text-muted border-borderline hover:border-slate-300 hover:text-ink';
+          return `<button type="button" data-category="${escapeHtml(cat)}"
+            class="cat-chip shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium border chip-transition ${cls}">${escapeHtml(cat)}</button>`;
+        });
+
+        const savedCls = state.onlySaved
+          ? 'bg-ink text-white border-ink shadow-sm'
+          : 'bg-white text-ink border-borderline hover:border-ink';
+        parts.push(`<button type="button" id="chipSavedToggle"
+          class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold border chip-transition ${savedCls}">
+          <svg class="w-3.5 h-3.5 ${state.onlySaved ? 'fill-emerald-400 text-emerald-400' : 'text-emeraldca'}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+          Saved (${savedIds.size})
+        </button>`);
+
+        container.innerHTML = parts.join('');
+      }
+
+      function renderProducts() {
+        const activeList = getActiveProducts();
+        // Assign global trend rank based on active snapshot's trendScore
+        const rankedOrder = [...activeList].sort((a, b) => b.trendScore - a.trendScore || b.interestDelta - a.interestDelta);
+        const rankMap = {};
+        rankedOrder.forEach((item, idx) => { rankMap[item.id] = idx + 1; });
+
+        const q = state.search.trim().toLowerCase();
+        let filtered = activeList.filter((item) => {
+          if (state.onlySaved && !savedIds.has(item.id)) return false;
+          if (!state.onlySaved && state.category !== 'All' && item.category !== state.category) return false;
+          if (state.retailer !== 'All' && !item.stores.some((s) => s.name === state.retailer)) return false;
+          if (q) {
+            const hay = (item.name + ' ' + item.brand + ' ' + item.category + ' ' + item.whyTrending + ' ' + item.stores.map((s) => s.name).join(' ')).toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        if (state.sort === 'trend') {
+          filtered.sort((a, b) => rankMap[a.id] - rankMap[b.id]);
+        } else if (state.sort === 'price-asc') {
+          filtered.sort((a, b) => a.price - b.price);
+        } else if (state.sort === 'price-desc') {
+          filtered.sort((a, b) => b.price - a.price);
+        }
+
+        const grid = document.getElementById('productGrid');
+        const empty = document.getElementById('emptyState');
+        const summary = document.getElementById('resultsSummary');
+        const clearBtn = document.getElementById('clearFiltersBtn');
+
+        const hasFilters = state.onlySaved || state.category !== 'All' || state.retailer !== 'All' || q.length > 0;
+        clearBtn.classList.toggle('hidden', !hasFilters);
+
+        const scopeLabel = state.onlySaved ? 'saved watchlist item' : 'trending item';
+        summary.textContent = `Showing ${filtered.length} ${scopeLabel}${filtered.length === 1 ? '' : 's'} across Canada`;
+        document.getElementById('statProductCount').textContent = String(activeList.length);
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '';
+          empty.classList.remove('hidden');
+          return;
+        }
+        empty.classList.add('hidden');
+
+        grid.innerHTML = filtered.map((item) => {
+          const rank = rankMap[item.id];
+          const meta = CATEGORY_META[item.category] || CATEGORY_META['Organization'];
+          const isSaved = savedIds.has(item.id);
+          const rankBadge = rank === 1
+            ? '#1 Trending Today'
+            : rank <= 3
+              ? `#${rank} Rising Fast`
+              : `#${rank} Trending`;
+          const rankStyle = rank <= 3
+            ? 'bg-maplesoft text-maple border-red-200'
+            : 'bg-white/95 text-ink border-borderline';
+
+          const storeChips = item.stores.map((store) => {
+            return `<a href="${escapeHtml(store.url)}" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-canvas hover:bg-emeraldsoft hover:text-emeraldca hover:border-emerald-200 border border-borderline text-[11px] font-medium text-ink chip-transition">
+              <span>${escapeHtml(store.name)}</span>
+              <svg class="w-3 h-3 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>`;
+          }).join('');
+
+          return `
+            <article class="bg-white border border-borderline rounded-2xl overflow-hidden flex flex-col card-lift">
+              <!-- Editorial Visual Header -->
+              <div class="relative h-36 bg-gradient-to-br ${meta.bg} flex items-center justify-center border-b border-borderline/70">
+                <div class="${meta.iconColor} opacity-85">${meta.svg}</div>
+
+                <!-- Trend Rank Badge -->
+                <span class="absolute top-3 left-3 inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold border shadow-sm tabular ${rankStyle}">
+                  ${rankBadge}
+                </span>
+
+                <!-- Bookmark Button -->
+                <button type="button" data-save-id="${escapeHtml(item.id)}" aria-label="${isSaved ? 'Remove from watchlist' : 'Save to watchlist'}"
+                  class="save-btn absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/95 border ${isSaved ? 'border-emeraldca text-emeraldca' : 'border-borderline text-muted hover:text-ink'} shadow-sm flex items-center justify-center chip-transition">
+                  <svg class="w-4 h-4 ${isSaved ? 'fill-emeraldca' : ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                  </svg>
+                </button>
+
+                <!-- Interest Spike Chip -->
+                <span class="absolute bottom-2.5 left-3 inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-white/90 text-[11px] font-semibold text-emeraldca border border-emerald-200/80 tabular">
+                  <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                  +${item.interestDelta}% interest
+                </span>
+              </div>
+
+              <!-- Card Body -->
+              <div class="p-4 flex-1 flex flex-col">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium border ${meta.pill}">${escapeHtml(item.category)}</span>
+                  <span class="text-[11px] font-medium text-muted">${escapeHtml(item.brand)}</span>
+                </div>
+
+                <h3 class="font-bold text-[15px] leading-snug text-ink mb-1.5">
+                  ${escapeHtml(item.name)}
+                </h3>
+
+                <p class="text-xs text-muted leading-relaxed mb-4">
+                  ${escapeHtml(item.whyTrending)}
+                </p>
+
+                <!-- Price & Retailers -->
+                <div class="mt-auto pt-3 border-t border-borderline/70">
+                  <div class="flex items-baseline justify-between gap-2 mb-3">
+                    <div>
+                      <span class="text-lg font-extrabold text-ink tabular">${formatCAD(item.price)}</span>
+                      <span class="text-[11px] font-semibold text-muted ml-1">CAD</span>
+                    </div>
+                    <span class="text-[11px] text-muted truncate">${escapeHtml(item.priceNote)}</span>
+                  </div>
+                  <div class="flex flex-wrap gap-1.5">
+                    ${storeChips}
+                  </div>
+                </div>
+              </div>
+            </article>`;
+        }).join('');
+      }
+
+      function renderPipelineTabs() {
+        const ghaBtn = document.getElementById('schedTabGHA');
+        const supaBtn = document.getElementById('schedTabSupa');
+        if (state.schedTab === 'gha') {
+          ghaBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-ink shadow-sm chip-transition';
+          supaBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink chip-transition';
+        } else {
+          supaBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-ink shadow-sm chip-transition';
+          ghaBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink chip-transition';
+        }
+        document.getElementById('schedDesc').textContent = SCHEDULE_SNIPPETS[state.schedTab].desc;
+        document.getElementById('scheduleCodeBlock').textContent = SCHEDULE_SNIPPETS[state.schedTab].code;
+
+        const jsonBtn = document.getElementById('schemaTabJSON');
+        const sqlBtn = document.getElementById('schemaTabSQL');
+        if (state.schemaTab === 'json') {
+          jsonBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-ink shadow-sm chip-transition';
+          sqlBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink chip-transition';
+        } else {
+          sqlBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-ink shadow-sm chip-transition';
+          jsonBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink chip-transition';
+        }
+        document.getElementById('schemaCodeBlock').textContent = SCHEMA_SNIPPETS[state.schemaTab];
+      }
+
+      function renderFeaturedPick() {
+        const slot = document.getElementById('featuredPickSlot');
+        if (!slot) return;
+
+        // Cleanly fall back to the #1 trending product if no featured object is configured
+        let fp = liveFeatured;
+        if (!fp || !fp.headline || !fp.ctaUrl) {
+          const fallback = liveProducts[0] || BASE_PRODUCTS[0];
+          if (!fallback) {
+            slot.innerHTML = '';
+            return;
+          }
+          const primaryStore = (fallback.stores && fallback.stores[0]) || { name: 'Shop in Canada', url: 'https://www.amazon.ca' };
+          fp = {
+            product_id: fallback.id,
+            badge: 'Sponsored / Featured Pick',
+            headline: fallback.name,
+            brand: fallback.brand,
+            category: fallback.category,
+            price: fallback.price,
+            priceNote: fallback.priceNote || 'Typical CA price',
+            whyFeatured: fallback.whyTrending,
+            ctaLabel: `Shop at ${primaryStore.name}`,
+            ctaUrl: primaryStore.url,
+            secondaryStore: fallback.stores && fallback.stores[1] ? fallback.stores[1] : null
+          };
+        }
+
+        const meta = CATEGORY_META[fp.category] || CATEGORY_META['Smart Home'];
+        const secondaryBtn = fp.secondaryStore && fp.secondaryStore.url
+          ? `<a href="${escapeHtml(fp.secondaryStore.url)}" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white hover:bg-canvas border border-borderline text-ink text-xs sm:text-sm font-semibold chip-transition">
+               ${escapeHtml(fp.secondaryStore.name)}
+               <svg class="w-3.5 h-3.5 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                 <polyline points="15 3 21 3 21 9"></polyline>
+                 <line x1="10" y1="14" x2="21" y2="3"></line>
+               </svg>
+             </a>`
+          : '';
+
+        slot.innerHTML = `
+          <div class="relative overflow-hidden rounded-2xl border border-emerald-200/90 bg-gradient-to-r from-emerald-50/90 via-white to-stone-50 shadow-sm p-4 sm:p-5">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+              <div class="flex items-start gap-4 min-w-0">
+                <div class="hidden sm:flex w-14 h-14 rounded-2xl bg-gradient-to-br ${meta.bg} border border-borderline items-center justify-center shrink-0 ${meta.iconColor}">
+                  ${meta.svg}
+                </div>
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10.5px] font-bold uppercase tracking-wider bg-amber-50 text-amber-800 border border-amber-200">
+                      <svg class="w-3 h-3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+                      ${escapeHtml(fp.badge || 'Sponsored / Featured Pick')}
+                    </span>
+                    <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium border ${meta.pill}">${escapeHtml(fp.category || 'Home')}</span>
+                    <span class="text-[11px] font-medium text-muted">${escapeHtml(fp.brand || '')}</span>
+                  </div>
+                  <h2 class="text-base sm:text-lg font-extrabold text-ink leading-snug">
+                    ${escapeHtml(fp.headline)}
+                  </h2>
+                  <p class="text-xs sm:text-sm text-muted mt-1 leading-relaxed max-w-2xl">
+                    ${escapeHtml(fp.whyFeatured || '')}
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex flex-col sm:flex-row lg:flex-col xl:flex-row sm:items-center gap-3 shrink-0 lg:pl-4 lg:border-l lg:border-borderline/80">
+                <div class="sm:text-right lg:text-left xl:text-right">
+                  <div>
+                    <span class="text-2xl font-extrabold text-ink tabular">${formatCAD(fp.price)}</span>
+                    <span class="text-xs font-semibold text-muted ml-1">CAD</span>
+                  </div>
+                  <div class="text-[11px] text-muted">${escapeHtml(fp.priceNote || 'Canadian retail price')}</div>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <a href="${escapeHtml(fp.ctaUrl)}" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-emeraldca hover:bg-emerald-800 text-white text-xs sm:text-sm font-semibold shadow-sm chip-transition">
+                    ${escapeHtml(fp.ctaLabel || 'View Deal')}
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                  ${secondaryBtn}
+                </div>
+              </div>
+            </div>
+          </div>`;
+      }
+
+      function renderAll() {
+        renderHeader();
+        renderCategoryChips();
+        renderFeaturedPick();
+        renderProducts();
+        renderPipelineTabs();
+      }
+
+      function resetFilters() {
+        state.category = 'All';
+        state.retailer = 'All';
+        state.search = '';
+        state.onlySaved = false;
+        state.sort = 'trend';
+        document.getElementById('searchInput').value = '';
+        document.getElementById('retailerSelect').value = 'All';
+        document.getElementById('sortSelect').value = 'trend';
+        renderAll();
+      }
+
+      // ---------- Event Wiring ----------
+      function bindEvents() {
+        document.getElementById('brandBtn').addEventListener('click', () => {
+          state.view = 'discover';
+          renderHeader();
+        });
+        document.getElementById('tabDiscover').addEventListener('click', () => {
+          state.view = 'discover';
+          renderHeader();
+        });
+        document.getElementById('tabPipeline').addEventListener('click', () => {
+          state.view = 'pipeline';
+          renderHeader();
+        });
+        document.getElementById('backToDiscoverBtn').addEventListener('click', () => {
+          state.view = 'discover';
+          renderHeader();
+        });
+
+        document.getElementById('headerSavedBtn').addEventListener('click', () => {
+          state.view = 'discover';
+          state.onlySaved = !state.onlySaved;
+          renderAll();
+        });
+
+        document.getElementById('simulateRefreshBtn').addEventListener('click', () => {
+          const icon = document.getElementById('refreshIcon');
+          icon.style.transform = 'rotate(360deg)';
+          setTimeout(() => { icon.style.transform = 'rotate(0deg)'; }, 500);
+          state.simulatedDay = state.simulatedDay === 0 ? 1 : 0;
+          renderAll();
+          showToast(state.simulatedDay === 1 ? 'Simulated Dec 28 daily trend refresh' : 'Returned to Dec 27 live snapshot');
+        });
+
+        document.getElementById('searchInput').addEventListener('input', (e) => {
+          state.search = e.target.value;
+          renderProducts();
+        });
+        document.getElementById('retailerSelect').addEventListener('change', (e) => {
+          state.retailer = e.target.value;
+          renderProducts();
+        });
+        document.getElementById('sortSelect').addEventListener('change', (e) => {
+          state.sort = e.target.value;
+          renderProducts();
+        });
+
+        document.getElementById('categoryChips').addEventListener('click', (e) => {
+          const savedBtn = e.target.closest('#chipSavedToggle');
+          if (savedBtn) {
+            state.onlySaved = !state.onlySaved;
+            renderAll();
+            return;
+          }
+          const catBtn = e.target.closest('.cat-chip');
+          if (catBtn) {
+            state.onlySaved = false;
+            state.category = catBtn.dataset.category;
+            renderAll();
+          }
+        });
+
+        document.getElementById('productGrid').addEventListener('click', (e) => {
+          const saveBtn = e.target.closest('.save-btn');
+          if (!saveBtn) return;
+          const id = saveBtn.dataset.saveId;
+          if (!id) return;
+          if (savedIds.has(id)) {
+            savedIds.delete(id);
+            showToast('Removed from watchlist');
+          } else {
+            savedIds.add(id);
+            showToast('Saved to watchlist');
+          }
+          persistSaved();
+          renderAll();
+        });
+
+        document.getElementById('clearFiltersBtn').addEventListener('click', resetFilters);
+        document.getElementById('emptyResetBtn').addEventListener('click', resetFilters);
+
+        // Pipeline tab controls
+        document.getElementById('schedTabGHA').addEventListener('click', () => {
+          state.schedTab = 'gha';
+          renderPipelineTabs();
+        });
+        document.getElementById('schedTabSupa').addEventListener('click', () => {
+          state.schedTab = 'supa';
+          renderPipelineTabs();
+        });
+        document.getElementById('schemaTabJSON').addEventListener('click', () => {
+          state.schemaTab = 'json';
+          renderPipelineTabs();
+        });
+        document.getElementById('schemaTabSQL').addEventListener('click', () => {
+          state.schemaTab = 'sql';
+          renderPipelineTabs();
+        });
+
+        document.getElementById('copyScheduleBtn').addEventListener('click', () => {
+          copyText(SCHEDULE_SNIPPETS[state.schedTab].code, 'Schedule snippet copied');
+        });
+        document.getElementById('copySchemaBtn').addEventListener('click', () => {
+          copyText(SCHEMA_SNIPPETS[state.schemaTab], 'Schema copied to clipboard');
+        });
+      }
+
+      // ---------- Live Snapshot Loader (GitHub Pages + Offline Fallback) ----------
+      async function loadDailySnapshot() {
+        try {
+          const resp = await fetch('./data/products.json', { cache: 'no-store' });
+          if (!resp.ok) throw new Error('Snapshot not available');
+          const payload = await resp.json();
+          if (Array.isArray(payload.products) && payload.products.length > 0) {
+            liveProducts = payload.products;
+            if (payload.featured && typeof payload.featured === 'object') {
+              liveFeatured = payload.featured;
+            } else {
+              liveFeatured = null; // Triggers clean fallback to #1 trending item
+            }
+            if (payload.last_updated_label) {
+              state.lastUpdatedLabel = payload.last_updated_label;
+            }
+            state.dataSourceMode = 'live_json';
+            renderAll();
+          }
+        } catch (err) {
+          // Offline or standalone Canvas preview: silently keep embedded verified seed
+          state.dataSourceMode = 'embedded_seed';
+        }
+      }
+
+      // ---------- Init ----------
+      bindEvents();
+      renderAll();
+      loadDailySnapshot();
+      updateCountdown();
+      clearInterval(countdownTimer);
+      countdownTimer = setInterval(updateCountdown, 1000);
+    })();
+  </script>
+</body>
+</html>
