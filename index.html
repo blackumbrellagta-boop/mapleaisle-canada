@@ -437,6 +437,28 @@
 
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
 
+    <!-- Freshness Banner: Updated Daily + Live Countdown (red & white, front and centre) -->
+    <div class="relative overflow-hidden rounded-2xl mb-6 shadow-lg" style="background: linear-gradient(100deg, #A90419 0%, #D80621 45%, #EE243F 100%); box-shadow: 0 12px 28px -10px rgba(216,6,33,.45);">
+      <div class="absolute -left-8 -top-10 w-40 h-40 rounded-full bg-white/10 pointer-events-none"></div>
+      <div class="absolute right-24 -bottom-14 w-44 h-44 rounded-full bg-white/10 pointer-events-none"></div>
+      <div class="relative flex flex-wrap items-center justify-between gap-x-6 gap-y-3 px-5 sm:px-7 py-4">
+        <div class="flex items-center gap-3">
+          <span class="relative flex w-3.5 h-3.5 shrink-0">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-60"></span>
+            <span class="relative inline-flex rounded-full w-3.5 h-3.5 bg-white"></span>
+          </span>
+          <span class="text-white text-lg sm:text-2xl font-extrabold uppercase tracking-wide" style="text-shadow: 0 1px 2px rgba(0,0,0,.25);">Updated Daily</span>
+          <span id="updatedBadge" class="inline-flex items-center px-3 py-1 rounded-full bg-white text-sm sm:text-base font-extrabold shadow-sm tabular" style="color:#C8102E;">
+            <span id="updatedBadgeText">Dec 27, 2026</span>
+          </span>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="text-white/90 text-[11px] sm:text-xs font-bold uppercase tracking-widest">Next refresh in</span>
+          <span id="countdownText" class="inline-flex items-center px-3 py-1 rounded-xl bg-black/25 text-white text-xl sm:text-3xl font-extrabold tabular tracking-wider" style="box-shadow: inset 0 2px 6px rgba(0,0,0,.35);">--:--:--</span>
+        </div>
+      </div>
+    </div>
+
     <!-- ==================== DISCOVER VIEW ==================== -->
     <section id="viewDiscover" class="fade-in">
       <!-- Hero Header -->
@@ -444,19 +466,18 @@
         <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
           <div class="max-w-2xl">
             <div class="flex flex-wrap items-center gap-2 mb-3">
-              <span id="updatedBadge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emeraldsoft text-emeraldca border border-emerald-200">
-                <span class="w-2 h-2 rounded-full bg-emeraldca animate-pulse"></span>
-                <span id="updatedBadgeText">Updated Daily • Dec 27, 2026</span>
-              </span>
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-canvas text-muted border border-borderline tabular">
-                <svg class="w-3.5 h-3.5 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline>
-                </svg>
-                Next refresh in <span id="countdownText" class="font-semibold text-ink">--:--:--</span>
-              </span>
+              <span class="text-[11px] font-bold uppercase tracking-widest text-muted mr-1">Share today's finds</span>
+              <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmapleaisle.ca" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-[#1877F2] text-white hover:opacity-85 chip-transition">Facebook</a>
+              <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fmapleaisle.ca&amp;text=Canada%27s%20trending%20household%20products%2C%20updated%20daily%20%E2%80%94%20MapleAisle%20Canada" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-black text-white hover:opacity-85 chip-transition">X</a>
+              <a href="https://wa.me/?text=Canada%27s%20trending%20household%20products%2C%20updated%20daily%3A%20https%3A%2F%2Fmapleaisle.ca" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-[#25D366] text-white hover:opacity-85 chip-transition">WhatsApp</a>
+              <button id="shareCopyBtn" type="button"
+                class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-white text-ink border border-borderline hover:border-ink/40 chip-transition">Copy link</button>
             </div>
-            <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-ink">
-              Trending in Canada
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-ink">
+              Trending in <span style="color:#D80621;">Canada</span>
             </h1>
             <p class="mt-2 text-sm sm:text-base text-muted leading-relaxed">
               Instant snapshot of the most-searched household essentials across Canada right now — priced in CAD with direct links to Canadian retailers.
@@ -806,6 +827,7 @@
       const BASE_PRODUCTS = [
         {
           id: 'bissell-little-green',
+          image: 'assets/products/bissell-little-green.jpg',
           name: 'BISSELL Little Green Portable Carpet & Upholstery Cleaner',
           brand: 'BISSELL',
           category: 'Cleaning & Reset',
@@ -823,6 +845,7 @@
         },
         {
           id: 'ninja-crispi-fn100cwh',
+          image: 'assets/products/ninja-crispi-fn100cwh.jpg',
           name: 'Ninja Crispi Portable Cooking System (FN100CWH)',
           brand: 'Ninja',
           category: 'Kitchen',
@@ -840,6 +863,7 @@
         },
         {
           id: 'vileda-easywring-rinseclean',
+          image: 'assets/products/vileda-easywring-rinseclean.jpg',
           name: 'Vileda EasyWring RinseClean Spin Mop System',
           brand: 'Vileda',
           category: 'Cleaning & Reset',
@@ -856,6 +880,7 @@
         },
         {
           id: 'ecobee-smart-enhanced',
+          image: 'assets/products/ecobee-smart-enhanced.jpg',
           name: 'ecobee Smart Thermostat Enhanced',
           brand: 'ecobee',
           category: 'Smart Home',
@@ -873,6 +898,7 @@
         },
         {
           id: 'levoit-classic-160',
+          image: 'assets/products/levoit-classic-160.jpg',
           name: 'Levoit Classic 160 Top-Fill Humidifier (2.5L)',
           brand: 'Levoit',
           category: 'Cozy Living',
@@ -889,6 +915,7 @@
         },
         {
           id: 'pink-stuff-paste',
+          image: 'assets/products/pink-stuff-paste.jpg',
           name: 'The Pink Stuff Miracle Cleaning Paste',
           brand: 'Star Drops',
           category: 'Cleaning & Reset',
@@ -906,6 +933,7 @@
         },
         {
           id: 'ikea-nissafors',
+          image: 'assets/products/ikea-nissafors.jpg',
           name: 'NISSAFORS Rolling Utility Cart',
           brand: 'IKEA',
           category: 'Organization',
@@ -920,6 +948,7 @@
         },
         {
           id: 'moss-creek-dryer-balls',
+          image: 'assets/products/moss-creek-dryer-balls.jpg',
           name: 'Pure Wool Dryer Balls in Natural Grey (3-Pack)',
           brand: 'Moss Creek Wool Works',
           category: 'Laundry',
@@ -935,6 +964,7 @@
         },
         {
           id: 'tp-link-tapo-plug-4pk',
+          image: 'assets/products/tp-link-tapo-plug-4pk.jpg',
           name: 'TP-Link Tapo Mini Smart Wi-Fi Plug (4-Pack)',
           brand: 'TP-Link',
           category: 'Smart Home',
@@ -951,6 +981,7 @@
         },
         {
           id: 'bar-keepers-friend-soft',
+          image: 'assets/products/bar-keepers-friend-soft.jpg',
           name: 'Bar Keepers Friend Soft Cleanser (26 oz)',
           brand: 'Bar Keepers Friend',
           category: 'Cleaning & Reset',
@@ -967,6 +998,7 @@
         },
         {
           id: 'nespresso-vertuo-next',
+          image: 'assets/products/nespresso-vertuo-next.jpg',
           name: 'Nespresso Vertuo Next Deluxe Bundle',
           brand: "De'Longhi / Nespresso",
           category: 'Kitchen',
@@ -983,6 +1015,7 @@
         },
         {
           id: 'ikea-raskog-cart',
+          image: 'assets/products/ikea-raskog-cart.jpg',
           name: 'RÅSKOG Compact Utility Cart (Lockable Casters)',
           brand: 'IKEA',
           category: 'Organization',
@@ -997,6 +1030,7 @@
         },
         {
           id: 'tru-earth-eco-strips',
+          image: 'assets/products/tru-earth-eco-strips.jpg',
           name: 'Tru Earth Laundry Detergent Eco-Strips (64 Loads)',
           brand: 'Tru Earth',
           category: 'Laundry',
@@ -1013,6 +1047,7 @@
         },
         {
           id: 'govee-uplighter-lamp',
+          image: 'assets/products/govee-uplighter-lamp.jpg',
           name: 'Govee Uplighter Smart Floor Lamp (Matter)',
           brand: 'Govee',
           category: 'Smart Home',
@@ -1029,6 +1064,7 @@
         },
         {
           id: 'sunbeam-heated-blanket',
+          image: 'assets/products/sunbeam-heated-blanket.jpg',
           name: 'Sunbeam Connected Heated Blanket (Queen)',
           brand: 'Sunbeam',
           category: 'Cozy Living',
@@ -1045,6 +1081,7 @@
         },
         {
           id: 'dyson-v8-cyclone',
+          image: 'assets/products/dyson-v8-cyclone.jpg',
           name: 'Dyson V8 Cyclone Cordless Stick Vacuum',
           brand: 'Dyson',
           category: 'Cleaning & Reset',
@@ -1262,6 +1299,33 @@ CREATE INDEX idx_trends_date_rank
           .replace(/'/g, '&#39;');
       }
 
+      // Retailer brand marks (colours + short label) for Amazon-style store buttons
+      const STORE_BRAND = {
+        'Walmart.ca':    { mark: 'W',  markClass: 'bg-[#0071CE] text-white',    label: 'Walmart' },
+        'Amazon.ca':     { mark: 'a',  markClass: 'bg-[#131921] text-[#FF9900]', label: 'Amazon.ca' },
+        'Canadian Tire': { mark: '▲',  markClass: 'bg-[#C8102E] text-white',    label: 'Canadian Tire' },
+        'Best Buy CA':   { mark: 'BB', markClass: 'bg-[#003DA5] text-[#FFE000]', label: 'Best Buy' },
+        'Home Depot CA': { mark: 'HD', markClass: 'bg-[#F96302] text-white',    label: 'Home Depot' },
+        'Costco.ca':     { mark: 'C',  markClass: 'bg-[#E31837] text-white',    label: 'Costco' },
+        'IKEA Canada':   { mark: 'IKEA', markClass: 'bg-[#0058A3] text-[#FFDB00]', label: 'IKEA' },
+        'Well.ca':       { mark: 'W',  markClass: 'bg-[#00A651] text-white',    label: 'Well.ca' },
+        'Govee CA':      { mark: 'G',  markClass: 'bg-[#111827] text-white',    label: 'Govee' }
+      };
+
+      function storeButtonHtml(store) {
+        const brand = STORE_BRAND[store.name] || { mark: escapeHtml((store.name || 'S').trim().charAt(0).toUpperCase()), markClass: 'bg-ink text-white', label: store.name };
+        return `<a href="${escapeHtml(store.url)}" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 pl-1 pr-2 py-1 rounded-lg bg-white hover:bg-canvas hover:border-ink/40 border border-borderline text-[11px] font-semibold text-ink chip-transition shadow-sm">
+          <span class="inline-flex items-center justify-center min-w-[20px] h-5 px-1 rounded-md text-[10px] font-extrabold tracking-tight ${brand.markClass}">${escapeHtml(brand.mark)}</span>
+          <span>${escapeHtml(brand.label)}</span>
+          <svg class="w-3 h-3 opacity-50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>`;
+      }
+
       // Compute active snapshot (supports simulated daily update preview)
       function getActiveProducts() {
         return liveProducts.map((p, idx) => {
@@ -1316,10 +1380,10 @@ CREATE INDEX idx_trends_date_rank
         const badgeText = document.getElementById('updatedBadgeText');
         const refreshLabel = document.getElementById('simulateRefreshLabel');
         if (state.simulatedDay === 0) {
-          badgeText.textContent = `Updated Daily • ${state.lastUpdatedLabel}`;
+          badgeText.textContent = state.lastUpdatedLabel;
           refreshLabel.textContent = 'Simulate Daily Update';
         } else {
-          badgeText.textContent = 'Preview Snapshot • Dec 28, 2026';
+          badgeText.textContent = 'Preview • Dec 28, 2026';
           refreshLabel.textContent = 'Back to Dec 27 Snapshot';
         }
       }
@@ -1406,23 +1470,17 @@ CREATE INDEX idx_trends_date_rank
             ? 'bg-maplesoft text-maple border-red-200'
             : 'bg-white/95 text-ink border-borderline';
 
-          const storeChips = item.stores.map((store) => {
-            return `<a href="${escapeHtml(store.url)}" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-canvas hover:bg-emeraldsoft hover:text-emeraldca hover:border-emerald-200 border border-borderline text-[11px] font-medium text-ink chip-transition">
-              <span>${escapeHtml(store.name)}</span>
-              <svg class="w-3 h-3 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                <polyline points="15 3 21 3 21 9"></polyline>
-                <line x1="10" y1="14" x2="21" y2="3"></line>
-              </svg>
-            </a>`;
-          }).join('');
+          const storeChips = item.stores.map((store) => storeButtonHtml(store)).join('');
 
           return `
             <article class="bg-white border border-borderline rounded-2xl overflow-hidden flex flex-col card-lift">
-              <!-- Editorial Visual Header -->
-              <div class="relative h-36 bg-gradient-to-br ${meta.bg} flex items-center justify-center border-b border-borderline/70">
-                <div class="${meta.iconColor} opacity-85">${meta.svg}</div>
+              <!-- Product Photo (Amazon-style, white backdrop; category art shows if a photo is missing) -->
+              <div class="relative h-44 bg-white flex items-center justify-center border-b border-borderline/70 overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-br ${meta.bg} flex items-center justify-center">
+                  <div class="${meta.iconColor} opacity-85">${meta.svg}</div>
+                </div>
+                ${item.image ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.name)}" loading="lazy" onerror="this.remove()"
+                  class="absolute inset-0 w-full h-full object-contain p-3 bg-white">` : ''}
 
                 <!-- Trend Rank Badge -->
                 <span class="absolute top-3 left-3 inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold border shadow-sm tabular ${rankStyle}">
@@ -1543,13 +1601,18 @@ CREATE INDEX idx_trends_date_rank
              </a>`
           : '';
 
+        const fpProduct = [...liveProducts, ...BASE_PRODUCTS].find((p) => p.id === fp.product_id);
+        const thumbHtml = `
+                <div class="hidden sm:flex relative w-24 h-24 rounded-2xl bg-gradient-to-br ${meta.bg} border border-borderline items-center justify-center shrink-0 overflow-hidden ${meta.iconColor}">
+                  ${meta.svg}
+                  ${fpProduct && fpProduct.image ? `<img src="${escapeHtml(fpProduct.image)}" alt="${escapeHtml(fpProduct.name)}" onerror="this.remove()" class="absolute inset-0 w-full h-full object-contain p-1.5 bg-white">` : ''}
+                </div>`;
+
         slot.innerHTML = `
           <div class="relative overflow-hidden rounded-2xl border border-emerald-200/90 bg-gradient-to-r from-emerald-50/90 via-white to-stone-50 shadow-sm p-4 sm:p-5">
             <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
               <div class="flex items-start gap-4 min-w-0">
-                <div class="hidden sm:flex w-14 h-14 rounded-2xl bg-gradient-to-br ${meta.bg} border border-borderline items-center justify-center shrink-0 ${meta.iconColor}">
-                  ${meta.svg}
-                </div>
+                ${thumbHtml}
                 <div class="min-w-0">
                   <div class="flex flex-wrap items-center gap-2 mb-1.5">
                     <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10.5px] font-bold uppercase tracking-wider bg-amber-50 text-amber-800 border border-amber-200">
@@ -1615,6 +1678,12 @@ CREATE INDEX idx_trends_date_rank
 
       // ---------- Event Wiring ----------
       function bindEvents() {
+        const shareCopyBtn = document.getElementById('shareCopyBtn');
+        if (shareCopyBtn) {
+          shareCopyBtn.addEventListener('click', () => {
+            copyText('https://mapleaisle.ca', 'Link copied — share the finds!');
+          });
+        }
         document.getElementById('brandBtn').addEventListener('click', () => {
           state.view = 'discover';
           renderHeader();
