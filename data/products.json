@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-28T02:10:17Z",
-  "last_updated_label": "Dec 28, 2026",
-  "source_mode": "live_rss_enriched",
+  "last_updated_iso": "2026-12-27T11:00:00Z",
+  "last_updated_label": "Dec 27, 2026",
+  "source_mode": "verified_seed",
   "products": [
     {
       "id": "bissell-little-green",
@@ -23,7 +23,7 @@
         },
         {
           "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=BISSELL+Little+Green+Portable+Carpet+Cleaner"
+          "url": "https://www.amazon.ca/s?k=BISSELL+Little+Green+Portable+Carpet+Cleaner&tag=mapleaisle1019-20"
         },
         {
           "name": "Canadian Tire",
@@ -52,7 +52,7 @@
         },
         {
           "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Ninja+Crispi+FN100CWH"
+          "url": "https://www.amazon.ca/s?k=Ninja+Crispi+FN100CWH&tag=mapleaisle1019-20"
         },
         {
           "name": "Best Buy CA",
@@ -85,7 +85,7 @@
         },
         {
           "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Vileda+EasyWring+RinseClean+Spin+Mop"
+          "url": "https://www.amazon.ca/s?k=Vileda+EasyWring+RinseClean+Spin+Mop&tag=mapleaisle1019-20"
         }
       ]
     },
@@ -110,7 +110,7 @@
         },
         {
           "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=ecobee+Smart+Thermostat+Enhanced"
+          "url": "https://www.amazon.ca/s?k=ecobee+Smart+Thermostat+Enhanced&tag=mapleaisle1019-20"
         },
         {
           "name": "Costco.ca",
@@ -135,7 +135,7 @@
         },
         {
           "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Levoit+Classic+160+humidifier"
+          "url": "https://www.amazon.ca/s?k=Levoit+Classic+160+humidifier&tag=mapleaisle1019-20"
         },
         {
           "name": "Best Buy CA",
@@ -160,7 +160,7 @@
         },
         {
           "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=The+Pink+Stuff+Miracle+Cleaning+Paste"
+          "url": "https://www.amazon.ca/s?k=The+Pink+Stuff+Miracle+Cleaning+Paste&tag=mapleaisle1019-20"
         },
         {
           "name": "Canadian Tire",
@@ -206,7 +206,7 @@
         },
         {
           "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Moss+Creek+Wool+Dryer+Balls"
+          "url": "https://www.amazon.ca/s?k=Moss+Creek+Wool+Dryer+Balls&tag=mapleaisle1019-20"
         }
       ]
     },
@@ -231,7 +231,7 @@
         },
         {
           "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=TP-Link+Tapo+Mini+Smart+Plug+4+pack"
+          "url": "https://www.amazon.ca/s?k=TP-Link+Tapo+Mini+Smart+Plug+4+pack&tag=mapleaisle1019-20"
         }
       ]
     },
@@ -252,7 +252,7 @@
         },
         {
           "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Bar+Keepers+Friend+Soft+Cleanser"
+          "url": "https://www.amazon.ca/s?k=Bar+Keepers+Friend+Soft+Cleanser&tag=mapleaisle1019-20"
         },
         {
           "name": "Canadian Tire",
@@ -323,7 +323,7 @@
         },
         {
           "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Tru+Earth+Laundry+Detergent+Eco-Strips"
+          "url": "https://www.amazon.ca/s?k=Tru+Earth+Laundry+Detergent+Eco-Strips&tag=mapleaisle1019-20"
         }
       ]
     },
@@ -340,7 +340,7 @@
       "stores": [
         {
           "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Govee+Uplighter+Floor+Lamp"
+          "url": "https://www.amazon.ca/s?k=Govee+Uplighter+Floor+Lamp&tag=mapleaisle1019-20"
         },
         {
           "name": "Best Buy CA",
@@ -373,7 +373,7 @@
         },
         {
           "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Sunbeam+Connected+Heated+Blanket"
+          "url": "https://www.amazon.ca/s?k=Sunbeam+Connected+Heated+Blanket&tag=mapleaisle1019-20"
         }
       ]
     },
@@ -416,7 +416,7 @@
     "ctaUrl": "https://www.homedepot.ca/en/home/categories/appliances/heating-cooling-and-air-quality/thermostats/f/ecobee/ubq-l7v",
     "secondaryStore": {
       "name": "Amazon.ca",
-      "url": "https://www.amazon.ca/s?k=ecobee+Smart+Thermostat+Enhanced"
+      "url": "https://www.amazon.ca/s?k=ecobee+Smart+Thermostat+Enhanced&tag=mapleaisle1019-20"
     }
   }
 }
