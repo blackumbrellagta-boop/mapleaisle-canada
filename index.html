@@ -772,6 +772,21 @@
     </div>
   </footer>
 
+  <!-- Product Detail Modal -->
+  <div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalProductName">
+    <div id="productModalBackdrop" class="absolute inset-0 bg-black/60"></div>
+    <div class="relative bg-white rounded-2xl shadow-2xl w-full max-w-lg max-h-[90vh] overflow-y-auto">
+      <button type="button" id="productModalClose" aria-label="Close product details"
+        class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-white/95 border border-borderline text-ink shadow-sm flex items-center justify-center hover:text-maple chip-transition">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div id="productModalContent"></div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toast" role="status" aria-live="polite"
     class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200 bg-ink text-white text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-2">
@@ -838,6 +853,7 @@
           trendScore: 98,
           interestDelta: 142,
           whyTrending: 'Post-holiday spill resets & winter boot salt stains driving #1 cleaning searches.',
+          description: 'A compact, portable spot cleaner from BISSELL that sprays cleaning solution, scrubs, and suctions dirty water out of carpets, upholstery, stairs and car interiors. Its small footprint and carry handle make it easy to store and pull out for quick spill and pet-mess cleanups.',
           stores: [
             { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/c/kp/bissell-little-green' },
             { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=BISSELL+Little+Green+Portable+Carpet+Cleaner&tag=mapleaisle1019-20' },
@@ -856,6 +872,7 @@
           trendScore: 96,
           interestDelta: 128,
           whyTrending: 'Compact glass-container air frying saves counter space in condos and apartments.',
+          description: 'Ninja\'s portable cooking system pairs a powered air-fryer pod with glass cooking containers, so food crisps in the same vessel it can be served and stored in. The compact design suits small kitchens, condos and offices where counter space is tight.',
           stores: [
             { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/browse/appliances/small-appliances/fryers/air-fryers/10018_21074_32669_6000198293789?facet=brand%3ANinja' },
             { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Ninja+Crispi+FN100CWH&tag=mapleaisle1019-20' },
@@ -874,6 +891,7 @@
           trendScore: 94,
           interestDelta: 114,
           whyTrending: 'Separate clean-and-dirty water tank system going viral for winter slush cleanups.',
+          description: 'A spin mop system from Vileda with a two-tank bucket that keeps clean and dirty water separate while you mop. The foot-pedal wringer controls how wet the microfibre mop head gets, so floors dry faster with less effort.',
           stores: [
             { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/c/kp/vileda-spin-mop' },
             { name: 'Canadian Tire', url: 'https://www.canadiantire.ca/en/search-results.html?q=vileda+easywring+rinseclean' },
@@ -891,6 +909,7 @@
           trendScore: 92,
           interestDelta: 96,
           whyTrending: 'Canadian homeowners cutting peak winter heating bills with smart scheduling.',
+          description: 'A Wi-Fi smart thermostat from ecobee that adjusts heating and cooling around your routine to save energy while you are away. It works with major smart-home platforms and can be controlled from the wall unit, the ecobee app, or by voice.',
           stores: [
             { name: 'Home Depot CA', url: 'https://www.homedepot.ca/en/home/categories/appliances/heating-cooling-and-air-quality/thermostats/f/ecobee/ubq-l7v' },
             { name: 'Best Buy CA', url: 'https://www.bestbuy.ca/en-ca/search?search=ecobee+smart+thermostat' },
@@ -909,6 +928,7 @@
           trendScore: 90,
           interestDelta: 109,
           whyTrending: 'Top-fill cool mist relief as dry furnace air peaks across Canadian provinces.',
+          description: 'A 2.5-litre top-fill humidifier from Levoit that adds cool mist to bedrooms, nurseries and offices. The top-fill tank is easy to refill and clean, and the unit runs quietly enough for overnight use.',
           stores: [
             { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/c/brand/levoit' },
             { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Levoit+Classic+160+humidifier&tag=mapleaisle1019-20' },
@@ -926,6 +946,7 @@
           trendScore: 89,
           interestDelta: 88,
           whyTrending: 'Repeat #CleanTok favourite for stovetops, baked-on sheet pans, and grout.',
+          description: 'A mildly abrasive cleaning paste from Star Drops, sold as The Pink Stuff, for scrubbing grime off cookers, sinks, tiles, saucepans and other hard surfaces. A little paste on a cloth or sponge goes a long way on tough, baked-on marks.',
           stores: [
             { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/ip/Bar-Keepers-Friend-26-oz-Soft-Cleanser/6000196001924' },
             { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=The+Pink+Stuff+Miracle+Cleaning+Paste&tag=mapleaisle1019-20' },
@@ -944,6 +965,7 @@
           trendScore: 87,
           interestDelta: 74,
           whyTrending: 'Small-space steel cart trending for coffee stations, pantries, and craft nooks.',
+          description: 'A slim three-tier rolling cart from IKEA that tucks into narrow gaps in kitchens, bathrooms and laundry rooms. The steel frame and smooth castors make it easy to move extra storage wherever it is needed.',
           stores: [
             { name: 'IKEA Canada', url: 'https://www.ikea.com/ca/en/p/nissafors-utility-cart-black-20399777/' }
           ]
@@ -959,6 +981,7 @@
           trendScore: 85,
           interestDelta: 69,
           whyTrending: 'Low-waste dryer sheet swap that cuts drying time and winter static.',
+          description: 'A set of three dryer balls made from pure wool by Moss Creek Wool Works, in a natural grey colour. Tossed in with a load, they help separate laundry so warm air circulates better, which can shorten drying time and soften fabrics without dryer sheets.',
           stores: [
             { name: 'Well.ca', url: 'https://well.ca/products/moss-creek-wool-works-wool-dryer_106587.html' },
             { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Moss+Creek+Wool+Dryer+Balls&tag=mapleaisle1019-20' }
@@ -975,6 +998,7 @@
           trendScore: 84,
           interestDelta: 81,
           whyTrending: 'Easy automation for holiday lights, floor lamps, and winter space-saving routines.',
+          description: 'A four-pack of TP-Link Tapo mini smart plugs that turn ordinary lamps and appliances into app-controlled devices. Each plug connects over Wi-Fi for schedules, timers and voice control, and the compact body leaves the neighbouring outlet free.',
           stores: [
             { name: 'Best Buy CA', url: 'https://www.bestbuy.ca/en-ca/product/smart-plug-mini-by-tp-link-smart-home-wifi-outlet-works-with-alexa-echo-and-google-home-no-hub-required-remote-control-2-4ghz-wifi-required-15-amp-ul-certified-2-pack/19363326' },
             { name: 'Home Depot CA', url: 'https://www.homedepot.ca/product/tp-link-kasa-smart-wi-fi-plug-lite-3-pack-white/1001650045' },
@@ -992,6 +1016,7 @@
           trendScore: 83,
           interestDelta: 65,
           whyTrending: 'Squeeze-bottle favourite for stainless sinks, cookware, and hard-water rings.',
+          description: 'A 26 oz bottle of Bar Keepers Friend soft cleanser, a liquid formula for cleaning stainless steel, porcelain, ceramic, copper and other hard surfaces. It is commonly used to lift rust stains, tarnish and cooked-on residue from sinks, cookware and cooktops.',
           stores: [
             { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/ip/Bar-Keepers-Friend-26-oz-Soft-Cleanser/6000196001924' },
             { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Bar+Keepers+Friend+Soft+Cleanser&tag=mapleaisle1019-20' },
@@ -1009,6 +1034,7 @@
           trendScore: 82,
           interestDelta: 93,
           whyTrending: 'Home café upgrade surging as shoppers brew lattes instead of daily takeout.',
+          description: 'A Nespresso Vertuo Next coffee machine by De\'Longhi, sold here as a deluxe bundle, that brews both espresso and full cups of coffee from Vertuo capsules. The machine reads each capsule and adjusts brewing automatically, heating up quickly for single-serve coffee at home.',
           stores: [
             { name: 'Costco.ca', url: 'https://www.costco.ca/coffee-espresso-makers.html' },
             { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/browse/appliances/small-appliances/coffee-espresso-tea/coffee-makers/10018_21074_6000198663483_6000209085672' },
@@ -1026,6 +1052,7 @@
           trendScore: 80,
           interestDelta: 58,
           whyTrending: 'Popular rolling organizer for entryways, bathroom resets, and home desks.',
+          description: 'A sturdy three-tier utility cart from IKEA with lockable casters, so it rolls where you need it and stays put when you do not. It is a popular pick for craft supplies, kitchen extras, nursery gear and home-office storage.',
           stores: [
             { name: 'IKEA Canada', url: 'https://www.ikea.com/ca/en/p/raskog-utility-cart-white-00586789/' }
           ]
@@ -1041,6 +1068,7 @@
           trendScore: 79,
           interestDelta: 62,
           whyTrending: 'Plastic-free, space-saving Canadian detergent strips trending for condo laundry.',
+          description: 'Pre-measured laundry detergent strips from Tru Earth; this pack covers 64 loads with no liquid and no measuring. Each strip dissolves in the wash, and the lightweight envelope takes up a fraction of the space of a detergent jug.',
           stores: [
             { name: 'Well.ca', url: 'https://well.ca/searchresult.html?keyword=tru+earth+laundry+strips' },
             { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/ip/Smart-Strips-Laundry-Detergent-Strips-100-Loads-FRESH-BREEZE-Hypoallergenic-Eco-Friendly-Plastic-Free-Compostable-Sheets-Ultra-Concentrated-Sensitive/70YNVLG5TVJ4' },
@@ -1058,6 +1086,7 @@
           trendScore: 77,
           interestDelta: 79,
           whyTrending: 'Tri-zone ripple wall lighting brightening short December evenings indoors.',
+          description: 'A smart floor lamp from Govee that washes walls and ceilings with uplight while offering app and voice control. It supports Matter for smart-home setups, with adjustable brightness and colour scenes for living rooms and bedrooms.',
           stores: [
             { name: 'Amazon.ca', url: 'https://www.amazon.ca/s?k=Govee+Uplighter+Floor+Lamp&tag=mapleaisle1019-20' },
             { name: 'Best Buy CA', url: 'https://www.bestbuy.ca/en-ca/search?search=govee+floor+lamp' },
@@ -1075,6 +1104,7 @@
           trendScore: 76,
           interestDelta: 84,
           whyTrending: 'Cozy winter essential for warming beds fast before turning the thermostat down.',
+          description: 'A queen-size heated blanket from Sunbeam with connected controls, so warmth can be adjusted from an app or by voice. Multiple heat settings make it easy to take the chill off the bed before sleep or stay warm through a cold night.',
           stores: [
             { name: 'Walmart.ca', url: 'https://www.walmart.ca/en/browse/home/bedding-bedding-sets/blankets-throws/electric-blankets/10006_20065_6000199762805_6000199762815' },
             { name: 'Canadian Tire', url: 'https://www.canadiantire.ca/en/search-results.html?q=sunbeam+heated+blanket' },
@@ -1092,6 +1122,7 @@
           trendScore: 75,
           interestDelta: 102,
           whyTrending: 'Deep post-holiday markdown making cordless pet-hair cleanup more accessible.',
+          description: 'A cordless stick vacuum from Dyson that converts to a handheld for stairs, upholstery and car interiors. Whole-machine filtration helps trap fine dust, and the bin empties with a hygienic point-and-shoot mechanism.',
           stores: [
             { name: 'Costco.ca', url: 'https://www.costco.ca/handheld-stick-vacuums.html?refine=%7C%7CBrand_attr-Dyson' },
             { name: 'Best Buy CA', url: 'https://www.bestbuy.ca/en-ca/search?search=dyson+v8+cordless' },
@@ -1492,7 +1523,7 @@ CREATE INDEX idx_trends_date_rank
           return `
             <article class="bg-white border border-borderline rounded-2xl overflow-hidden flex flex-col card-lift">
               <!-- Product Photo (Amazon-style, white backdrop; category art shows if a photo is missing) -->
-              <div class="relative h-44 bg-white flex items-center justify-center border-b border-borderline/70 overflow-hidden">
+              <div class="relative h-44 bg-white flex items-center justify-center border-b border-borderline/70 overflow-hidden cursor-pointer" data-detail-id="${escapeHtml(item.id)}" role="button" tabindex="0" aria-label="View details for ${escapeHtml(item.name)}" title="View details">
                 <div class="absolute inset-0 bg-gradient-to-br ${meta.bg} flex items-center justify-center">
                   <div class="${meta.iconColor} opacity-85">${meta.svg}</div>
                 </div>
@@ -1517,6 +1548,12 @@ CREATE INDEX idx_trends_date_rank
                   <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
                   +${item.interestDelta}% interest
                 </span>
+
+                <!-- Details Hint Chip -->
+                <span class="absolute bottom-2.5 right-3 inline-flex items-center gap-0.5 px-2 py-0.5 rounded-md bg-ink/80 text-white text-[11px] font-semibold pointer-events-none">
+                  Details
+                  <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </span>
               </div>
 
               <!-- Card Body -->
@@ -1526,7 +1563,7 @@ CREATE INDEX idx_trends_date_rank
                   <span class="text-[11px] font-medium text-muted">${escapeHtml(item.brand)}</span>
                 </div>
 
-                <h3 class="font-bold text-[15px] leading-snug text-ink mb-1.5">
+                <h3 class="font-bold text-[15px] leading-snug text-ink mb-1.5 cursor-pointer hover:text-maple chip-transition" data-detail-id="${escapeHtml(item.id)}" role="button" tabindex="0" aria-label="View details for ${escapeHtml(item.name)}" title="View details">
                   ${escapeHtml(item.name)}
                 </h3>
 
@@ -1552,6 +1589,92 @@ CREATE INDEX idx_trends_date_rank
               </div>
             </article>`;
         }).join('');
+      }
+
+      // ---------- Product Detail Modal ----------
+      let modalReturnFocus = null;
+
+      function openProductDetail(id) {
+        const item = getActiveProducts().find((p) => p.id === id)
+          || liveProducts.find((p) => p.id === id)
+          || BASE_PRODUCTS.find((p) => p.id === id);
+        if (!item) return;
+        const meta = CATEGORY_META[item.category] || CATEGORY_META['Organization'];
+        const storeChips = (item.stores || []).map((store) => storeButtonHtml(store)).join('');
+
+        const dropHtml = item.priceDrop && item.previousPrice
+          ? `<div class="mb-2">
+               <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-maplesoft text-maple border border-red-200">
+                 <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"></polyline><polyline points="17 18 23 18 23 12"></polyline></svg>
+                 Price drop \u2014 was ${formatCAD(item.previousPrice)}
+               </span>
+             </div>`
+          : '';
+        const lowHtml = Number(item.priceHistoryDays || 0) >= 2 && item.lowestPrice30d
+          ? `<div class="text-[11px] font-semibold ${item.atLowest30d ? 'text-maple' : 'text-muted'} mb-2">Lowest in 30 days: ${formatCAD(item.lowestPrice30d)}${item.atLowest30d ? ' \u2014 at its 30-day low now' : ''}</div>`
+          : '';
+
+        const history = Array.isArray(item.priceHistory) ? item.priceHistory : [];
+        const historyHtml = history.length
+          ? `<div class="mt-4">
+               <h4 class="text-xs font-bold text-ink uppercase tracking-wide mb-1.5">Price history (recorded)</h4>
+               <ul class="text-xs text-muted space-y-0.5">
+                 ${history.map((pt) => `<li class="flex justify-between gap-4"><span>${escapeHtml(String(pt.date))}</span><span class="font-semibold text-ink tabular">${formatCAD(pt.price)}</span></li>`).join('')}
+               </ul>
+             </div>`
+          : '';
+
+        document.getElementById('productModalContent').innerHTML = `
+          <div class="relative h-60 bg-white flex items-center justify-center border-b border-borderline/70 overflow-hidden rounded-t-2xl">
+            <div class="absolute inset-0 bg-gradient-to-br ${meta.bg} flex items-center justify-center">
+              <div class="${meta.iconColor} opacity-85">${meta.svg}</div>
+            </div>
+            ${item.image ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.name)}" onerror="this.remove()"
+              class="absolute inset-0 w-full h-full object-contain p-4 bg-white">` : ''}
+          </div>
+          <div class="p-5">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium border ${meta.pill}">${escapeHtml(item.category)}</span>
+              <span class="text-[11px] font-medium text-muted">${escapeHtml(item.brand)}</span>
+            </div>
+            <h3 id="modalProductName" class="font-bold text-lg leading-snug text-ink mb-2">${escapeHtml(item.name)}</h3>
+            ${item.description ? `<p class="text-sm text-ink/80 leading-relaxed mb-3">${escapeHtml(item.description)}</p>` : ''}
+            <p class="text-xs text-muted leading-relaxed mb-4"><span class="font-semibold text-ink">Why it's trending:</span> ${escapeHtml(item.whyTrending)}</p>
+            <div class="pt-3 border-t border-borderline/70">
+              <div class="flex items-baseline justify-between gap-2 mb-3">
+                <div>
+                  <span class="text-2xl font-extrabold text-ink tabular">${formatCAD(item.price)}</span>
+                  <span class="text-[11px] font-semibold text-muted ml-1">CAD</span>
+                </div>
+                <span class="text-[11px] text-muted">${escapeHtml(item.priceNote || '')}</span>
+              </div>
+              ${dropHtml}
+              ${lowHtml}
+              <div class="flex flex-wrap gap-1.5">
+                ${storeChips}
+              </div>
+              ${historyHtml}
+            </div>
+          </div>`;
+
+        const modal = document.getElementById('productModal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+        modalReturnFocus = document.activeElement;
+        document.getElementById('productModalClose').focus();
+      }
+
+      function closeProductDetail() {
+        const modal = document.getElementById('productModal');
+        if (!modal || modal.classList.contains('hidden')) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+        if (modalReturnFocus && typeof modalReturnFocus.focus === 'function') {
+          modalReturnFocus.focus();
+        }
+        modalReturnFocus = null;
       }
 
       function renderPipelineTabs() {
@@ -1765,18 +1888,40 @@ CREATE INDEX idx_trends_date_rank
 
         document.getElementById('productGrid').addEventListener('click', (e) => {
           const saveBtn = e.target.closest('.save-btn');
-          if (!saveBtn) return;
-          const id = saveBtn.dataset.saveId;
-          if (!id) return;
-          if (savedIds.has(id)) {
-            savedIds.delete(id);
-            showToast('Removed from watchlist');
-          } else {
-            savedIds.add(id);
-            showToast('Saved to watchlist');
+          if (saveBtn) {
+            const id = saveBtn.dataset.saveId;
+            if (!id) return;
+            if (savedIds.has(id)) {
+              savedIds.delete(id);
+              showToast('Removed from watchlist');
+            } else {
+              savedIds.add(id);
+              showToast('Saved to watchlist');
+            }
+            persistSaved();
+            renderAll();
+            return;
           }
-          persistSaved();
-          renderAll();
+          const detailEl = e.target.closest('[data-detail-id]');
+          if (detailEl) {
+            openProductDetail(detailEl.dataset.detailId);
+          }
+        });
+
+        document.getElementById('productGrid').addEventListener('keydown', (e) => {
+          if (e.key !== 'Enter' && e.key !== ' ') return;
+          if (e.target.closest('.save-btn')) return;
+          const detailEl = e.target.closest('[data-detail-id]');
+          if (detailEl) {
+            e.preventDefault();
+            openProductDetail(detailEl.dataset.detailId);
+          }
+        });
+
+        document.getElementById('productModalClose').addEventListener('click', closeProductDetail);
+        document.getElementById('productModalBackdrop').addEventListener('click', closeProductDetail);
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') closeProductDetail();
         });
 
         document.getElementById('clearFiltersBtn').addEventListener('click', resetFilters);

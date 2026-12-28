@@ -59,7 +59,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A compact, portable spot cleaner from BISSELL that sprays cleaning solution, scrubs, and suctions dirty water out of carpets, upholstery, stairs and car interiors. Its small footprint and carry handle make it easy to store and pull out for quick spill and pet-mess cleanups."
     },
     {
       "id": "ninja-crispi-fn100cwh",
@@ -104,7 +105,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "Ninja's portable cooking system pairs a powered air-fryer pod with glass cooking containers, so food crisps in the same vessel it can be served and stored in. The compact design suits small kitchens, condos and offices where counter space is tight."
     },
     {
       "id": "vileda-easywring-rinseclean",
@@ -145,7 +147,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A spin mop system from Vileda with a two-tank bucket that keeps clean and dirty water separate while you mop. The foot-pedal wringer controls how wet the microfibre mop head gets, so floors dry faster with less effort."
     },
     {
       "id": "ecobee-smart-enhanced",
@@ -153,7 +156,7 @@
       "name": "ecobee Smart Thermostat Enhanced",
       "brand": "ecobee",
       "category": "Smart Home",
-      "price": 209.99,
+      "price": 173.0,
       "priceNote": "ENERGY STAR certified",
       "trendScore": 72,
       "interestDelta": 16,
@@ -182,15 +185,16 @@
       "priceHistory": [
         {
           "date": "2026-12-28",
-          "price": 209.99
+          "price": 173.0
         }
       ],
-      "lowestPrice30d": 209.99,
+      "lowestPrice30d": 173.0,
       "lowestPrice30dDate": "2026-12-28",
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A Wi-Fi smart thermostat from ecobee that adjusts heating and cooling around your routine to save energy while you are away. It works with major smart-home platforms and can be controlled from the wall unit, the ecobee app, or by voice."
     },
     {
       "id": "levoit-classic-160",
@@ -231,7 +235,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A 2.5-litre top-fill humidifier from Levoit that adds cool mist to bedrooms, nurseries and offices. The top-fill tank is easy to refill and clean, and the unit runs quietly enough for overnight use."
     },
     {
       "id": "pink-stuff-paste",
@@ -276,7 +281,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A mildly abrasive cleaning paste from Star Drops, sold as The Pink Stuff, for scrubbing grime off cookers, sinks, tiles, saucepans and other hard surfaces. A little paste on a cloth or sponge goes a long way on tough, baked-on marks."
     },
     {
       "id": "ikea-nissafors",
@@ -311,7 +317,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A slim three-tier rolling cart from IKEA that tucks into narrow gaps in kitchens, bathrooms and laundry rooms. The steel frame and smooth castors make it easy to move extra storage wherever it is needed."
     },
     {
       "id": "moss-creek-dryer-balls",
@@ -348,7 +355,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A set of three dryer balls made from pure wool by Moss Creek Wool Works, in a natural grey colour. Tossed in with a load, they help separate laundry so warm air circulates better, which can shorten drying time and soften fabrics without dryer sheets."
     },
     {
       "id": "tp-link-tapo-plug-4pk",
@@ -389,7 +397,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A four-pack of TP-Link Tapo mini smart plugs that turn ordinary lamps and appliances into app-controlled devices. Each plug connects over Wi-Fi for schedules, timers and voice control, and the compact body leaves the neighbouring outlet free."
     },
     {
       "id": "skubb-box-set-of-6-white",
@@ -425,7 +434,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A set of six fabric storage boxes from IKEA in assorted sizes, for sorting clothes, accessories and seasonal items in wardrobes and drawers. They fold flat when not in use and have handles for pulling them out easily."
     },
     {
       "id": "annons-5-piece-cookware-set-glass-stainless-steel",
@@ -461,7 +471,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A five-piece cookware set from IKEA made from stainless steel with glass lids, covering the basics for everyday boiling, simmering and sauteing. The glass lids let you keep an eye on food without lifting them and losing heat."
     },
     {
       "id": "bar-keepers-friend-soft",
@@ -502,7 +513,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A 26 oz bottle of Bar Keepers Friend soft cleanser, a liquid formula for cleaning stainless steel, porcelain, ceramic, copper and other hard surfaces. It is commonly used to lift rust stains, tarnish and cooked-on residue from sinks, cookware and cooktops."
     },
     {
       "id": "nojig-organizer-plastic-beige",
@@ -538,7 +550,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A beige plastic organizer from IKEA sized to tidy drawers, shelves and cupboards. Use it to corral small items like batteries, cables, cosmetics or cutlery so they stop sliding around loose."
     },
     {
       "id": "ikea-365-frying-pan-stainless-steel-non-stick-coating",
@@ -574,7 +587,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A stainless steel frying pan from the IKEA 365+ range with a non-stick coating, for everyday frying with less sticking and easier cleanup. It suits eggs, fish, vegetables and other foods that tend to catch on uncoated pans."
     },
     {
       "id": "nespresso-vertuo-next",
@@ -615,7 +629,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A Nespresso Vertuo Next coffee machine by De'Longhi, sold here as a deluxe bundle, that brews both espresso and full cups of coffee from Vertuo capsules. The machine reads each capsule and adjusts brewing automatically, heating up quickly for single-serve coffee at home."
     },
     {
       "id": "bekvaem-step-stool-beech",
@@ -651,7 +666,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A solid beech step stool from IKEA that gives a stable boost for reaching high shelves and cupboards. The hand-hole in the top step makes it easy to carry from room to room."
     },
     {
       "id": "upphetta-french-press-coffee-maker-glass-stainless-steel",
@@ -687,7 +703,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A French press coffee maker from IKEA with a glass jug and stainless steel parts, for brewing rich, full-bodied coffee or loose-leaf tea. Add grounds and hot water, let it steep, then press the plunger down slowly."
     },
     {
       "id": "vesken-cart-white",
@@ -723,7 +740,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A compact four-tier cart from IKEA in white plastic, sized for tight bathroom corners and other small spaces. The open shelves hold toiletries, cleaning supplies or pantry extras and wipe clean easily."
     },
     {
       "id": "riklig-teapot-glass",
@@ -759,7 +777,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A glass teapot from IKEA that lets you watch loose-leaf and flowering teas steep as they brew. Glass does not hold flavours from previous brews, so each pot tastes clean."
     },
     {
       "id": "hallbar-bin-with-lid-light-gray",
@@ -795,7 +814,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A lidded bin from IKEA in light grey, designed to make sorting recycling and household waste simpler. The lid helps contain odours, and the size works well under a sink or beside a desk."
     },
     {
       "id": "korken-jar-with-lid-clear-glass",
@@ -831,7 +851,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A clear glass jar from IKEA with an airtight lid, made for storing dry goods like pasta, rice, coffee and baking supplies. The transparent glass makes it easy to see what is inside and when it is time to refill."
     },
     {
       "id": "ikea-raskog-cart",
@@ -866,7 +887,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A sturdy three-tier utility cart from IKEA with lockable casters, so it rolls where you need it and stays put when you do not. It is a popular pick for craft supplies, kitchen extras, nursery gear and home-office storage."
     },
     {
       "id": "fniss-trash-can-white",
@@ -902,7 +924,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A small, simple trash can from IKEA in white plastic. Its compact size fits bathrooms, bedrooms and beside desks, and the smooth surface wipes clean in seconds."
     },
     {
       "id": "ikea-365-food-container-with-lid-rectangular-glass",
@@ -938,7 +961,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A rectangular glass food container from the IKEA 365+ range with a snap-on lid, for storing leftovers and meal prep in the fridge or freezer. Glass resists stains and odours, and the container can go straight from storage to the table."
     },
     {
       "id": "tru-earth-eco-strips",
@@ -979,7 +1003,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "Pre-measured laundry detergent strips from Tru Earth; this pack covers 64 loads with no liquid and no measuring. Each strip dissolves in the wash, and the lightweight envelope takes up a fraction of the space of a detergent jug."
     },
     {
       "id": "vardagen-jar-with-lid-clear-glass",
@@ -1015,7 +1040,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A clear glass storage jar from IKEA with a lid, suited to flour, sugar, grains and other pantry staples. The simple, traditional shape looks at home on open shelves and countertops."
     },
     {
       "id": "grillplats-plug-smart",
@@ -1051,7 +1077,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A smart plug from IKEA that lets you switch lamps and small appliances on and off remotely or on a schedule. It works with IKEA's smart-home system and can be controlled through the app or a wireless remote."
     },
     {
       "id": "aptitlig-chopping-board-bamboo",
@@ -1087,7 +1114,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A bamboo chopping board from IKEA for everyday slicing, dicing and prep work. Bamboo is lightweight and durable, and the board is easy to wash and store between uses."
     },
     {
       "id": "govee-uplighter-lamp",
@@ -1130,7 +1158,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A smart floor lamp from Govee that washes walls and ceilings with uplight while offering app and voice control. It supports Matter for smart-home setups, with adjustable brightness and colour scenes for living rooms and bedrooms."
     },
     {
       "id": "foernuftig-air-purifier-white",
@@ -1166,7 +1195,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "An air purifier from IKEA designed to help clear dust, pollen and odours from indoor air. Its compact, fabric-fronted design blends into living rooms and bedrooms, and it can be fitted with particle or gas filters."
     },
     {
       "id": "sunbeam-heated-blanket",
@@ -1207,7 +1237,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A queen-size heated blanket from Sunbeam with connected controls, so warmth can be adjusted from an app or by voice. Multiple heat settings make it easy to take the chill off the bed before sleep or stay warm through a cold night."
     },
     {
       "id": "uppatvind-air-purifier-beige",
@@ -1243,7 +1274,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A small, portable air purifier from IKEA in beige that helps reduce dust and pollen in a single room. Its compact size makes it easy to move between a bedroom, nursery and home office."
     },
     {
       "id": "aendlig-3-piece-knife-set-light-gray-white",
@@ -1279,7 +1311,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A three-piece knife set from IKEA covering the core knives most home cooks reach for daily. The light grey and white handles give the set a clean, coordinated look on the counter."
     },
     {
       "id": "dyson-v8-cyclone",
@@ -1320,7 +1353,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A cordless stick vacuum from Dyson that converts to a handheld for stairs, upholstery and car interiors. Whole-machine filtration helps trap fine dust, and the bin empties with a hygienic point-and-shoot mechanism."
     },
     {
       "id": "solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal-white",
@@ -1356,7 +1390,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "An E26 LED bulb from IKEA's SOLHETTA range, rated at 800 lumens in an opal white globe, roughly the output of a 60-watt incandescent bulb. It is dimmable and gives warm, even light for table lamps, pendants and ceiling fixtures while using far less energy."
     },
     {
       "id": "genomsnitt-scale",
@@ -1392,7 +1427,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A digital kitchen scale from IKEA for weighing ingredients while cooking and baking. A flat, easy-clean surface and simple controls make it handy for portioning, coffee brewing and recipe prep."
     },
     {
       "id": "kajplats-led-bulb-e26-1100-lumen-smart-color-and-white-spectrum-globe-opal-white",
@@ -1428,7 +1464,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A smart E26 LED bulb from IKEA's KAJPLATS range, rated at 1100 lumens with adjustable white tones and colour. Paired with a remote control or IKEA's smart-home hub, it lets you dim the lights and change the mood of a room without getting up."
     },
     {
       "id": "mixtur-oven-serving-dish-clear-glass",
@@ -1464,7 +1501,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A clear glass oven and serving dish from IKEA that goes from oven to table in one piece. Glass heats evenly and does not absorb food odours or colours, making it a reliable choice for gratins, roasts and baked pasta."
     },
     {
       "id": "hornmal-throw-off-white",
@@ -1500,7 +1538,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A soft throw blanket from IKEA in off-white, sized for draping over a sofa or the foot of a bed. It adds a layer of warmth and texture to living rooms and bedrooms through the colder months."
     },
     {
       "id": "flundra-dish-drainer-white",
@@ -1536,7 +1575,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A white plastic dish drainer from IKEA that holds plates, bowls and cutlery while they air-dry beside the sink. Its compact footprint suits smaller kitchens, and the plastic wipes clean easily."
     },
     {
       "id": "vitmossa-throw-gray",
@@ -1572,7 +1612,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A budget-friendly grey throw from IKEA for extra warmth on the couch or as a spare layer for guests. The lightweight fabric is easy to fold, store and wash."
     },
     {
       "id": "rinnig-dish-brush-gray",
@@ -1608,7 +1649,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A dish brush from IKEA for scrubbing plates, pots and pans at the sink. The handle keeps your hands out of the dishwater, and the brush is easy to rinse and set aside between washes."
     },
     {
       "id": "pepprig-dust-pan-and-brush-gray",
@@ -1644,7 +1686,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A dustpan and brush set from IKEA for quick floor cleanups around the home. The brush nests into the pan for compact storage, and the slim profile tucks into a cupboard or hangs from a hook."
     },
     {
       "id": "tisken-hook-with-suction-cup-white",
@@ -1680,7 +1723,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A hook from IKEA that attaches to smooth surfaces like tile and glass with a strong suction cup, no drilling or screws needed. It is handy for towels and bathroom accessories, and it removes without leaving marks."
     },
     {
       "id": "pepprig-microfibre-cloth",
@@ -1716,7 +1760,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A microfibre cleaning cloth from IKEA for wiping counters, glass, stainless steel and screens. Microfibre lifts dust and grease with just water or a little cleaner, and the cloth can be washed and reused many times."
     },
     {
       "id": "bolmen-toilet-brush-holder-black",
@@ -1752,7 +1797,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A toilet brush and holder set from IKEA in black. The brush stores neatly inside its holder to keep it out of sight, and both pieces are plastic for easy rinsing and cleaning."
     },
     {
       "id": "koppla-5-outlet-power-strip-2-usb-ports-white",
@@ -1788,7 +1834,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A power strip from IKEA with five outlets and two USB ports for charging phones and tablets. It turns one wall socket into a tidy power and charging hub for desks, media units and bedside tables."
     },
     {
       "id": "baestis-lint-roller-gray",
@@ -1824,7 +1871,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A lint roller from IKEA for picking up lint, dust and pet hair from clothing and upholstery. Used sheets tear off cleanly, and refills are widely available so the handle keeps working."
     },
     {
       "id": "frost-drying-rack-indoor-outdoor-white",
@@ -1860,7 +1908,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A folding drying rack from IKEA for air-drying laundry indoors or out on a balcony. Air-drying saves energy and is gentler on clothes than a tumble dryer, and the rack folds flat for storage between loads."
     },
     {
       "id": "mulig-drying-rack-indoor-outdoor-white",
@@ -1896,7 +1945,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A sturdy folding clothes rack from IKEA for drying laundry indoors or outdoors. It offers generous hanging space for a full load, then folds away flat when the washing is done."
     },
     {
       "id": "pressa-hanging-dryer-with-16-clothes-clips-green",
@@ -1932,7 +1982,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A hanging dryer from IKEA with 16 clips for socks, underwear and other small laundry items. It hangs from a shower rail, door or drying rack and keeps small pieces together in one spot while they air-dry."
     },
     {
       "id": "jaell-laundry-bag-with-stand-white",
@@ -1968,7 +2019,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A laundry bag on a folding stand from IKEA that stands open on its own, so tossing in clothes is easy. The bag lifts off the frame for trips to the laundry room and holds a generous load."
     },
     {
       "id": "slibb-flexible-laundry-basket-green",
@@ -2004,7 +2056,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A flexible laundry basket from IKEA in green that bends to fit through doorways and around corners while you carry it. The soft material and handles make hauling a full load of washing more comfortable."
     },
     {
       "id": "dimpa-storage-bag-transparent",
@@ -2040,7 +2093,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A large transparent storage bag from IKEA for stashing bulky items like duvets, blankets, seasonal clothes and decorations. The see-through material lets you spot what is inside without opening it, and it fits under beds or on closet shelves."
     },
     {
       "id": "kuggis-box-white",
@@ -2076,7 +2130,8 @@
       "previousPrice": null,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 1
+      "priceHistoryDays": 1,
+      "description": "A white storage box from IKEA with clean lines that stacks neatly on shelves, in cabinets or inside wardrobes. It is a versatile size for corralling craft supplies, cables, paperwork and other household clutter."
     }
   ],
   "featured": {
