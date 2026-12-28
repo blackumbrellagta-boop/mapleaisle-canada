@@ -2,12 +2,13 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-28T02:48:58Z",
-  "last_updated_label": "Dec 28, 2026",
-  "source_mode": "live_rss_enriched",
+  "last_updated_iso": "2026-12-27T11:00:00Z",
+  "last_updated_label": "Dec 27, 2026",
+  "source_mode": "verified_seed",
   "products": [
     {
       "id": "bissell-little-green",
+      "image": "assets/products/bissell-little-green.jpg",
       "name": "BISSELL Little Green Portable Carpet & Upholstery Cleaner",
       "brand": "BISSELL",
       "category": "Cleaning & Reset",
@@ -37,6 +38,7 @@
     },
     {
       "id": "ninja-crispi-fn100cwh",
+      "image": "assets/products/ninja-crispi-fn100cwh.jpg",
       "name": "Ninja Crispi Portable Cooking System (FN100CWH)",
       "brand": "Ninja",
       "category": "Kitchen",
@@ -66,6 +68,7 @@
     },
     {
       "id": "vileda-easywring-rinseclean",
+      "image": "assets/products/vileda-easywring-rinseclean.jpg",
       "name": "Vileda EasyWring RinseClean Spin Mop System",
       "brand": "Vileda",
       "category": "Cleaning & Reset",
@@ -91,6 +94,7 @@
     },
     {
       "id": "ecobee-smart-enhanced",
+      "image": "assets/products/ecobee-smart-enhanced.jpg",
       "name": "ecobee Smart Thermostat Enhanced",
       "brand": "ecobee",
       "category": "Smart Home",
@@ -120,6 +124,7 @@
     },
     {
       "id": "levoit-classic-160",
+      "image": "assets/products/levoit-classic-160.jpg",
       "name": "Levoit Classic 160 Top-Fill Humidifier (2.5L)",
       "brand": "Levoit",
       "category": "Cozy Living",
@@ -145,6 +150,7 @@
     },
     {
       "id": "pink-stuff-paste",
+      "image": "assets/products/pink-stuff-paste.jpg",
       "name": "The Pink Stuff Miracle Cleaning Paste",
       "brand": "Star Drops",
       "category": "Cleaning & Reset",
@@ -174,6 +180,7 @@
     },
     {
       "id": "ikea-nissafors",
+      "image": "assets/products/ikea-nissafors.jpg",
       "name": "NISSAFORS Rolling Utility Cart",
       "brand": "IKEA",
       "category": "Organization",
@@ -191,6 +198,7 @@
     },
     {
       "id": "moss-creek-dryer-balls",
+      "image": "assets/products/moss-creek-dryer-balls.jpg",
       "name": "Pure Wool Dryer Balls in Natural Grey (3-Pack)",
       "brand": "Moss Creek Wool Works",
       "category": "Laundry",
@@ -212,6 +220,7 @@
     },
     {
       "id": "tp-link-tapo-plug-4pk",
+      "image": "assets/products/tp-link-tapo-plug-4pk.jpg",
       "name": "TP-Link Tapo Mini Smart Wi-Fi Plug (4-Pack)",
       "brand": "TP-Link",
       "category": "Smart Home",
@@ -237,6 +246,7 @@
     },
     {
       "id": "bar-keepers-friend-soft",
+      "image": "assets/products/bar-keepers-friend-soft.jpg",
       "name": "Bar Keepers Friend Soft Cleanser (26 oz)",
       "brand": "Bar Keepers Friend",
       "category": "Cleaning & Reset",
@@ -262,6 +272,7 @@
     },
     {
       "id": "nespresso-vertuo-next",
+      "image": "assets/products/nespresso-vertuo-next.jpg",
       "name": "Nespresso Vertuo Next Deluxe Bundle",
       "brand": "De'Longhi / Nespresso",
       "category": "Kitchen",
@@ -287,6 +298,7 @@
     },
     {
       "id": "ikea-raskog-cart",
+      "image": "assets/products/ikea-raskog-cart.jpg",
       "name": "RÅSKOG Compact Utility Cart (Lockable Casters)",
       "brand": "IKEA",
       "category": "Organization",
@@ -304,6 +316,7 @@
     },
     {
       "id": "tru-earth-eco-strips",
+      "image": "assets/products/tru-earth-eco-strips.jpg",
       "name": "Tru Earth Laundry Detergent Eco-Strips (64 Loads)",
       "brand": "Tru Earth",
       "category": "Laundry",
@@ -329,6 +342,7 @@
     },
     {
       "id": "govee-uplighter-lamp",
+      "image": "assets/products/govee-uplighter-lamp.jpg",
       "name": "Govee Uplighter Smart Floor Lamp (Matter)",
       "brand": "Govee",
       "category": "Smart Home",
@@ -354,6 +368,7 @@
     },
     {
       "id": "sunbeam-heated-blanket",
+      "image": "assets/products/sunbeam-heated-blanket.jpg",
       "name": "Sunbeam Connected Heated Blanket (Queen)",
       "brand": "Sunbeam",
       "category": "Cozy Living",
@@ -379,6 +394,7 @@
     },
     {
       "id": "dyson-v8-cyclone",
+      "image": "assets/products/dyson-v8-cyclone.jpg",
       "name": "Dyson V8 Cyclone Cordless Stick Vacuum",
       "brand": "Dyson",
       "category": "Cleaning & Reset",
