@@ -2,9 +2,13 @@ name: Daily MapleAisle Canada Update & Deploy
 
 on:
   schedule:
-    # Runs daily at 06:00 AM EST (11:00 AM UTC).
+    # FULL refresh daily at 06:00 AM EST (11:00 AM UTC): trending + ranking + prices.
     # Note: During EDT (Mar-Nov), 11:00 UTC corresponds to 07:00 AM EDT.
     - cron: "0 11 * * *"
+    # PRICE-ONLY runs every 3 hours (offset from the full run): pull the
+    # store-posted prices and republish, so a price drop a store posts is
+    # picked up and live the same day, on the next run.
+    - cron: "0 2,5,8,14,17,20,23 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -56,7 +60,17 @@ jobs:
           RAKUTEN_ID: ${{ secrets.RAKUTEN_ID }}
           IMPACT_ID: ${{ secrets.IMPACT_ID }}
           CJ_PID: ${{ secrets.CJ_PID }}
-        run: python scripts/fetch_trends.py
+        run: |
+          # The 11:00 UTC schedule and manual runs do the FULL refresh
+          # (trending + ranking + prices). Every other scheduled run is
+          # price-only: pull store-posted prices, re-rank, republish.
+          if [ "${{ github.event.schedule }}" = "0 2,5,8,14,17,20,23 * * *" ]; then
+            echo "Price-only run (schedule: ${{ github.event.schedule }})"
+            python scripts/fetch_trends.py --price-only
+          else
+            echo "Full run (schedule: '${{ github.event.schedule }}')"
+            python scripts/fetch_trends.py
+          fi
 
       - name: Validate generated data/products.json
         run: |
@@ -82,7 +96,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to data/products.json; skipping commit."
           else
-            git commit -m "chore(data): daily CA trends update $(date -u +%F)"
+            git commit -m "chore(data): mapleaisle price/trends update $(date -u +%F_%H%M)"
             git push
           fi
 

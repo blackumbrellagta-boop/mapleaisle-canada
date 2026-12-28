@@ -1,32 +1,51 @@
 #!/usr/bin/env python3
-"""Daily trending Canadian household product updater for MapleAisle Canada.
+"""Daily trending + automatic price updater for MapleAisle Canada.
 
-Features:
+What this script does on every run:
 - Loads the previous data/products.json snapshot so transient network errors
-  never wipe or corrupt the live catalog.
-- Fetches optional live Canadian trend signals (Google Trends CA RSS and
-  optional SerpApi Google Trends / Shopping lookups when SERPAPI_KEY is set).
-- Applies optional affiliate link tagging via environment variables:
-    * AFFILIATE_AMAZON_CA_TAG  (e.g., "mapleaisle-20")
-    * RAKUTEN_ID               (for Rakuten Advertising deep-link wrapping)
-    * IMPACT_ID                (for Impact Radius campaign tracking params)
-    * CJ_PID                   (for CJ Affiliate deep-link wrapping)
-- Computes daily trendScore, rank, and interestDelta vs. the previous snapshot
-  and writes clean JSON to data/products.json.
+  never wipe or corrupt the live catalog (the run aborts instead).
+- AUTOMATIC PRICE TRACKING (scripts/price_check.py): for every product with
+  a direct product-page URL, fetches the page and parses the price the store
+  currently posts. A pulled price that differs from the snapshot REPLACES it
+  automatically — no hand-entered figures, no manual step. Products whose
+  price cannot be pulled (store blocks the request, or the product only has
+  search/listing links) keep their last verified price and the failed check
+  is recorded on the product (priceCheckAttempted / priceCheckStatus).
+- TREND SCORING (full runs only): Google Trends CA RSS matched per product,
+  plus SerpApi Google Trends CA interest for EVERY product when SERPAPI_KEY
+  is set. Scores move both ways: a product with no live trend signal decays
+  each full run, so stale items fall and the daily sort rotates.
+
+Modes:
+- Full run (default): price tracking + trend scoring + re-ranking. This is
+  the 6 a.m. EST daily refresh.
+- --price-only: price tracking + re-ranking only (trend scores untouched).
+  The GitHub workflow runs this every 3 hours so a store price drop is
+  published the same day, on the next run. The Vultr scanner package runs
+  this same mode every 15-30 minutes.
+
+Affiliate tagging (unchanged): AFFILIATE_AMAZON_CA_TAG, RAKUTEN_ID,
+IMPACT_ID, CJ_PID environment variables.
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import logging
 import os
+import sys
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qsl, quote, urlencode, urlparse, urlunparse
 
 import requests
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from price_check import check_product_price  # noqa: E402
 
 logging.basicConfig(
     level=logging.INFO,
@@ -42,36 +61,18 @@ USER_AGENT = (
     "MapleAisleCanadaBot/1.0 (+https://mapleaisle.ca)"
 )
 
-# Canadian household keywords used to match live trend feeds against catalog items
+DECAY_POINTS = 4          # trendScore lost per full run with no live signal
+SCORE_FLOOR = 35
+SCORE_CEILING = 99
+
+# Fallback household keywords; per-product matching also uses each
+# product's own brand and name tokens.
 HOUSEHOLD_KEYWORDS = (
-    "vacuum",
-    "bissell",
-    "dyson",
-    "air fryer",
-    "ninja",
-    "mop",
-    "vileda",
-    "thermostat",
-    "ecobee",
-    "humidifier",
-    "levoit",
-    "cleaner",
-    "pink stuff",
-    "bar keepers",
-    "ikea",
-    "cart",
-    "dryer",
-    "laundry",
-    "tru earth",
-    "smart plug",
-    "tp-link",
-    "tapo",
-    "nespresso",
-    "coffee",
-    "lamp",
-    "govee",
-    "heated blanket",
-    "sunbeam",
+    "vacuum", "bissell", "dyson", "air fryer", "ninja", "mop", "vileda",
+    "thermostat", "ecobee", "humidifier", "levoit", "cleaner", "pink stuff",
+    "bar keepers", "ikea", "cart", "dryer", "laundry", "tru earth",
+    "smart plug", "tp-link", "tapo", "nespresso", "coffee", "lamp",
+    "govee", "heated blanket", "sunbeam", "kallax", "air purifier",
 )
 
 
@@ -109,27 +110,30 @@ def fetch_google_trends_ca_rss() -> list[str]:
         return []
 
 
-def fetch_serpapi_ca_signals(api_key: str) -> dict[str, int]:
-    """Optional: Query SerpApi Google Trends CA for household interest scores."""
+def serpapi_query_for(product: dict[str, Any]) -> str:
+    """Build a Google Trends query from the product itself (covers all products)."""
+    name = str(product.get("name", "")).replace(",", " ").strip()
+    # Keep the query short: brand + first four name words reads naturally.
+    words = name.split()
+    return " ".join(words[:5]).lower()
+
+
+def fetch_serpapi_ca_signals(
+    api_key: str, products: list[dict[str, Any]]
+) -> dict[str, int]:
+    """Optional: SerpApi Google Trends CA interest for EVERY catalog product."""
     signals: dict[str, int] = {}
     if not api_key:
         return signals
 
-    query_groups = [
-        ("bissell little green", "bissell-little-green"),
-        ("ninja crispi", "ninja-crispi-fn100cwh"),
-        ("vileda spin mop", "vileda-easywring-rinseclean"),
-        ("ecobee thermostat", "ecobee-smart-enhanced"),
-        ("levoit humidifier", "levoit-classic-160"),
-        ("dyson v8", "dyson-v8-cyclone"),
-    ]
-    for query, product_id in query_groups:
+    def query_one(product: dict[str, Any]) -> tuple[str, int | None]:
+        pid = str(product.get("id", ""))
         try:
             resp = requests.get(
                 "https://serpapi.com/search.json",
                 params={
                     "engine": "google_trends",
-                    "q": query,
+                    "q": serpapi_query_for(product),
                     "geo": "CA",
                     "date": "now 7-d",
                     "api_key": api_key,
@@ -142,9 +146,15 @@ def fetch_serpapi_ca_signals(api_key: str) -> dict[str, int]:
             if timeline:
                 latest_val = timeline[-1].get("values", [{}])[0].get("extracted_value")
                 if isinstance(latest_val, (int, float)):
-                    signals[product_id] = int(latest_val)
+                    return pid, int(latest_val)
         except Exception as exc:
-            logger.warning("SerpApi signal skipped for '%s': %s", query, exc)
+            logger.warning("SerpApi signal skipped for '%s': %s", pid, exc)
+        return pid, None
+
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        for pid, value in pool.map(query_one, products):
+            if value is not None:
+                signals[pid] = value
     if signals:
         logger.info("Collected %d SerpApi CA trend signals.", len(signals))
     return signals
@@ -195,13 +205,72 @@ def apply_affiliate_tag(store_name: str, raw_url: str) -> str:
     return raw_url
 
 
+def apply_price_checks(
+    products: list[dict[str, Any]], today_iso: str
+) -> tuple[list[dict[str, Any]], dict[str, int]]:
+    """Pull each product's store-posted price and apply it automatically.
+
+    A successfully pulled price replaces the snapshot price (priceDelta
+    records the change). A failed pull keeps the last verified price and
+    records the attempt — prices are never invented.
+    """
+    summary = {"attempted": 0, "verified": 0, "changed": 0, "failed": 0, "no_product_url": 0}
+
+    def run_one(product: dict[str, Any]) -> dict[str, Any]:
+        item = dict(product)
+        result = check_product_price(item)
+        old_price = float(item.get("price") or 0)
+        item["priceCheckAttempted"] = today_iso
+        if result["status"] == "verified" and result["price"] is not None:
+            new_price = round(float(result["price"]), 2)
+            item["price"] = new_price
+            item["priceDelta"] = round(new_price - old_price, 2)
+            item["priceChecked"] = today_iso
+            item["priceSource"] = result["source"]
+            item["priceCheckStatus"] = "verified"
+            if abs(new_price - old_price) >= 0.01:
+                logger.info(
+                    "Price auto-updated for %s: %.2f -> %.2f (%s)",
+                    item.get("id"), old_price, new_price, result["source"],
+                )
+        elif result["status"] == "no_product_url":
+            item["priceCheckStatus"] = "no_product_url"
+            item.setdefault("priceDelta", 0)
+        else:
+            item["priceCheckStatus"] = "failed_kept_last_verified"
+            item.setdefault("priceDelta", 0)
+            logger.warning(
+                "Price check failed for %s (keeping %.2f): %s",
+                item.get("id"), old_price, result.get("detail"),
+            )
+        item["_price_result"] = result["status"]
+        return item
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        updated = list(pool.map(run_one, products))
+
+    for item in updated:
+        status = item.pop("_price_result")
+        summary["attempted"] += 1
+        if status == "verified":
+            summary["verified"] += 1
+            if abs(float(item.get("priceDelta") or 0)) >= 0.01:
+                summary["changed"] += 1
+        elif status == "no_product_url":
+            summary["no_product_url"] += 1
+        else:
+            summary["failed"] += 1
+    return updated, summary
+
+
 def score_and_rank_products(
     products: list[dict[str, Any]],
     rss_titles: list[str],
     serpapi_signals: dict[str, int],
 ) -> list[dict[str, Any]]:
-    """Compute updated trendScore, interestDelta, and store affiliate URLs."""
-    rss_blob = " ".join(
+    """Recompute trendScore (up AND down), interestDelta, and store URLs."""
+    rss_blob = " ".join(rss_titles)
+    household_blob = " ".join(
         t for t in rss_titles if any(kw in t for kw in HOUSEHOLD_KEYWORDS)
     )
     updated_products: list[dict[str, Any]] = []
@@ -212,27 +281,36 @@ def score_and_rank_products(
         prev_delta = int(item.get("interestDelta", 50))
         pid = item.get("id", "")
 
-        boost = 0
-        # Boost slightly if the brand or first two name tokens appear in live CA trends
         brand_lower = str(item.get("brand", "")).lower()
-        name_tokens = [tok for tok in str(item.get("name", "")).lower().split() if len(tok) > 3]
-        if rss_blob and (
+        name_tokens = [
+            tok for tok in str(item.get("name", "")).lower().split() if len(tok) > 3
+        ]
+        rss_hit = bool(rss_blob) and (
             (brand_lower and brand_lower in rss_blob)
-            or any(tok in rss_blob for tok in name_tokens[:2])
-        ):
-            boost += 3
-            logger.info("Live RSS trend boost (+3) for %s", pid)
+            or any(tok in rss_blob for tok in name_tokens[:3])
+        )
+        household_hit = bool(household_blob) and (
+            (brand_lower and brand_lower in household_blob)
+            or any(tok in household_blob for tok in name_tokens[:3])
+        )
 
-        # Blend optional SerpApi 0-100 interest score
         if pid in serpapi_signals:
+            # SerpApi interest blends in both directions — a cooling product
+            # scores lower than yesterday, a heating one scores higher.
             api_score = serpapi_signals[pid]
-            new_score = max(60, min(99, round(prev_score * 0.6 + api_score * 0.4 + boost)))
+            new_score = round(prev_score * 0.6 + api_score * 0.4)
+            if rss_hit:
+                new_score += 2
+        elif rss_hit or household_hit:
+            new_score = prev_score + 3
         else:
-            new_score = max(60, min(99, prev_score + boost))
+            # No live signal today: decay so stale items rotate down.
+            new_score = prev_score - DECAY_POINTS
 
+        new_score = max(SCORE_FLOOR, min(SCORE_CEILING, new_score))
         delta_change = new_score - prev_score
         item["trendScore"] = new_score
-        item["interestDelta"] = max(15, prev_delta + delta_change * 4)
+        item["interestDelta"] = max(5, min(200, prev_delta + delta_change * 4))
 
         # Tag store URLs safely with configured affiliate env vars
         tagged_stores = []
@@ -259,27 +337,43 @@ def format_updated_label(dt: datetime) -> str:
     return dt.strftime("%b %d, %Y").replace(" 0", " ")
 
 
-def build_snapshot() -> dict[str, Any]:
-    """Orchestrate loading previous data, gathering live signals, and scoring."""
+def build_snapshot(price_only: bool = False) -> dict[str, Any]:
+    """Orchestrate: load snapshot, pull prices, score (full runs), rank."""
     previous = load_previous_snapshot(DATA_FILE)
-    rss_titles = fetch_google_trends_ca_rss()
-    serpapi_signals = fetch_serpapi_ca_signals(os.getenv("SERPAPI_KEY", "").strip())
-
-    ranked_products = score_and_rank_products(
-        previous["products"],
-        rss_titles=rss_titles,
-        serpapi_signals=serpapi_signals,
-    )
-
     now_utc = datetime.now(timezone.utc)
-    if serpapi_signals and rss_titles:
-        mode = "live_rss_and_serpapi"
-    elif serpapi_signals:
-        mode = "live_serpapi"
-    elif rss_titles:
-        mode = "live_rss_enriched"
+    today_iso = now_utc.strftime("%Y-%m-%d")
+
+    # 1. Automatic store-posted price tracking — every run, both modes.
+    priced_products, price_summary = apply_price_checks(previous["products"], today_iso)
+
+    # 2. Trend scoring — full runs only, so the 3-hourly price runs and the
+    #    15-30 minute Vultr scanner do not over-decay scores between the
+    #    daily full refreshes.
+    if price_only:
+        ranked_products = sorted(
+            priced_products,
+            key=lambda p: (int(p.get("trendScore", 0)), int(p.get("interestDelta", 0))),
+            reverse=True,
+        )
+        mode = "price_only"
     else:
-        mode = "preserved_snapshot"
+        rss_titles = fetch_google_trends_ca_rss()
+        serpapi_signals = fetch_serpapi_ca_signals(
+            os.getenv("SERPAPI_KEY", "").strip(), priced_products
+        )
+        ranked_products = score_and_rank_products(
+            priced_products,
+            rss_titles=rss_titles,
+            serpapi_signals=serpapi_signals,
+        )
+        if serpapi_signals and rss_titles:
+            mode = "live_rss_and_serpapi"
+        elif serpapi_signals:
+            mode = "live_serpapi"
+        elif rss_titles:
+            mode = "live_rss_enriched"
+        else:
+            mode = "preserved_snapshot"
 
     snapshot: dict[str, Any] = {
         "schema_version": "1.0",
@@ -288,10 +382,20 @@ def build_snapshot() -> dict[str, Any]:
         "last_updated_iso": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "last_updated_label": format_updated_label(now_utc),
         "source_mode": mode,
+        "price_check_summary": {
+            **price_summary,
+            "run_iso": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "mode": "price_only" if price_only else "full",
+        },
         "products": ranked_products,
     }
     if isinstance(previous.get("featured"), dict):
         featured = dict(previous["featured"])
+        # Keep the featured pick's price in sync with its pulled price.
+        by_id = {p.get("id"): p for p in ranked_products}
+        feat_product = by_id.get(featured.get("product_id"))
+        if feat_product is not None:
+            featured["price"] = feat_product.get("price", featured.get("price"))
         if featured.get("ctaUrl"):
             featured["ctaUrl"] = apply_affiliate_tag(
                 str(featured.get("ctaLabel", "")),
@@ -306,16 +410,26 @@ def build_snapshot() -> dict[str, Any]:
 
 
 def main() -> None:
-    snapshot = build_snapshot()
+    parser = argparse.ArgumentParser(description="MapleAisle Canada daily updater")
+    parser.add_argument(
+        "--price-only",
+        action="store_true",
+        help="Pull store-posted prices and re-rank only; skip trend rescoring.",
+    )
+    args = parser.parse_args()
+
+    snapshot = build_snapshot(price_only=args.price_only)
     DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     with DATA_FILE.open("w", encoding="utf-8") as fh:
         json.dump(snapshot, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
     logger.info(
-        "Wrote %d products to %s (mode=%s, date=%s)",
+        "Wrote %d products to %s (mode=%s, prices verified=%d/%d, date=%s)",
         len(snapshot["products"]),
         DATA_FILE,
         snapshot["source_mode"],
+        snapshot["price_check_summary"]["verified"],
+        snapshot["price_check_summary"]["attempted"],
         snapshot["last_updated_label"],
     )
 
