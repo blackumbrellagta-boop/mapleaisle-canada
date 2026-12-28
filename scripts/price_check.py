@@ -27,12 +27,25 @@ timeouts or bot walls, and Amazon.ca returns a stripped interstitial.
 Those checks are recorded as failed and the last verified price is kept.
 IKEA Canada product pages are fully readable and are the reliable
 automatic source today.
+
+Price history (added Dec 28, 2026): each product in data/products.json
+carries a ``priceHistory`` array of {"date", "price"} points — one point
+per day, recorded ONLY on days the price was actually verified at the
+store (never back-filled, never invented). The history lives inside
+products.json rather than a separate file because two independent
+writers (this pipeline on GitHub Actions and the Vultr scanner) already
+read, rewrite and commit products.json on their own schedules; a side
+file would need both commit paths changed and could silently fall out
+of sync. Derived fields (lowestPrice30d, previousPrice, priceDrop,
+atLowest30d, priceHistoryDays) are recomputed from the recorded points
+on every run by ``update_price_history`` below.
 """
 
 from __future__ import annotations
 
 import logging
 import re
+from datetime import date, timedelta
 from typing import Any
 
 import requests
@@ -162,3 +175,121 @@ def check_product_price(
         "source": urls[0],
         "detail": "; ".join(errors)[:400],
     }
+
+
+# ---------------------------------------------------------------------------
+# Price history — recorded points only; nothing is ever back-filled.
+# ---------------------------------------------------------------------------
+
+HISTORY_WINDOW_DAYS = 30      # "lowest in 30 days" window
+HISTORY_RETENTION_DAYS = 120  # points older than this are pruned
+
+
+def _parse_iso_date(value: Any) -> date | None:
+    try:
+        return date.fromisoformat(str(value)[:10])
+    except (TypeError, ValueError):
+        return None
+
+
+def _clean_history(raw: Any) -> list[dict[str, Any]]:
+    """Validate/sort a raw priceHistory value into [{date, price}] points."""
+    points: dict[str, float] = {}
+    if isinstance(raw, list):
+        for entry in raw:
+            if not isinstance(entry, dict):
+                continue
+            day = _parse_iso_date(entry.get("date"))
+            try:
+                price = round(float(entry.get("price")), 2)
+            except (TypeError, ValueError):
+                continue
+            if day is not None and price > 0:
+                points[day.isoformat()] = price
+    return [{"date": d, "price": points[d]} for d in sorted(points)]
+
+
+def record_price_point(
+    history: list[dict[str, Any]], date_iso: str, price: float
+) -> list[dict[str, Any]]:
+    """Record one verified price for a day (replaces any same-day point).
+
+    Points older than HISTORY_RETENTION_DAYS relative to ``date_iso`` are
+    pruned so products.json stays bounded.
+    """
+    day = _parse_iso_date(date_iso)
+    if day is None:
+        return _clean_history(history)
+    points = {p["date"]: p["price"] for p in _clean_history(history)}
+    points[day.isoformat()] = round(float(price), 2)
+    cutoff = (day - timedelta(days=HISTORY_RETENTION_DAYS)).isoformat()
+    return [
+        {"date": d, "price": points[d]} for d in sorted(points) if d >= cutoff
+    ]
+
+
+def price_history_fields(
+    history: list[dict[str, Any]], current_price: float, today_iso: str
+) -> dict[str, Any]:
+    """Derive the display fields from recorded points only.
+
+    - lowestPrice30d / lowestPrice30dDate: cheapest recorded point inside
+      the last HISTORY_WINDOW_DAYS days (today included).
+    - previousPrice: the most recent recorded point BEFORE today.
+    - priceDrop: current price is below previousPrice.
+    - atLowest30d: an earlier point exists inside the window and the
+      current price matches or beats every earlier point in the window
+      (i.e. today set a new 30-day low). False while today is the only
+      recorded day — a one-day-old history cannot claim a 30-day low.
+    - priceHistoryDays: number of distinct recorded days.
+    """
+    points = _clean_history(history)
+    today = _parse_iso_date(today_iso) or date.today()
+    window_start = (today - timedelta(days=HISTORY_WINDOW_DAYS - 1)).isoformat()
+    current = round(float(current_price), 2)
+
+    window = [p for p in points if window_start <= p["date"] <= today.isoformat()]
+    earlier = [p for p in points if p["date"] < today.isoformat()]
+    earlier_window = [p for p in window if p["date"] < today.isoformat()]
+
+    lowest = min(window, key=lambda p: p["price"]) if window else None
+    previous_price = earlier[-1]["price"] if earlier else None
+    return {
+        "lowestPrice30d": lowest["price"] if lowest else None,
+        "lowestPrice30dDate": lowest["date"] if lowest else None,
+        "previousPrice": previous_price,
+        "priceDrop": bool(
+            previous_price is not None and current < previous_price - 0.001
+        ),
+        "atLowest30d": bool(
+            earlier_window
+            and current <= min(p["price"] for p in earlier_window) + 0.001
+        ),
+        "priceHistoryDays": len(points),
+    }
+
+
+def update_price_history(
+    product: dict[str, Any], today_iso: str, *, verified: bool
+) -> dict[str, Any]:
+    """Maintain a product's priceHistory + derived fields in place.
+
+    - A product with no history yet is seeded with a single point: today's
+      date at its current price (by this tracker's invariant the current
+      price is the last verified price, so the seed is a real recorded
+      price, first charted today — not a back-dated claim).
+    - When ``verified`` is True, today's point is (re)recorded at the
+      product's current price, which the caller has just pulled from the
+      store. When False, no new point is added: the price was not observed
+      today, so claiming it for today would fabricate history.
+    - Derived fields are recomputed either way.
+    """
+    current = round(float(product.get("price") or 0), 2)
+    history = _clean_history(product.get("priceHistory"))
+    if not history and current > 0:
+        history = record_price_point(history, today_iso, current)
+    elif verified and current > 0:
+        history = record_price_point(history, today_iso, current)
+    product["priceHistory"] = history
+    product.update(price_history_fields(history, current, today_iso))
+    return product

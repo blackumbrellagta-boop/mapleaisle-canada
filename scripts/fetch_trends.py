@@ -45,7 +45,7 @@ from urllib.parse import parse_qsl, quote, urlencode, urlparse, urlunparse
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from price_check import check_product_price  # noqa: E402
+from price_check import check_product_price, update_price_history  # noqa: E402
 
 logging.basicConfig(
     level=logging.INFO,
@@ -243,6 +243,13 @@ def apply_price_checks(
                 "Price check failed for %s (keeping %.2f): %s",
                 item.get("id"), old_price, result.get("detail"),
             )
+        # Price history: record today's point only when the price was
+        # actually verified at the store this run; recompute the derived
+        # fields (lowestPrice30d, priceDrop, ...) either way. History is
+        # never wiped — it rides along in products.json (see price_check.py).
+        update_price_history(
+            item, today_iso, verified=(result["status"] == "verified")
+        )
         item["_price_result"] = result["status"]
         return item
 

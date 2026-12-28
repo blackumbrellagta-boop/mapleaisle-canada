@@ -1474,6 +1474,21 @@ CREATE INDEX idx_trends_date_rank
 
           const storeChips = item.stores.map((store) => storeButtonHtml(store)).join('');
 
+          // Price history (recorded points only, from data/products.json).
+          // Day one of tracking has a single point, so the 30-day low line
+          // stays hidden until at least two days are actually recorded.
+          const dropHtml = item.priceDrop && item.previousPrice
+            ? `<div class="mb-2">
+                 <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-maplesoft text-maple border border-red-200">
+                   <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"></polyline><polyline points="17 18 23 18 23 12"></polyline></svg>
+                   Price drop — was ${formatCAD(item.previousPrice)}
+                 </span>
+               </div>`
+            : '';
+          const lowHtml = Number(item.priceHistoryDays || 0) >= 2 && item.lowestPrice30d
+            ? `<div class="text-[11px] font-semibold ${item.atLowest30d ? 'text-maple' : 'text-muted'} mb-2">Lowest in 30 days: ${formatCAD(item.lowestPrice30d)}${item.atLowest30d ? ' — at its 30-day low now' : ''}</div>`
+            : '';
+
           return `
             <article class="bg-white border border-borderline rounded-2xl overflow-hidden flex flex-col card-lift">
               <!-- Product Photo (Amazon-style, white backdrop; category art shows if a photo is missing) -->
@@ -1528,6 +1543,8 @@ CREATE INDEX idx_trends_date_rank
                     </div>
                     <span class="text-[11px] text-muted truncate">${escapeHtml(item.priceNote)}</span>
                   </div>
+                  ${dropHtml}
+                  ${lowHtml}
                   <div class="flex flex-wrap gap-1.5">
                     ${storeChips}
                   </div>

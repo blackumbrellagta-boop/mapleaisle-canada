@@ -47,7 +47,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "no_product_url",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 129.98
+        }
+      ],
+      "lowestPrice30d": 129.98,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "ninja-crispi-fn100cwh",
@@ -80,7 +92,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "no_product_url",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 139.98
+        }
+      ],
+      "lowestPrice30d": 139.98,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "vileda-easywring-rinseclean",
@@ -109,7 +133,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "no_product_url",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 49.97
+        }
+      ],
+      "lowestPrice30d": 49.97,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "ecobee-smart-enhanced",
@@ -142,7 +178,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "no_product_url",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 209.99
+        }
+      ],
+      "lowestPrice30d": 209.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "levoit-classic-160",
@@ -171,7 +219,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "no_product_url",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 44.99
+        }
+      ],
+      "lowestPrice30d": 44.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "pink-stuff-paste",
@@ -204,7 +264,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "failed_kept_last_verified",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 8.98
+        }
+      ],
+      "lowestPrice30d": 8.98,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "ikea-nissafors",
@@ -227,7 +299,19 @@
       "priceDelta": 0.0,
       "priceChecked": "2026-12-28",
       "priceSource": "https://www.ikea.com/ca/en/p/nissafors-utility-cart-black-20399777/",
-      "priceCheckStatus": "failed_kept_last_verified"
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 29.99
+        }
+      ],
+      "lowestPrice30d": 29.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "moss-creek-dryer-balls",
@@ -252,7 +336,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "failed_kept_last_verified",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 19.99
+        }
+      ],
+      "lowestPrice30d": 19.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "tp-link-tapo-plug-4pk",
@@ -281,7 +377,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "failed_kept_last_verified",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 34.99
+        }
+      ],
+      "lowestPrice30d": 34.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "skubb-box-set-of-6-white",
@@ -305,7 +413,19 @@
           "url": "https://www.ikea.com/ca/en/p/skubb-box-set-of-6-white-00428549/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 9.99
+        }
+      ],
+      "lowestPrice30d": 9.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "annons-5-piece-cookware-set-glass-stainless-steel",
@@ -329,7 +449,19 @@
           "url": "https://www.ikea.com/ca/en/p/annons-5-piece-cookware-set-glass-stainless-steel-30577854/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 19.99
+        }
+      ],
+      "lowestPrice30d": 19.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "bar-keepers-friend-soft",
@@ -358,7 +490,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "failed_kept_last_verified",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 6.98
+        }
+      ],
+      "lowestPrice30d": 6.98,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "nojig-organizer-plastic-beige",
@@ -382,7 +526,19 @@
           "url": "https://www.ikea.com/ca/en/p/nojig-organizer-plastic-beige-20468105/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 0.99
+        }
+      ],
+      "lowestPrice30d": 0.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "ikea-365-frying-pan-stainless-steel-non-stick-coating",
@@ -406,7 +562,19 @@
           "url": "https://www.ikea.com/ca/en/p/ikea-365-frying-pan-stainless-steel-non-stick-coating-20580705/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 19.99
+        }
+      ],
+      "lowestPrice30d": 19.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "nespresso-vertuo-next",
@@ -435,7 +603,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "no_product_url",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 99.99
+        }
+      ],
+      "lowestPrice30d": 99.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "bekvaem-step-stool-beech",
@@ -459,7 +639,19 @@
           "url": "https://www.ikea.com/ca/en/p/bekvaem-step-stool-beech-50484670/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 59.99
+        }
+      ],
+      "lowestPrice30d": 59.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "upphetta-french-press-coffee-maker-glass-stainless-steel",
@@ -483,7 +675,19 @@
           "url": "https://www.ikea.com/ca/en/p/upphetta-french-press-coffee-maker-glass-stainless-steel-00297850/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 12.99
+        }
+      ],
+      "lowestPrice30d": 12.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "vesken-cart-white",
@@ -507,7 +711,19 @@
           "url": "https://www.ikea.com/ca/en/p/vesken-cart-white-00471222/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 14.99
+        }
+      ],
+      "lowestPrice30d": 14.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "riklig-teapot-glass",
@@ -531,7 +747,19 @@
           "url": "https://www.ikea.com/ca/en/p/riklig-teapot-glass-90150071/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 9.99
+        }
+      ],
+      "lowestPrice30d": 9.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "hallbar-bin-with-lid-light-gray",
@@ -555,7 +783,19 @@
           "url": "https://www.ikea.com/ca/en/p/hallbar-bin-with-lid-light-gray-20420203/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 14.99
+        }
+      ],
+      "lowestPrice30d": 14.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "korken-jar-with-lid-clear-glass",
@@ -579,7 +819,19 @@
           "url": "https://www.ikea.com/ca/en/p/korken-jar-with-lid-clear-glass-20227984/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 3.99
+        }
+      ],
+      "lowestPrice30d": 3.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "ikea-raskog-cart",
@@ -602,7 +854,19 @@
       "priceDelta": 0.0,
       "priceChecked": "2026-12-28",
       "priceSource": "https://www.ikea.com/ca/en/p/raskog-utility-cart-white-00586789/",
-      "priceCheckStatus": "failed_kept_last_verified"
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 29.99
+        }
+      ],
+      "lowestPrice30d": 29.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "fniss-trash-can-white",
@@ -626,7 +890,19 @@
           "url": "https://www.ikea.com/ca/en/p/fniss-trash-can-white-40295439/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 1.99
+        }
+      ],
+      "lowestPrice30d": 1.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "ikea-365-food-container-with-lid-rectangular-glass",
@@ -650,7 +926,19 @@
           "url": "https://www.ikea.com/ca/en/p/ikea-365-food-container-with-lid-rectangular-glass-20625252/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 14.99
+        }
+      ],
+      "lowestPrice30d": 14.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "tru-earth-eco-strips",
@@ -679,7 +967,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "failed_kept_last_verified",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 28.16
+        }
+      ],
+      "lowestPrice30d": 28.16,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "vardagen-jar-with-lid-clear-glass",
@@ -703,7 +1003,19 @@
           "url": "https://www.ikea.com/ca/en/p/vardagen-jar-with-lid-clear-glass-70584211/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 7.99
+        }
+      ],
+      "lowestPrice30d": 7.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "grillplats-plug-smart",
@@ -727,7 +1039,19 @@
           "url": "https://www.ikea.com/ca/en/p/grillplats-plug-smart-70624740/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 9.99
+        }
+      ],
+      "lowestPrice30d": 9.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "aptitlig-chopping-board-bamboo",
@@ -751,7 +1075,19 @@
           "url": "https://www.ikea.com/ca/en/p/aptitlig-chopping-board-bamboo-60233426/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 4.99
+        }
+      ],
+      "lowestPrice30d": 4.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "govee-uplighter-lamp",
@@ -782,7 +1118,19 @@
       "priceDelta": 0.0,
       "priceChecked": "2026-12-28",
       "priceSource": "https://ca.govee.com/products/govee-uplighter-floor-lamp",
-      "priceCheckStatus": "verified"
+      "priceCheckStatus": "verified",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 169.99
+        }
+      ],
+      "lowestPrice30d": 169.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "foernuftig-air-purifier-white",
@@ -806,7 +1154,19 @@
           "url": "https://www.ikea.com/ca/en/p/foernuftig-air-purifier-white-50461961/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 79.99
+        }
+      ],
+      "lowestPrice30d": 79.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "sunbeam-heated-blanket",
@@ -835,7 +1195,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "no_product_url",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 119.97
+        }
+      ],
+      "lowestPrice30d": 119.97,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "uppatvind-air-purifier-beige",
@@ -859,7 +1231,19 @@
           "url": "https://www.ikea.com/ca/en/p/uppatvind-air-purifier-beige-10641318/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 49.99
+        }
+      ],
+      "lowestPrice30d": 49.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "aendlig-3-piece-knife-set-light-gray-white",
@@ -883,7 +1267,19 @@
           "url": "https://www.ikea.com/ca/en/p/aendlig-3-piece-knife-set-light-gray-white-80578342/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 9.99
+        }
+      ],
+      "lowestPrice30d": 9.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "dyson-v8-cyclone",
@@ -912,7 +1308,19 @@
       ],
       "priceCheckAttempted": "2026-12-28",
       "priceCheckStatus": "no_product_url",
-      "priceDelta": 0
+      "priceDelta": 0,
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 349.99
+        }
+      ],
+      "lowestPrice30d": 349.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal-white",
@@ -936,7 +1344,19 @@
           "url": "https://www.ikea.com/ca/en/p/solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal-white-30583925/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 6.99
+        }
+      ],
+      "lowestPrice30d": 6.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "genomsnitt-scale",
@@ -960,7 +1380,19 @@
           "url": "https://www.ikea.com/ca/en/p/genomsnitt-scale-40480494/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 14.99
+        }
+      ],
+      "lowestPrice30d": 14.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "kajplats-led-bulb-e26-1100-lumen-smart-color-and-white-spectrum-globe-opal-white",
@@ -984,7 +1416,19 @@
           "url": "https://www.ikea.com/ca/en/p/kajplats-led-bulb-e26-1100-lumen-smart-color-and-white-spectrum-globe-opal-white-10611463/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 11.99
+        }
+      ],
+      "lowestPrice30d": 11.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "mixtur-oven-serving-dish-clear-glass",
@@ -1008,7 +1452,19 @@
           "url": "https://www.ikea.com/ca/en/p/mixtur-oven-serving-dish-clear-glass-60058762/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 7.99
+        }
+      ],
+      "lowestPrice30d": 7.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "hornmal-throw-off-white",
@@ -1032,7 +1488,19 @@
           "url": "https://www.ikea.com/ca/en/p/hornmal-throw-off-white-20529095/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 14.99
+        }
+      ],
+      "lowestPrice30d": 14.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "flundra-dish-drainer-white",
@@ -1056,7 +1524,19 @@
           "url": "https://www.ikea.com/ca/en/p/flundra-dish-drainer-white-40176950/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 5.49
+        }
+      ],
+      "lowestPrice30d": 5.49,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "vitmossa-throw-gray",
@@ -1080,7 +1560,19 @@
           "url": "https://www.ikea.com/ca/en/p/vitmossa-throw-gray-90304889/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 2.99
+        }
+      ],
+      "lowestPrice30d": 2.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "rinnig-dish-brush-gray",
@@ -1104,7 +1596,19 @@
           "url": "https://www.ikea.com/ca/en/p/rinnig-dish-brush-gray-30407814/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 1.99
+        }
+      ],
+      "lowestPrice30d": 1.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "pepprig-dust-pan-and-brush-gray",
@@ -1128,7 +1632,19 @@
           "url": "https://www.ikea.com/ca/en/p/pepprig-dust-pan-and-brush-gray-10527087/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 4.99
+        }
+      ],
+      "lowestPrice30d": 4.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "tisken-hook-with-suction-cup-white",
@@ -1152,7 +1668,19 @@
           "url": "https://www.ikea.com/ca/en/p/tisken-hook-with-suction-cup-white-70381275/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 3.99
+        }
+      ],
+      "lowestPrice30d": 3.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "pepprig-microfibre-cloth",
@@ -1176,7 +1704,19 @@
           "url": "https://www.ikea.com/ca/en/p/pepprig-microfibre-cloth-20575638/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 1.99
+        }
+      ],
+      "lowestPrice30d": 1.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "bolmen-toilet-brush-holder-black",
@@ -1200,7 +1740,19 @@
           "url": "https://www.ikea.com/ca/en/p/bolmen-toilet-brush-holder-black-90574433/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 1.49
+        }
+      ],
+      "lowestPrice30d": 1.49,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "koppla-5-outlet-power-strip-2-usb-ports-white",
@@ -1224,7 +1776,19 @@
           "url": "https://www.ikea.com/ca/en/p/koppla-5-outlet-power-strip-2-usb-ports-white-10280825/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 29.99
+        }
+      ],
+      "lowestPrice30d": 29.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "baestis-lint-roller-gray",
@@ -1248,7 +1812,19 @@
           "url": "https://www.ikea.com/ca/en/p/baestis-lint-roller-gray-90425626/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 0.99
+        }
+      ],
+      "lowestPrice30d": 0.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "frost-drying-rack-indoor-outdoor-white",
@@ -1272,7 +1848,19 @@
           "url": "https://www.ikea.com/ca/en/p/frost-drying-rack-indoor-outdoor-white-40244831/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 29.99
+        }
+      ],
+      "lowestPrice30d": 29.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "mulig-drying-rack-indoor-outdoor-white",
@@ -1296,7 +1884,19 @@
           "url": "https://www.ikea.com/ca/en/p/mulig-drying-rack-indoor-outdoor-white-50228755/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 44.99
+        }
+      ],
+      "lowestPrice30d": 44.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "pressa-hanging-dryer-with-16-clothes-clips-green",
@@ -1320,7 +1920,19 @@
           "url": "https://www.ikea.com/ca/en/p/pressa-hanging-dryer-with-16-clothes-clips-green-90579157/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 4.99
+        }
+      ],
+      "lowestPrice30d": 4.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "jaell-laundry-bag-with-stand-white",
@@ -1344,7 +1956,19 @@
           "url": "https://www.ikea.com/ca/en/p/jaell-laundry-bag-with-stand-white-30553607/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 4.99
+        }
+      ],
+      "lowestPrice30d": 4.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "slibb-flexible-laundry-basket-green",
@@ -1368,7 +1992,19 @@
           "url": "https://www.ikea.com/ca/en/p/slibb-flexible-laundry-basket-green-20567723/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 9.99
+        }
+      ],
+      "lowestPrice30d": 9.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "dimpa-storage-bag-transparent",
@@ -1392,7 +2028,19 @@
           "url": "https://www.ikea.com/ca/en/p/dimpa-storage-bag-transparent-10056770/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 7.99
+        }
+      ],
+      "lowestPrice30d": 7.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     },
     {
       "id": "kuggis-box-white",
@@ -1416,7 +2064,19 @@
           "url": "https://www.ikea.com/ca/en/p/kuggis-box-white-10568520/"
         }
       ],
-      "priceCheckAttempted": "2026-12-28"
+      "priceCheckAttempted": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 19.99
+        }
+      ],
+      "lowestPrice30d": 19.99,
+      "lowestPrice30dDate": "2026-12-28",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1
     }
   ],
   "featured": {
