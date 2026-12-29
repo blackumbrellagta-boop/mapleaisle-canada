@@ -2,18 +2,17 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-29T18:00:02Z",
+  "last_updated_iso": "2026-12-29T18:28:30Z",
   "last_updated_label": "Dec 29, 2026",
-  "source_mode": "vultr_scanner_price_run",
+  "source_mode": "live_rss_enriched",
   "price_check_summary": {
     "attempted": 91,
-    "verified": 13,
+    "verified": 64,
     "changed": 0,
-    "failed": 70,
+    "failed": 19,
     "no_product_url": 8,
-    "run_iso": "2026-12-29T18:00:02Z",
-    "mode": "price_only",
-    "runner": "vultr-scanner"
+    "run_iso": "2026-12-29T18:28:30Z",
+    "mode": "full"
   },
   "products": [
     {
@@ -23,7 +22,7 @@
       "description": "LG's 36-inch French door refrigerator with a maximum-capacity 31.7 cu. ft. interior, Door Cooling+ to keep food fresher longer, an internal water dispenser and an automatic ice maker. Energy Star certified.",
       "id": "lg-36-31-7-french-door-refrigerator",
       "image": "assets/products/lg-36-31-7-french-door-refrigerator.jpg",
-      "interestDelta": 5,
+      "interestDelta": 17,
       "lowestPrice30d": 1799.99,
       "lowestPrice30dDate": "2026-12-29",
       "name": "LG 36\" 31.7 Cu. Ft. Max Capacity Energy Star French Door Refrigerator w/ Internal Water Dispenser & Automatic Ice Maker - Stainless Steel",
@@ -62,7 +61,7 @@
           "url": "https://www.walmart.ca/en/c/kp/lg-36-french-door-refrigerator"
         }
       ],
-      "trendScore": 90,
+      "trendScore": 93,
       "whyTrending": "The deepest fridge discount we tracked this Boxing Week - $1,400 off a maximum-capacity LG French door."
     },
     {
@@ -111,8 +110,57 @@
           "url": "https://www.walmart.ca/en/c/kp/hisense-french-door-refrigerator"
         }
       ],
-      "trendScore": 88,
+      "trendScore": 84,
       "whyTrending": "A French door fridge under $1,000 for Boxing Week - counter-depth fit with Wi-Fi, at a price that rarely survives the sale."
+    },
+    {
+      "atLowest30d": false,
+      "brand": "GE",
+      "category": "Appliances",
+      "description": "GE's 33-inch French door refrigerator with a generous 25 cu. ft. interior, a Quick Space shelf, humidity-controlled drawers and adjustable door storage in stainless steel.",
+      "id": "ge-33-25-french-door-refrigerator",
+      "image": "assets/products/ge-33-25-french-door-refrigerator.jpg",
+      "interestDelta": 17,
+      "lowestPrice30d": 1599.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "name": "GE 33\" 25 Cu. Ft. French Door Refrigerator (GNE25DYRKFS) - Stainless Steel",
+      "previousPrice": null,
+      "price": 1599.99,
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceChecked": "2026-12-29",
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 1599.99
+        }
+      ],
+      "priceHistoryDays": 1,
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/ge-33-25-cu-ft-french-door-refrigerator-gne25dyrkfs-stainless-steel/15923682",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/ge-33-25-cu-ft-french-door-refrigerator-gne25dyrkfs-stainless-steel/15923682"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=GE+33+25+cu+ft+french+door+refrigerator+GNE25DYRKFS&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=GE%20french%20door%20refrigerator"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/ge-french-door-refrigerator"
+        }
+      ],
+      "trendScore": 82,
+      "whyTrending": "GE's 25 cu. ft. French door is a Boxing Week staple - big capacity, a quick-space shelf, and $200 off."
     },
     {
       "atLowest30d": false,
@@ -160,7 +208,7 @@
           "url": "https://www.walmart.ca/en/c/kp/insignia-18-cu-ft-top-freezer-refrigerator"
         }
       ],
-      "trendScore": 86,
+      "trendScore": 82,
       "whyTrending": "A full-size 18 cu. ft. fridge under $600 - the Boxing Week price makes this the budget pick for rentals, basements and first homes."
     },
     {
@@ -209,7 +257,7 @@
           "url": "https://www.walmart.ca/en/c/kp/samsung-36-counter-depth-french-door-refrigerator"
         }
       ],
-      "trendScore": 84,
+      "trendScore": 80,
       "whyTrending": "Boxing Week is the biggest appliance-sale week of the year - counter-depth French door fridges like this Samsung are exactly what kitchen renovators hunt for."
     },
     {
@@ -258,7 +306,7 @@
           "url": "https://www.walmart.ca/en/c/kp/samsung-4-door-french-door-refrigerator"
         }
       ],
-      "trendScore": 82,
+      "trendScore": 78,
       "whyTrending": "Four-door flexibility is the upgrade everyone wants - Samsung's FlexZone drawer fridge is marked down for Boxing Week."
     },
     {
@@ -307,57 +355,8 @@
           "url": "https://www.walmart.ca/en/c/kp/frigidaire-30-french-door-refrigerator"
         }
       ],
-      "trendScore": 81,
+      "trendScore": 77,
       "whyTrending": "Apartment-size kitchens get a French door option too - this 30-inch Frigidaire is $600 off for Boxing Week."
-    },
-    {
-      "atLowest30d": false,
-      "brand": "GE",
-      "category": "Appliances",
-      "description": "GE's 33-inch French door refrigerator with a generous 25 cu. ft. interior, a Quick Space shelf, humidity-controlled drawers and adjustable door storage in stainless steel.",
-      "id": "ge-33-25-french-door-refrigerator",
-      "image": "assets/products/ge-33-25-french-door-refrigerator.jpg",
-      "interestDelta": 5,
-      "lowestPrice30d": 1599.99,
-      "lowestPrice30dDate": "2026-12-29",
-      "name": "GE 33\" 25 Cu. Ft. French Door Refrigerator (GNE25DYRKFS) - Stainless Steel",
-      "previousPrice": null,
-      "price": 1599.99,
-      "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "failed_kept_last_verified",
-      "priceChecked": "2026-12-29",
-      "priceDelta": 0.0,
-      "priceDrop": false,
-      "priceHistory": [
-        {
-          "date": "2026-12-29",
-          "price": 1599.99
-        }
-      ],
-      "priceHistoryDays": 1,
-      "priceNote": "Best Buy Canada posted price",
-      "priceSource": "Best Buy Canada",
-      "priceUrl": "https://www.bestbuy.ca/en-ca/product/ge-33-25-cu-ft-french-door-refrigerator-gne25dyrkfs-stainless-steel/15923682",
-      "stores": [
-        {
-          "name": "Best Buy Canada",
-          "url": "https://www.bestbuy.ca/en-ca/product/ge-33-25-cu-ft-french-door-refrigerator-gne25dyrkfs-stainless-steel/15923682"
-        },
-        {
-          "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=GE+33+25+cu+ft+french+door+refrigerator+GNE25DYRKFS&tag=mapleaisle1019-20"
-        },
-        {
-          "name": "Canadian Tire",
-          "url": "https://www.canadiantire.ca/en/search-results.html?q=GE%20french%20door%20refrigerator"
-        },
-        {
-          "name": "Walmart Canada",
-          "url": "https://www.walmart.ca/en/c/kp/ge-french-door-refrigerator"
-        }
-      ],
-      "trendScore": 79,
-      "whyTrending": "GE's 25 cu. ft. French door is a Boxing Week staple - big capacity, a quick-space shelf, and $200 off."
     },
     {
       "id": "home-essentials-ice-melter-20kg",
@@ -367,7 +366,7 @@
       "category": "Cleaning & Reset",
       "price": 9.97,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 78,
+      "trendScore": 74,
       "interestDelta": 5,
       "whyTrending": "The December restock item - driveways and steps eat a 20 kg bag fast once freeze-thaw cycles start.",
       "stores": [
@@ -392,7 +391,7 @@
       "priceSource": "https://www.homehardware.ca/en/high-performance-ice-melter-20-kg/p/5548555",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -455,7 +454,7 @@
           "url": "https://www.walmart.ca/en/c/kp/frigidaire-side-by-side-refrigerator"
         }
       ],
-      "trendScore": 77,
+      "trendScore": 73,
       "whyTrending": "Side-by-side storage with ice and water through the door - a family-size Frigidaire at a Boxing Week price."
     },
     {
@@ -466,7 +465,7 @@
       "category": "Cleaning & Reset",
       "price": 37.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 76,
+      "trendScore": 72,
       "interestDelta": 5,
       "whyTrending": "Peak shovel season: the first big storms are when last year's cracked blade gets replaced.",
       "stores": [
@@ -491,7 +490,7 @@
       "priceSource": "https://www.homehardware.ca/en/18-poly-blade-snow-shovel-with-fiberglass-d-grip-handle/p/5550106",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -516,7 +515,7 @@
       "category": "Cozy Living",
       "price": 39.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 74,
+      "trendScore": 70,
       "interestDelta": 5,
       "whyTrending": "The coldest weeks of the year are still ahead - a small ceramic heater is the drafty-room fix Canadians buy every January.",
       "stores": [
@@ -541,7 +540,7 @@
       "priceSource": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -566,7 +565,7 @@
       "category": "Cleaning & Reset",
       "price": 24.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 73,
+      "trendScore": 69,
       "interestDelta": 5,
       "whyTrending": "For driveways cleared after every snowfall, a pusher beats lifting - a mid-winter staple across Canada.",
       "stores": [
@@ -591,7 +590,7 @@
       "priceSource": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -616,7 +615,7 @@
       "category": "Cozy Living",
       "price": 13.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 72,
+      "trendScore": 68,
       "interestDelta": 5,
       "whyTrending": "Drafty windows show themselves the first cold week - film kits are the cheapest heat-saver in the house.",
       "stores": [
@@ -641,7 +640,7 @@
       "priceSource": "https://www.homehardware.ca/en/64-x-210-insulation-window-kit/p/2396188",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -666,7 +665,7 @@
       "category": "Tools",
       "price": 79.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 70,
+      "trendScore": 66,
       "interestDelta": 5,
       "whyTrending": "Boxing Week is when garage tool kits get upgraded - a full socket set is the staple every home mechanic reaches for first.",
       "stores": [
@@ -691,7 +690,7 @@
       "priceSource": "https://www.homehardware.ca/en/p/1170471",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -715,7 +714,7 @@
       "category": "Tools",
       "price": 219.0,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 68,
+      "trendScore": 64,
       "interestDelta": 5,
       "whyTrending": "The drill kit is the first buy of every Boxing Week tool run — winter reno and repair season is exactly when Canadians upgrade to brushless.",
       "stores": [
@@ -764,7 +763,7 @@
       "category": "Organization",
       "price": 7.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 68,
+      "trendScore": 64,
       "interestDelta": 5,
       "whyTrending": "Salt and slush season: a boot tray at the door is the five-minute fix that saves entry floors all winter.",
       "stores": [
@@ -789,7 +788,7 @@
       "priceSource": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -814,7 +813,7 @@
       "category": "Tools",
       "price": 39.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 66,
+      "trendScore": 62,
       "interestDelta": 5,
       "whyTrending": "Short December days mean garage and reno work happens after dark - a rechargeable work light is a winter-work essential.",
       "stores": [
@@ -839,7 +838,7 @@
       "priceSource": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -863,7 +862,7 @@
       "category": "Cozy Living",
       "price": 69.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 65,
+      "trendScore": 61,
       "interestDelta": 5,
       "whyTrending": "A focused radiant heater for the one cold room every Canadian house has.",
       "stores": [
@@ -913,7 +912,7 @@
       "category": "Tools",
       "price": 107.4,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 64,
+      "trendScore": 60,
       "interestDelta": 5,
       "whyTrending": "Impact drivers top Boxing Week tool lists — deck screws, lag bolts and flat-pack season all call for one.",
       "stores": [
@@ -962,7 +961,7 @@
       "category": "Tools",
       "price": 52.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 64,
+      "trendScore": 60,
       "interestDelta": 5,
       "whyTrending": "New tools from Boxing Week need somewhere to live - a 28-inch box is the garage-reset buy that follows the tool run.",
       "stores": [
@@ -987,7 +986,7 @@
       "priceSource": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1011,7 +1010,7 @@
       "category": "Cleaning & Reset",
       "price": 55.59,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 63,
+      "trendScore": 59,
       "interestDelta": 5,
       "whyTrending": "The first real snowfall sells out shovels — a wide poly blade moves snow fast.",
       "stores": [
@@ -1061,7 +1060,7 @@
       "category": "Tools",
       "price": 169.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 62,
+      "trendScore": 58,
       "interestDelta": 5,
       "whyTrending": "A full socket set is the classic Boxing Week garage upgrade — winter is when the car work moves indoors.",
       "stores": [
@@ -1110,7 +1109,7 @@
       "category": "Tools",
       "price": 31.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 62,
+      "trendScore": 58,
       "interestDelta": 5,
       "whyTrending": "The most-reached-for tool in any project kit - and the one that always goes missing, so Boxing Week restocks are a ritual.",
       "stores": [
@@ -1135,7 +1134,7 @@
       "priceSource": "https://www.homehardware.ca/en/fatmax-heavy-duty-tape-measure-25/p/1048878",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1159,7 +1158,7 @@
       "category": "Cleaning & Reset",
       "price": 10.92,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 61,
+      "trendScore": 57,
       "interestDelta": 5,
       "whyTrending": "Ice melt is the first thing gone after a freezing-rain night — stock up before, not after.",
       "stores": [
@@ -1209,7 +1208,7 @@
       "category": "Tools",
       "price": 178.0,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 59,
+      "trendScore": 55,
       "interestDelta": 5,
       "whyTrending": "The problem-solver tool of winter reno season — it cuts, sands and scrapes in places no other saw reaches.",
       "stores": [
@@ -1258,7 +1257,7 @@
       "category": "Tools",
       "price": 199.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 57,
+      "trendScore": 53,
       "interestDelta": 5,
       "whyTrending": "New tools from Boxing Week need somewhere to live — rolling storage tops the January organization list.",
       "stores": [
@@ -1307,7 +1306,7 @@
       "category": "Tools",
       "price": 148.0,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 56,
+      "trendScore": 52,
       "interestDelta": 5,
       "whyTrending": "Circular saws anchor Boxing Week tool deals — shelving, framing and winter workshop projects start here.",
       "stores": [
@@ -1356,7 +1355,7 @@
       "category": "Tools",
       "price": 139.0,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 54,
+      "trendScore": 50,
       "interestDelta": 5,
       "whyTrending": "Measure a whole room solo in seconds — a Boxing Week favourite for anyone planning winter renovations.",
       "stores": [
@@ -1405,7 +1404,7 @@
       "category": "Tools",
       "price": 34.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 53,
+      "trendScore": 49,
       "interestDelta": 5,
       "whyTrending": "Short December days make a bright work light the most-used tool in the garage.",
       "stores": [
@@ -1454,7 +1453,7 @@
       "category": "Cozy Living",
       "price": 9.29,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 52,
+      "trendScore": 48,
       "interestDelta": 5,
       "whyTrending": "Sealing drafty windows is the cheapest heat a Canadian can buy in January.",
       "stores": [
@@ -1504,7 +1503,7 @@
       "category": "Tools",
       "price": 49.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 51,
+      "trendScore": 47,
       "interestDelta": 5,
       "whyTrending": "Shelves, TVs and cabinets go up over the holidays — a stud sensor is what keeps them on the wall.",
       "stores": [
@@ -1553,7 +1552,7 @@
       "category": "Tools",
       "price": 49.97,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 49,
+      "trendScore": 45,
       "interestDelta": 5,
       "whyTrending": "Dead outlets, tripped circuits and battery checks spike in winter — a real multimeter answers in seconds.",
       "stores": [
@@ -1602,7 +1601,7 @@
       "category": "Organization",
       "price": 4.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 48,
+      "trendScore": 44,
       "interestDelta": 5,
       "whyTrending": "Slush season: a boot tray at the door saves every floor in the house.",
       "stores": [
@@ -1652,7 +1651,7 @@
       "category": "Tools",
       "price": 212.0,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 46,
+      "trendScore": 42,
       "interestDelta": 5,
       "whyTrending": "Pros swear by Stabila — a Boxing Week splurge that makes every shelf, door and cabinet actually level.",
       "stores": [
@@ -1701,7 +1700,7 @@
       "category": "Cozy Living",
       "price": 82.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 44,
+      "trendScore": 40,
       "interestDelta": 5,
       "whyTrending": "A sealed garage door keeps the whole house warmer — and the snow out of the garage.",
       "stores": [
@@ -1751,7 +1750,7 @@
       "category": "Tools",
       "price": 15.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 43,
+      "trendScore": 39,
       "interestDelta": 5,
       "whyTrending": "The tape measure that lives in every junk drawer — cheap, tough, and replaced every Boxing Week.",
       "stores": [
@@ -1800,7 +1799,7 @@
       "category": "Cleaning & Reset",
       "price": 129.98,
       "priceNote": "Typical CA price",
-      "trendScore": 38,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Post-holiday spill resets & winter boot salt stains driving #1 cleaning searches.",
       "stores": [
@@ -1846,7 +1845,7 @@
       "category": "Kitchen",
       "price": 139.98,
       "priceNote": "Boxing Week price",
-      "trendScore": 36,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Compact glass-container air frying saves counter space in condos and apartments.",
       "stores": [
@@ -2077,7 +2076,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/hallbar-bin-with-lid-light-gray-20420203/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2118,7 +2117,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/korken-jar-with-lid-clear-glass-20227984/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2165,7 +2164,7 @@
       "priceDelta": 0.0,
       "priceChecked": "2026-12-29",
       "priceSource": "https://www.ikea.com/ca/en/p/nissafors-utility-cart-black-20399777/",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -2199,7 +2198,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/vardagen-jar-with-lid-clear-glass-70584211/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2320,7 +2319,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/skubb-box-set-of-6-white-00428549/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2361,7 +2360,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/annons-5-piece-cookware-set-glass-stainless-steel-30577854/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2444,7 +2443,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/nojig-organizer-plastic-beige-20468105/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2485,7 +2484,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/ikea-365-frying-pan-stainless-steel-non-stick-coating-20580705/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2526,7 +2525,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/tisken-hook-with-suction-cup-white-70381275/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2567,7 +2566,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/koppla-5-outlet-power-strip-2-usb-ports-white-10280825/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2608,7 +2607,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/jaell-laundry-bag-with-stand-white-30553607/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2691,7 +2690,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/bekvaem-step-stool-beech-50484670/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2732,7 +2731,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/upphetta-french-press-coffee-maker-glass-stainless-steel-00297850/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2773,7 +2772,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/vesken-cart-white-00471222/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2814,7 +2813,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/riklig-teapot-glass-90150071/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2861,7 +2860,7 @@
       "priceDelta": 0.0,
       "priceChecked": "2026-12-29",
       "priceSource": "https://www.ikea.com/ca/en/p/raskog-utility-cart-white-00586789/",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -2895,7 +2894,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/fniss-trash-can-white-40295439/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2936,7 +2935,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/ikea-365-food-container-with-lid-rectangular-glass-20625252/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3019,7 +3018,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/grillplats-plug-smart-70624740/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3060,7 +3059,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/aptitlig-chopping-board-bamboo-60233426/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3149,7 +3148,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/foernuftig-air-purifier-white-50461961/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3233,7 +3232,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/uppatvind-air-purifier-beige-10641318/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3274,7 +3273,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/aendlig-3-piece-knife-set-light-gray-white-80578342/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3357,7 +3356,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal-white-30583925/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3398,7 +3397,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/genomsnitt-scale-40480494/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3439,7 +3438,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/kajplats-led-bulb-e26-1100-lumen-smart-color-and-white-spectrum-globe-opal-white-10611463/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3480,7 +3479,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/mixtur-oven-serving-dish-clear-glass-60058762/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3521,7 +3520,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/hornmal-throw-off-white-20529095/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3563,7 +3562,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/flundra-dish-drainer-white-40176950/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3604,7 +3603,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/vitmossa-throw-gray-90304889/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3646,7 +3645,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/rinnig-dish-brush-gray-30407814/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3687,7 +3686,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pepprig-dust-pan-and-brush-gray-10527087/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3728,7 +3727,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pepprig-microfibre-cloth-20575638/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3769,7 +3768,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/bolmen-toilet-brush-holder-black-90574433/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3810,7 +3809,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/baestis-lint-roller-gray-90425626/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3851,7 +3850,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/frost-drying-rack-indoor-outdoor-white-40244831/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3892,7 +3891,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/mulig-drying-rack-indoor-outdoor-white-50228755/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3933,7 +3932,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pressa-hanging-dryer-with-16-clothes-clips-green-90579157/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3974,7 +3973,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/slibb-flexible-laundry-basket-green-20567723/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4015,7 +4014,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/dimpa-storage-bag-transparent-10056770/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4056,7 +4055,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/kuggis-box-white-10568520/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
