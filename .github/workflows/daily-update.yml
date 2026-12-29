@@ -114,3 +114,11 @@ jobs:
         if: ${{ github.event.inputs.dry_run != 'true' }}
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Notify IndexNow (Bing) of updated pages
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        continue-on-error: true
+        run: |
+          curl -sS -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"mapleaisle.ca\",\"key\":\"6d48c8df31504c519776551e6b4a178f\",\"keyLocation\":\"https://mapleaisle.ca/6d48c8df31504c519776551e6b4a178f.txt\",\"urlList\":[\"https://mapleaisle.ca/\",\"https://mapleaisle.ca/winter.html\",\"https://mapleaisle.ca/boxing-week.html\"]}" || true
