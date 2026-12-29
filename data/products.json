@@ -3192,6 +3192,502 @@
       "atLowest30d": true,
       "priceHistoryDays": 2,
       "description": "A white storage box from IKEA with clean lines that stacks neatly on shelves, in cabinets or inside wardrobes. It is a versatile size for corralling craft supplies, cables, paperwork and other household clutter."
+    },
+    {
+      "id": "stanley-40-piece-socket-set",
+      "image": "assets/products/stanley-40-piece-socket-set.jpg",
+      "name": "STANLEY 1/4\" & 3/8\" Drive Mechanic's Socket Set - 40 Piece, with Case",
+      "brand": "STANLEY",
+      "category": "Tools",
+      "price": 79.99,
+      "priceNote": "Home Hardware posted price",
+      "trendScore": 82,
+      "interestDelta": 5,
+      "whyTrending": "Boxing Week is when garage tool kits get upgraded - a full socket set is the staple every home mechanic reaches for first.",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/p/1170471"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=STANLEY+40+piece+socket+set&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=STANLEY%2040%20piece%20socket%20set"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/stanley-40-piece-socket-set"
+        }
+      ],
+      "priceUrl": "https://www.homehardware.ca/en/p/1170471",
+      "priceSource": "Home Hardware",
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "verified",
+      "priceDelta": 0.0,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 79.99
+        }
+      ],
+      "lowestPrice30d": 79.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "description": "STANLEY's 40-piece mechanic's socket set in a blow-moulded carry case - 1/4\" and 3/8\" drive sockets with a 72-tooth ratchet, built for garage, auto and around-the-house repairs."
+    },
+    {
+      "id": "omnimax-20w-led-work-light",
+      "image": "assets/products/omnimax-20w-led-work-light.jpg",
+      "name": "OMNIMAX 20W LED Rechargeable Work Light - with Flexible Stand",
+      "brand": "OMNIMAX",
+      "category": "Tools",
+      "price": 39.99,
+      "priceNote": "Home Hardware posted price",
+      "trendScore": 78,
+      "interestDelta": 5,
+      "whyTrending": "Short December days mean garage and reno work happens after dark - a rechargeable work light is a winter-work essential.",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=OMNIMAX+20W+LED+rechargeable+work+light&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=LED%20rechargeable%20work%20light"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/led-rechargeable-work-light"
+        }
+      ],
+      "priceUrl": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452",
+      "priceSource": "Home Hardware",
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "verified",
+      "priceDelta": 0.0,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 39.99
+        }
+      ],
+      "lowestPrice30d": 39.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "description": "A 20W rechargeable COB work light putting out 1,500 lumens on high, on a flexible stand, with a USB power-bank function - cordless light for the garage, the jobsite or a power outage."
+    },
+    {
+      "id": "stanley-fatmax-tape-measure-25",
+      "image": "assets/products/stanley-fatmax-tape-measure-25.jpg",
+      "name": "STANLEY FatMax Heavy Duty Tape Measure - 25'",
+      "brand": "STANLEY",
+      "category": "Tools",
+      "price": 31.99,
+      "priceNote": "Home Hardware posted price",
+      "trendScore": 74,
+      "interestDelta": 5,
+      "whyTrending": "The most-reached-for tool in any project kit - and the one that always goes missing, so Boxing Week restocks are a ritual.",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/fatmax-heavy-duty-tape-measure-25/p/1048878"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=STANLEY+FatMax+25+ft+tape+measure&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=STANLEY%20FatMax%20tape%20measure%2025"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/stanley-fatmax-tape-measure"
+        }
+      ],
+      "priceUrl": "https://www.homehardware.ca/en/fatmax-heavy-duty-tape-measure-25/p/1048878",
+      "priceSource": "Home Hardware",
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "verified",
+      "priceDelta": 0.0,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 31.99
+        }
+      ],
+      "lowestPrice30d": 31.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "description": "STANLEY's FatMax 25 ft tape with an extra-wide 1-1/4\" blade, 11 ft of standout and BladeArmor coating at the hook - the jobsite standard for measuring solo."
+    },
+    {
+      "id": "stanley-28-fatmax-tool-box",
+      "image": "assets/products/stanley-28-fatmax-tool-box.jpg",
+      "name": "STANLEY 28\" FATMAX Structural Foam Tool Box",
+      "brand": "STANLEY",
+      "category": "Tools",
+      "price": 52.99,
+      "priceNote": "Home Hardware posted price",
+      "trendScore": 76,
+      "interestDelta": 5,
+      "whyTrending": "New tools from Boxing Week need somewhere to live - a 28-inch box is the garage-reset buy that follows the tool run.",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=STANLEY+FATMAX+28+tool+box&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=STANLEY%20FATMAX%20tool%20box"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/stanley-fatmax-tool-box"
+        }
+      ],
+      "priceUrl": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501",
+      "priceSource": "Home Hardware",
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "verified",
+      "priceDelta": 0.0,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 52.99
+        }
+      ],
+      "lowestPrice30d": 52.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "description": "STANLEY's 28-inch FATMAX structural-foam tool box with a water-resistant seal, soft-grip handle and a portable half tray - room for power tools and gear, built to be carried daily."
+    },
+    {
+      "id": "benchmark-18-snow-shovel",
+      "image": "assets/products/benchmark-18-snow-shovel.jpg",
+      "name": "BENCHMARK 18\" Poly Blade Snow Shovel with Fiberglass D-Grip Handle",
+      "brand": "BENCHMARK",
+      "category": "Cleaning & Reset",
+      "price": 37.99,
+      "priceNote": "Home Hardware posted price",
+      "trendScore": 88,
+      "interestDelta": 5,
+      "whyTrending": "Peak shovel season: the first big storms are when last year's cracked blade gets replaced.",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/18-poly-blade-snow-shovel-with-fiberglass-d-grip-handle/p/5550106"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=snow+shovel+18+inch+fiberglass&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=snow%20shovel%2018%20fiberglass"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/snow-shovel"
+        }
+      ],
+      "priceUrl": "https://www.homehardware.ca/en/18-poly-blade-snow-shovel-with-fiberglass-d-grip-handle/p/5550106",
+      "priceSource": "Home Hardware",
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "verified",
+      "priceDelta": 0.0,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 37.99
+        }
+      ],
+      "lowestPrice30d": 37.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "description": "An 18-inch poly-blade snow shovel with a lightweight fiberglass shaft, oversized D-grip and an aluminum wear strip - built for driveway after driveway of Canadian snow.",
+      "season": "winter"
+    },
+    {
+      "id": "garant-21-snow-pusher",
+      "image": "assets/products/garant-21-snow-pusher.jpg",
+      "name": "GARANT 21\" Poly Blade Snow Pusher with Stained Ash Handle",
+      "brand": "GARANT",
+      "category": "Cleaning & Reset",
+      "price": 24.99,
+      "priceNote": "Home Hardware posted price",
+      "trendScore": 85,
+      "interestDelta": 5,
+      "whyTrending": "For driveways cleared after every snowfall, a pusher beats lifting - a mid-winter staple across Canada.",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Garant+21+snow+pusher&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Garant%20snow%20pusher"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/garant-snow-pusher"
+        }
+      ],
+      "priceUrl": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101",
+      "priceSource": "Home Hardware",
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "verified",
+      "priceDelta": 0.0,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 24.99
+        }
+      ],
+      "lowestPrice30d": 24.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "description": "Garant's 21-inch poly-blade snow pusher on a stained ash handle - clears a wide path in one pass without the lifting, easy on the back after a storm.",
+      "season": "winter"
+    },
+    {
+      "id": "home-essentials-ice-melter-20kg",
+      "image": "assets/products/home-essentials-ice-melter-20kg.jpg",
+      "name": "HOME ESSENTIALS High Performance Ice Melter - 20 kg",
+      "brand": "HOME ESSENTIALS",
+      "category": "Cleaning & Reset",
+      "price": 9.97,
+      "priceNote": "Home Hardware posted price",
+      "trendScore": 90,
+      "interestDelta": 5,
+      "whyTrending": "The December restock item - driveways and steps eat a 20 kg bag fast once freeze-thaw cycles start.",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/high-performance-ice-melter-20-kg/p/5548555"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=ice+melter+20+kg&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=ice%20melter%2020%20kg"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/ice-melter"
+        }
+      ],
+      "priceUrl": "https://www.homehardware.ca/en/high-performance-ice-melter-20-kg/p/5548555",
+      "priceSource": "Home Hardware",
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "verified",
+      "priceDelta": 0.0,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 9.97
+        }
+      ],
+      "lowestPrice30d": 9.97,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "description": "A 20 kg bag of high-performance ice melter with calcium chloride and CMA, effective down to -30C, with a blue tint so you can see exactly where it has been spread.",
+      "season": "winter"
+    },
+    {
+      "id": "home-essentials-ceramic-heater-oscillating",
+      "image": "assets/products/home-essentials-ceramic-heater-oscillating.jpg",
+      "name": "HOME ESSENTIALS 950W - 1500W Ceramic Heater with Oscillation & Thermostat - Black",
+      "brand": "HOME ESSENTIALS",
+      "category": "Cozy Living",
+      "price": 39.99,
+      "priceNote": "Home Hardware posted price",
+      "trendScore": 86,
+      "interestDelta": 5,
+      "whyTrending": "The coldest weeks of the year are still ahead - a small ceramic heater is the drafty-room fix Canadians buy every January.",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=ceramic+heater+oscillating+1500W&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=ceramic%20heater%20oscillating"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/ceramic-heater"
+        }
+      ],
+      "priceUrl": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
+      "priceSource": "Home Hardware",
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "verified",
+      "priceDelta": 0.0,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 39.99
+        }
+      ],
+      "lowestPrice30d": 39.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "description": "A compact ceramic heater with 950W/1500W settings, wide-angle oscillation and an adjustable thermostat - steady warmth for rooms up to 200 sq ft, with tip-over and overheat protection.",
+      "season": "winter"
+    },
+    {
+      "id": "climaloc-window-insulation-kit",
+      "image": "assets/products/climaloc-window-insulation-kit.jpg",
+      "name": "CLIMALOC 64\" x 210\" Insulation Window Kit",
+      "brand": "CLIMALOC",
+      "category": "Cozy Living",
+      "price": 13.99,
+      "priceNote": "Home Hardware posted price",
+      "trendScore": 84,
+      "interestDelta": 5,
+      "whyTrending": "Drafty windows show themselves the first cold week - film kits are the cheapest heat-saver in the house.",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/64-x-210-insulation-window-kit/p/2396188"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=window+insulation+kit+indoor&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=window%20insulation%20kit"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/window-insulation-kit"
+        }
+      ],
+      "priceUrl": "https://www.homehardware.ca/en/64-x-210-insulation-window-kit/p/2396188",
+      "priceSource": "Home Hardware",
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "verified",
+      "priceDelta": 0.0,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 13.99
+        }
+      ],
+      "lowestPrice30d": 13.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "description": "Climaloc's indoor window insulation kit - clear film and double-sided tape for five standard windows, shrink-sealed with a hair dryer to cut drafts, frost and condensation.",
+      "season": "winter"
+    },
+    {
+      "id": "millside-grey-boot-tray",
+      "image": "assets/products/millside-grey-boot-tray.jpg",
+      "name": "MILLSIDE Grey Boot Tray - 25\" x 14\"",
+      "brand": "MILLSIDE",
+      "category": "Organization",
+      "price": 7.99,
+      "priceNote": "Home Hardware posted price",
+      "trendScore": 80,
+      "interestDelta": 5,
+      "whyTrending": "Salt and slush season: a boot tray at the door is the five-minute fix that saves entry floors all winter.",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=boot+tray+25+x+14&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=boot%20tray"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/boot-tray"
+        }
+      ],
+      "priceUrl": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615",
+      "priceSource": "Home Hardware",
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "verified",
+      "priceDelta": 0.0,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 7.99
+        }
+      ],
+      "lowestPrice30d": 7.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "description": "A Canadian-made 25\" x 14\" boot tray in grey recycled plastic - corrals melting snow, salt and mud at the door and keeps entry floors dry all winter.",
+      "season": "winter"
     }
   ],
   "featured": {
