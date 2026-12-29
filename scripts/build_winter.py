@@ -297,6 +297,17 @@ def _page(winter: list[dict], deals: list[dict], payload: dict, retailer_names: 
   </header>
 
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+    <!-- Store Bar: one tracked button per featured store (static; outside every auto-patched region) -->
+    <section aria-label="Shop by store" class="mb-6">
+      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+        <span class="shrink-0 text-[11px] sm:text-xs font-bold uppercase tracking-widest text-muted mr-1">Shop by store</span>
+        <a href="https://www.amazon.ca/?tag=mapleaisle1019-20" target="_blank" rel="noopener sponsored" class="shrink-0 inline-flex items-center px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold border border-borderline bg-white text-ink hover:border-emeraldca chip-transition">Amazon.ca</a>
+        <a href="https://www.walmart.ca" target="_blank" rel="noopener sponsored" class="shrink-0 inline-flex items-center px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold border border-borderline bg-white text-ink hover:border-emeraldca chip-transition">Walmart Canada</a>
+        <a href="https://www.bestbuy.ca" target="_blank" rel="noopener sponsored" class="shrink-0 inline-flex items-center px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold border border-borderline bg-white text-ink hover:border-emeraldca chip-transition">Best Buy Canada</a>
+        <a href="https://www.homedepot.ca" target="_blank" rel="noopener sponsored" class="shrink-0 inline-flex items-center px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold border border-borderline bg-white text-ink hover:border-emeraldca chip-transition">The Home Depot Canada</a>
+        <a href="https://ca.govee.com" target="_blank" rel="noopener sponsored" class="shrink-0 inline-flex items-center px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold border border-borderline bg-white text-ink hover:border-emeraldca chip-transition">Govee</a>
+      </div>
+    </section>
     <div class="relative overflow-hidden rounded-2xl mb-6 shadow-lg" style="background: linear-gradient(100deg, #0F2B46 0%, #155E86 55%, #1D7FA8 100%); box-shadow: 0 12px 28px -10px rgba(21,94,134,.45);">
       <div class="relative px-5 sm:px-7 py-6">
         <h1 class="text-white text-2xl sm:text-4xl font-extrabold tracking-wide" style="text-shadow: 0 1px 2px rgba(0,0,0,.25);">Winter Deals in Canada</h1>
@@ -327,6 +338,7 @@ def _page(winter: list[dict], deals: list[dict], payload: dict, retailer_names: 
     </div>
   </footer>
 
+<script type="text/javascript" src="https://s.skimresources.com/js/315575X1804470.skimlinks.js"></script>
 </body>
 </html>
 """
