@@ -4081,6 +4081,915 @@
       "atLowest30d": true,
       "priceHistoryDays": 2,
       "description": "A white storage box from IKEA with clean lines that stacks neatly on shelves, in cabinets or inside wardrobes. It is a versatile size for corralling craft supplies, cables, paperwork and other household clutter."
+    },
+    {
+      "id": "nattjasmin-sheet-set-white-queen",
+      "name": "NATTJASMIN Sheet Set, White, Queen",
+      "brand": "IKEA",
+      "category": "Bedding",
+      "description": "A queen sheet set in white sateen-woven cotton and lyocell - fitted sheet, flat sheet and two pillowcases with a soft, smooth finish.",
+      "image": "assets/products/nattjasmin-sheet-set-white-queen.jpg",
+      "price": 74.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 74.99
+        }
+      ],
+      "lowestPrice30d": 74.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 62,
+      "interestDelta": 6,
+      "whyTrending": "IKEA's sateen-woven NATTJASMIN set - the everyday bedding staple the catalogue was missing.",
+      "priceNote": "IKEA Canada posted price",
+      "priceSource": "https://www.ikea.com/ca/en/p/nattjasmin-sheet-set-white-00601153/",
+      "priceUrl": "https://www.ikea.com/ca/en/p/nattjasmin-sheet-set-white-00601153/",
+      "stores": [
+        {
+          "name": "IKEA Canada",
+          "url": "https://www.ikea.com/ca/en/p/nattjasmin-sheet-set-white-00601153/"
+        }
+      ]
+    },
+    {
+      "id": "nattjasmin-duvet-cover-set-white-full-queen",
+      "name": "NATTJASMIN Duvet Cover and Pillowcase(s), White, Full/Queen",
+      "brand": "IKEA",
+      "category": "Bedding",
+      "description": "A Full/Queen duvet cover set in white sateen-woven cotton and lyocell, with pillowcase(s) included and hidden buttons to keep the insert in place.",
+      "image": "assets/products/nattjasmin-duvet-cover-set-white-full-queen.jpg",
+      "price": 69.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 69.99
+        }
+      ],
+      "lowestPrice30d": 69.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 60,
+      "interestDelta": 5,
+      "whyTrending": "The matching NATTJASMIN duvet cover set in white, Full/Queen.",
+      "priceNote": "IKEA Canada posted price",
+      "priceSource": "https://www.ikea.com/ca/en/p/nattjasmin-duvet-cover-and-pillowcase-s-white-60337155/",
+      "priceUrl": "https://www.ikea.com/ca/en/p/nattjasmin-duvet-cover-and-pillowcase-s-white-60337155/",
+      "stores": [
+        {
+          "name": "IKEA Canada",
+          "url": "https://www.ikea.com/ca/en/p/nattjasmin-duvet-cover-and-pillowcase-s-white-60337155/"
+        }
+      ]
+    },
+    {
+      "id": "klubbsporre-ergonomic-pillow",
+      "name": "KLUBBSPORRE Ergonomic Pillow, Side/Back Sleeper, Queen",
+      "brand": "IKEA",
+      "category": "Bedding",
+      "description": "An ergonomic memory-foam pillow shaped for side and back sleepers, with a cooling gel layer and a washable cover. Queen size.",
+      "image": "assets/products/klubbsporre-ergonomic-pillow.jpg",
+      "price": 69.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 69.99
+        }
+      ],
+      "lowestPrice30d": 69.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 66,
+      "interestDelta": 7,
+      "whyTrending": "IKEA's best-selling ergonomic pillow for side and back sleepers.",
+      "priceNote": "IKEA Canada posted price",
+      "priceSource": "https://www.ikea.com/ca/en/p/klubbsporre-ergonomic-pillow-side-back-sleeper-50446107/",
+      "priceUrl": "https://www.ikea.com/ca/en/p/klubbsporre-ergonomic-pillow-side-back-sleeper-50446107/",
+      "stores": [
+        {
+          "name": "IKEA Canada",
+          "url": "https://www.ikea.com/ca/en/p/klubbsporre-ergonomic-pillow-side-back-sleeper-50446107/"
+        }
+      ]
+    },
+    {
+      "id": "vagsjon-hand-bath-towels-set",
+      "name": "VÅGSJÖN Hand/Bath Towels Set",
+      "brand": "IKEA",
+      "category": "Bathroom",
+      "description": "A coordinated set of VÅGSJÖN hand and bath towels in soft, absorbent cotton terry.",
+      "image": "assets/products/vagsjon-hand-bath-towels-set.jpg",
+      "price": 25.96,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 25.96
+        }
+      ],
+      "lowestPrice30d": 25.96,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 58,
+      "interestDelta": 5,
+      "whyTrending": "A matched hand and bath towel set from IKEA's VÅGSJÖN line.",
+      "priceNote": "IKEA Canada posted price",
+      "priceSource": "https://www.ikea.com/ca/en/p/vagsjoen-hand-bath-towels-set-i-s39505985/",
+      "priceUrl": "https://www.ikea.com/ca/en/p/vagsjoen-hand-bath-towels-set-i-s39505985/",
+      "stores": [
+        {
+          "name": "IKEA Canada",
+          "url": "https://www.ikea.com/ca/en/p/vagsjoen-hand-bath-towels-set-i-s39505985/"
+        }
+      ]
+    },
+    {
+      "id": "borstaloe-shower-curtain-white",
+      "name": "BORSTALOE Shower Curtain, White, 183x183 cm (72x72\")",
+      "brand": "IKEA",
+      "category": "Bathroom",
+      "description": "A white shower curtain, 183x183 cm (72x72 in), sized for standard tubs and shower stalls.",
+      "image": "assets/products/borstaloe-shower-curtain-white.jpg",
+      "price": 21.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 21.99
+        }
+      ],
+      "lowestPrice30d": 21.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 57,
+      "interestDelta": 4,
+      "whyTrending": "A full-size 72x72 white shower curtain - the bathroom basic every home needs.",
+      "priceNote": "IKEA Canada posted price",
+      "priceSource": "https://www.ikea.com/ca/en/p/borstaloe-shower-curtain-white-10605565/",
+      "priceUrl": "https://www.ikea.com/ca/en/p/borstaloe-shower-curtain-white-10605565/",
+      "stores": [
+        {
+          "name": "IKEA Canada",
+          "url": "https://www.ikea.com/ca/en/p/borstaloe-shower-curtain-white-10605565/"
+        }
+      ]
+    },
+    {
+      "id": "toftbo-bath-mat-bright-blue",
+      "name": "TOFTBO Bath Mat, Bright Blue, 50x80 cm (20x31\")",
+      "brand": "IKEA",
+      "category": "Bathroom",
+      "description": "A soft microfibre bath mat in bright blue, 50x80 cm (20x31 in).",
+      "image": "assets/products/toftbo-bath-mat-bright-blue.jpg",
+      "price": 7.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 7.99
+        }
+      ],
+      "lowestPrice30d": 7.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 71,
+      "interestDelta": 9,
+      "whyTrending": "On sale at IKEA until Jan 6 - $7.99 for the TOFTBO bath mat in bright blue (regular $9.99).",
+      "priceNote": "IKEA Canada posted price",
+      "priceSource": "https://www.ikea.com/ca/en/p/toftbo-bath-mat-bright-blue-40610278/",
+      "priceUrl": "https://www.ikea.com/ca/en/p/toftbo-bath-mat-bright-blue-40610278/",
+      "stores": [
+        {
+          "name": "IKEA Canada",
+          "url": "https://www.ikea.com/ca/en/p/toftbo-bath-mat-bright-blue-40610278/"
+        }
+      ]
+    },
+    {
+      "id": "godis-glass-clear-glass-6-pack",
+      "name": "GODIS Glass, Clear Glass, 40 cl (14 oz), 6-Pack",
+      "brand": "IKEA",
+      "category": "Kitchen",
+      "description": "A 6-pack of clear-glass tumblers, 40 cl (14 oz) each - everyday drinking glasses for water, juice and table settings.",
+      "image": "assets/products/godis-glass-clear-glass-6-pack.jpg",
+      "price": 7.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 7.99
+        }
+      ],
+      "lowestPrice30d": 7.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 64,
+      "interestDelta": 6,
+      "whyTrending": "Six 14 oz everyday glasses for $7.99 - IKEA's GODIS set.",
+      "priceNote": "IKEA Canada posted price",
+      "priceSource": "https://www.ikea.com/ca/en/p/godis-glass-clear-glass-20092107/",
+      "priceUrl": "https://www.ikea.com/ca/en/p/godis-glass-clear-glass-20092107/",
+      "stores": [
+        {
+          "name": "IKEA Canada",
+          "url": "https://www.ikea.com/ca/en/p/godis-glass-clear-glass-20092107/"
+        }
+      ]
+    },
+    {
+      "id": "dragon-20-piece-cutlery-set",
+      "name": "DRAGON 20-Piece Cutlery Set, Stainless Steel",
+      "brand": "IKEA",
+      "category": "Kitchen",
+      "description": "A 20-piece stainless steel cutlery set - forks, knives, spoons and teaspoons for four place settings, dishwasher safe.",
+      "image": "assets/products/dragon-20-piece-cutlery-set.jpg",
+      "price": 14.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 14.99
+        }
+      ],
+      "lowestPrice30d": 14.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 68,
+      "interestDelta": 7,
+      "whyTrending": "DRAGON's 20-piece stainless set - service for four at $14.99.",
+      "priceNote": "IKEA Canada posted price",
+      "priceSource": "https://www.ikea.com/ca/en/p/dragon-20-piece-cutlery-set-stainless-steel-70091761/",
+      "priceUrl": "https://www.ikea.com/ca/en/p/dragon-20-piece-cutlery-set-stainless-steel-70091761/",
+      "stores": [
+        {
+          "name": "IKEA Canada",
+          "url": "https://www.ikea.com/ca/en/p/dragon-20-piece-cutlery-set-stainless-steel-70091761/"
+        }
+      ]
+    },
+    {
+      "id": "faergklar-18-piece-dinnerware-set",
+      "name": "FÄRGKLAR 18-Piece Dinnerware Set, Matte Light Gray",
+      "brand": "IKEA",
+      "category": "Kitchen",
+      "description": "An 18-piece stoneware dinnerware set in matte light gray - dinner plates, side plates and bowls for six place settings.",
+      "image": "assets/products/faergklar-18-piece-dinnerware-set.jpg",
+      "price": 39.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 39.99
+        }
+      ],
+      "lowestPrice30d": 39.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 63,
+      "interestDelta": 6,
+      "whyTrending": "FÄRGKLAR's 18-piece matte stoneware set - service for six.",
+      "priceNote": "IKEA Canada posted price",
+      "priceSource": "https://www.ikea.com/ca/en/p/faergklar-18-piece-dinnerware-set-matte-light-gray-20564705/",
+      "priceUrl": "https://www.ikea.com/ca/en/p/faergklar-18-piece-dinnerware-set-matte-light-gray-20564705/",
+      "stores": [
+        {
+          "name": "IKEA Canada",
+          "url": "https://www.ikea.com/ca/en/p/faergklar-18-piece-dinnerware-set-matte-light-gray-20564705/"
+        }
+      ]
+    },
+    {
+      "id": "bumerang-hanger-natural-8-pack",
+      "name": "BUMERANG Hanger, Natural, 8-Pack",
+      "brand": "IKEA",
+      "category": "Organization",
+      "description": "Solid-wood hangers shaped for shirts, sweaters and pants, with shoulder grooves that keep straps from sliding off. Pack of 8.",
+      "image": "assets/products/bumerang-hanger-natural-8-pack.jpg",
+      "price": 7.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 7.99
+        }
+      ],
+      "lowestPrice30d": 7.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 65,
+      "interestDelta": 6,
+      "whyTrending": "Eight solid-wood BUMERANG hangers for $7.99 - IKEA's best-selling hanger.",
+      "priceNote": "IKEA Canada posted price",
+      "priceSource": "https://www.ikea.com/ca/en/p/bumerang-hanger-natural-30238543/",
+      "priceUrl": "https://www.ikea.com/ca/en/p/bumerang-hanger-natural-30238543/",
+      "stores": [
+        {
+          "name": "IKEA Canada",
+          "url": "https://www.ikea.com/ca/en/p/bumerang-hanger-natural-30238543/"
+        }
+      ]
+    },
+    {
+      "id": "breville-iq-electric-kettle-1-8l",
+      "name": "Breville IQ Electric Kettle - 1.8L - Stainless Steel",
+      "brand": "Breville",
+      "category": "Kitchen",
+      "description": "A 1.8L stainless steel electric kettle with five temperature settings for different teas and French press coffee, plus a 20-minute hold-temperature function.",
+      "image": "assets/products/breville-iq-electric-kettle-1-8l.jpg",
+      "price": 129.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 129.99
+        }
+      ],
+      "lowestPrice30d": 129.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 84,
+      "interestDelta": 13,
+      "whyTrending": "Boxing Week pricing - $60 off Breville's variable-temperature IQ kettle.",
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/breville-breville-iq-electric-kettle-1-8l-stainless-steel-bke820xl/10127936",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/breville-breville-iq-electric-kettle-1-8l-stainless-steel-bke820xl/10127936"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Breville+IQ+electric+kettle&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Breville%20IQ%20electric%20kettle"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/breville-iq-electric-kettle"
+        }
+      ]
+    },
+    {
+      "id": "bella-pro-toaster-2-slice",
+      "name": "Bella Pro Toaster - 2-Slice - Stainless Steel - Only at Best Buy",
+      "brand": "Bella Pro",
+      "category": "Kitchen",
+      "description": "A 2-slice stainless steel toaster with illuminated controls and adjustable browning settings for breads and bagels.",
+      "image": "assets/products/bella-pro-toaster-2-slice.jpg",
+      "price": 39.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 39.99
+        }
+      ],
+      "lowestPrice30d": 39.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 86,
+      "interestDelta": 14,
+      "whyTrending": "$70 off a 2-slice stainless toaster - one of the deepest small-appliance cuts this week.",
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/bella-pro-toaster-2-slice-stainless-steel-only-at-best-buy/18475087",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/bella-pro-toaster-2-slice-stainless-steel-only-at-best-buy/18475087"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Bella+Pro+2+slice+toaster&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Bella%20Pro%202%20slice%20toaster"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/bella-pro-2-slice-toaster"
+        }
+      ]
+    },
+    {
+      "id": "insignia-0-9-cu-ft-countertop-microwave",
+      "name": "Insignia 0.9 Cu. Ft. Compact Countertop Microwave (NS-MW9SS5-C) - Stainless Steel - Only at Best Buy",
+      "brand": "Insignia",
+      "category": "Kitchen",
+      "description": "A compact 0.9 cu. ft. countertop microwave in stainless steel with quick-cook buttons, defrost and a 30-second express option.",
+      "image": "assets/products/insignia-0-9-cu-ft-countertop-microwave.jpg",
+      "price": 89.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 89.99
+        }
+      ],
+      "lowestPrice30d": 89.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 82,
+      "interestDelta": 12,
+      "whyTrending": "$60 off Insignia's compact 0.9 cu. ft. countertop microwave.",
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/insignia-0-9-cu-ft-compact-countertop-microwave-ns-mw9ss5-c-stainless-steel-only-at-best-buy/17543706",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/insignia-0-9-cu-ft-compact-countertop-microwave-ns-mw9ss5-c-stainless-steel-only-at-best-buy/17543706"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Insignia+0.9+cu+ft+microwave&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Insignia%200.9%20cu%20ft%20microwave"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/insignia-0-9-cu-ft-microwave"
+        }
+      ]
+    },
+    {
+      "id": "ninja-professional-plus-kitchen-system",
+      "name": "Ninja Professional Plus Kitchen System with Auto-iQ, 1400-Watt(Peak) & 72 oz. Capacity - Only at Best Buy",
+      "brand": "Ninja",
+      "category": "Kitchen",
+      "description": "A 1400-watt (peak) kitchen system with a 72 oz. pitcher, Total Crushing blades and five Auto-iQ preset programs for smoothies, frozen drinks and dough.",
+      "image": "assets/products/ninja-professional-plus-kitchen-system.jpg",
+      "price": 149.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 149.99
+        }
+      ],
+      "lowestPrice30d": 149.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 88,
+      "interestDelta": 15,
+      "whyTrending": "Half price - $150 off Ninja's 1400-watt kitchen system with Auto-iQ presets.",
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/ninja-professional-plus-kitchen-system-with-auto-iq-1400-watt-peak-72-oz-capacity-only-at-best-buy/16038019",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/ninja-professional-plus-kitchen-system-with-auto-iq-1400-watt-peak-72-oz-capacity-only-at-best-buy/16038019"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Ninja+Professional+Plus+kitchen+system&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Ninja%20Professional%20Plus%20kitchen%20system"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/ninja-professional-plus-kitchen-system"
+        }
+      ]
+    },
+    {
+      "id": "panasonic-cordless-steam-iron",
+      "name": "Panasonic Cordless Steam/Dry Iron (NIQL2000N) - Champagne",
+      "brand": "Panasonic",
+      "category": "Laundry",
+      "description": "A cordless steam/dry iron with a ceramic soleplate and double-tipped precision point - it reheats in about 10 seconds on its charging base.",
+      "image": "assets/products/panasonic-cordless-steam-iron.jpg",
+      "price": 109.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 109.99
+        }
+      ],
+      "lowestPrice30d": 109.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 76,
+      "interestDelta": 10,
+      "whyTrending": "$30 off Panasonic's cordless steam iron - no cord to drag across the board.",
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/panasonic-cordless-steam-dry-iron-niql2000n-champagne/19204792",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/panasonic-cordless-steam-dry-iron-niql2000n-champagne/19204792"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Panasonic+cordless+steam+iron&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Panasonic%20cordless%20steam%20iron"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/panasonic-cordless-steam-iron"
+        }
+      ]
+    },
+    {
+      "id": "electrolux-6-series-front-load-washer",
+      "name": "Electrolux 6 Series 5.2 Cu. Ft. (IEC) Front Load Washer with LuxCare Wash, SmartBoost, StainSoak, and Pure Rinse ENERGY STAR (ELFW7637AW) - White",
+      "brand": "Electrolux",
+      "category": "Appliances",
+      "description": "A 5.2 cu. ft. (IEC) front-load washer with the LuxCare Wash system, SmartBoost pre-mix cleaning, StainSoak and a 15-minute fast wash. Energy Star certified.",
+      "image": "assets/products/electrolux-6-series-front-load-washer.jpg",
+      "price": 1249.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 1249.99
+        }
+      ],
+      "lowestPrice30d": 1249.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 79,
+      "interestDelta": 11,
+      "whyTrending": "Electrolux's 6 Series front-load washer, $50 off - pairs with the matching 6 Series dryer.",
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/electrolux-6-series-5-2-cu-ft-iec-front-load-washer-with-luxcare-wash-smartboost-stainsoak-and-pure-rinse-energy-star-elfw7637aw-white/15555042",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/electrolux-6-series-5-2-cu-ft-iec-front-load-washer-with-luxcare-wash-smartboost-stainsoak-and-pure-rinse-energy-star-elfw7637aw-white/15555042"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Electrolux+6+Series+front+load+washer&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Electrolux%206%20Series%20front%20load%20washer"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/electrolux-front-load-washer"
+        }
+      ]
+    },
+    {
+      "id": "electrolux-6-series-electric-dryer",
+      "name": "Electrolux 6 Series 8 Cu. Ft. Large Capacity Stackable Electric Dryer with LuxCare Dry System & 11 Drying Cycles (ELFE763CAW) - White",
+      "brand": "Electrolux",
+      "category": "Appliances",
+      "description": "An 8 cu. ft. stackable electric dryer with the LuxCare Dry system, 11 cycles and steam to release wrinkles and refresh clothes.",
+      "image": "assets/products/electrolux-6-series-electric-dryer.jpg",
+      "price": 1149.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 1149.99
+        }
+      ],
+      "lowestPrice30d": 1149.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 78,
+      "interestDelta": 11,
+      "whyTrending": "The matching Electrolux 6 Series dryer, $50 off - stack it with the washer to save floor space.",
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/electrolux-6-series-8-cu-ft-large-capacity-stackable-electric-dryer-with-luxcare-dry-system-11-drying-cycles-elfe763caw-white/15555059",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/electrolux-6-series-8-cu-ft-large-capacity-stackable-electric-dryer-with-luxcare-dry-system-11-drying-cycles-elfe763caw-white/15555059"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Electrolux+6+Series+electric+dryer&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Electrolux%206%20Series%20electric%20dryer"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/electrolux-electric-dryer"
+        }
+      ]
+    },
+    {
+      "id": "frigidaire-24-built-in-dishwasher",
+      "name": "Frigidaire 24\" 60dB Front-Control Built-In Dishwasher ENERGY STAR (FFCD2413US) - Stainless Steel",
+      "brand": "Frigidaire",
+      "category": "Appliances",
+      "description": "A 24-inch front-control built-in dishwasher that fits 14 place settings, with a 4-hour delay start and a stay-put door. Energy Star certified.",
+      "image": "assets/products/frigidaire-24-built-in-dishwasher.jpg",
+      "price": 479.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 479.99
+        }
+      ],
+      "lowestPrice30d": 479.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 85,
+      "interestDelta": 13,
+      "whyTrending": "$100 off Frigidaire's 14-place-setting built-in dishwasher for Boxing Week.",
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/frigidaire-24-60db-front-control-built-in-dishwasher-energy-star-ffcd2413us-stainless-steel/12869927",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/frigidaire-24-60db-front-control-built-in-dishwasher-energy-star-ffcd2413us-stainless-steel/12869927"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Frigidaire+24+built-in+dishwasher&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Frigidaire%2024%20built-in%20dishwasher"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/frigidaire-built-in-dishwasher"
+        }
+      ]
+    },
+    {
+      "id": "vileda-super-angle-one-sweep-broom-with-dustpan",
+      "name": "VILEDA Super Angle One Sweep Broom with Step-On Dust Pan",
+      "brand": "VILEDA",
+      "category": "Cleaning & Reset",
+      "description": "An angled broom with dual bristles and Wave technology for corners and fine dust, paired with a step-on dual-action dustpan that clips to the handle for storage.",
+      "image": "assets/products/vileda-super-angle-one-sweep-broom-with-dustpan.jpg",
+      "price": 19.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 19.99
+        }
+      ],
+      "lowestPrice30d": 19.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 72,
+      "interestDelta": 9,
+      "whyTrending": "Vileda's One Sweep broom with a step-on dustpan that clips to the handle.",
+      "priceNote": "Home Hardware posted price",
+      "priceSource": "https://www.homehardware.ca/en/super-angle-one-sweep-broom-with-step-on-dust-pan/p/4515008",
+      "priceUrl": "https://www.homehardware.ca/en/super-angle-one-sweep-broom-with-step-on-dust-pan/p/4515008",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/super-angle-one-sweep-broom-with-step-on-dust-pan/p/4515008"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Vileda+broom+dustpan&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Vileda%20broom%20dustpan"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/vileda-broom-with-dustpan"
+        }
+      ]
+    },
+    {
+      "id": "glad-52-pack-extra-small-garbage-bags",
+      "name": "GLAD 52 Pack 17\" x 20\" 15L Extra Small White Easy Tie Garbage Bags",
+      "brand": "GLAD",
+      "category": "Cleaning & Reset",
+      "description": "Extra-small 15L easy-tie garbage bags with Febreze Fresh Clean scent - four-flap ties make them simple to close, lift and carry. Box of 52.",
+      "image": "assets/products/glad-52-pack-extra-small-garbage-bags.jpg",
+      "price": 8.49,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 8.49
+        }
+      ],
+      "lowestPrice30d": 8.49,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 70,
+      "interestDelta": 8,
+      "whyTrending": "52 extra-small GLAD easy-tie bags with Febreze freshness - $8.49 at Home Hardware.",
+      "priceNote": "Home Hardware posted price",
+      "priceSource": "https://www.homehardware.ca/en/52-pack-17-x-20-15l-extra-small-white-easy-tie-garbage-bags/p/4440165",
+      "priceUrl": "https://www.homehardware.ca/en/52-pack-17-x-20-15l-extra-small-white-easy-tie-garbage-bags/p/4440165",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/52-pack-17-x-20-15l-extra-small-white-easy-tie-garbage-bags/p/4440165"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Glad+garbage+bags&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Glad%20garbage%20bags"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/glad-garbage-bags"
+        }
+      ]
+    },
+    {
+      "id": "finish-powerball-quantum-ultramax-72-pack",
+      "name": "FINISH Powerball Quantum Ultramax Dishwasher Detergent - 72 Pack",
+      "brand": "FINISH",
+      "category": "Cleaning & Reset",
+      "description": "Three-chamber dishwasher tabs with 21x power actions to scrub, degrease and shine - no pre-rinse needed and wrapper-free. Pack of 72.",
+      "image": "assets/products/finish-powerball-quantum-ultramax-72-pack.jpg",
+      "price": 27.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 27.99
+        }
+      ],
+      "lowestPrice30d": 27.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "previousPrice": null,
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "atLowest30d": false,
+      "priceHistoryDays": 1,
+      "priceChecked": "2026-12-29",
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "trendScore": 74,
+      "interestDelta": 9,
+      "whyTrending": "72 FINISH Quantum Ultramax tabs - the dishwasher staple, tracked at Home Hardware.",
+      "priceNote": "Home Hardware posted price",
+      "priceSource": "https://www.homehardware.ca/en/powerball-quantum-ultramax-dishwasher-detergent-72-pack/p/4510668",
+      "priceUrl": "https://www.homehardware.ca/en/powerball-quantum-ultramax-dishwasher-detergent-72-pack/p/4510668",
+      "stores": [
+        {
+          "name": "Home Hardware",
+          "url": "https://www.homehardware.ca/en/powerball-quantum-ultramax-dishwasher-detergent-72-pack/p/4510668"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Finish+dishwasher+pods&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Finish%20dishwasher%20detergent"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/finish-dishwasher-detergent"
+        }
+      ]
     }
   ],
   "featured": {
