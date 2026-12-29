@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-29T17:18:31Z",
+  "last_updated_iso": "2026-12-29T17:25:33Z",
   "last_updated_label": "Dec 29, 2026",
   "source_mode": "live_rss_enriched",
   "price_check_summary": {
@@ -11,7 +11,7 @@
     "changed": 0,
     "failed": 11,
     "no_product_url": 8,
-    "run_iso": "2026-12-29T17:18:31Z",
+    "run_iso": "2026-12-29T17:25:33Z",
     "mode": "full"
   },
   "products": [
@@ -23,7 +23,7 @@
       "category": "Cleaning & Reset",
       "price": 9.97,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 86,
+      "trendScore": 82,
       "interestDelta": 5,
       "whyTrending": "The December restock item - driveways and steps eat a 20 kg bag fast once freeze-thaw cycles start.",
       "stores": [
@@ -73,7 +73,7 @@
       "category": "Cleaning & Reset",
       "price": 37.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 84,
+      "trendScore": 80,
       "interestDelta": 5,
       "whyTrending": "Peak shovel season: the first big storms are when last year's cracked blade gets replaced.",
       "stores": [
@@ -123,7 +123,7 @@
       "category": "Cozy Living",
       "price": 39.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 82,
+      "trendScore": 78,
       "interestDelta": 5,
       "whyTrending": "The coldest weeks of the year are still ahead - a small ceramic heater is the drafty-room fix Canadians buy every January.",
       "stores": [
@@ -173,7 +173,7 @@
       "category": "Cleaning & Reset",
       "price": 24.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 81,
+      "trendScore": 77,
       "interestDelta": 5,
       "whyTrending": "For driveways cleared after every snowfall, a pusher beats lifting - a mid-winter staple across Canada.",
       "stores": [
@@ -223,7 +223,7 @@
       "category": "Cozy Living",
       "price": 13.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 80,
+      "trendScore": 76,
       "interestDelta": 5,
       "whyTrending": "Drafty windows show themselves the first cold week - film kits are the cheapest heat-saver in the house.",
       "stores": [
@@ -273,7 +273,7 @@
       "category": "Tools",
       "price": 79.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 78,
+      "trendScore": 74,
       "interestDelta": 5,
       "whyTrending": "Boxing Week is when garage tool kits get upgraded - a full socket set is the staple every home mechanic reaches for first.",
       "stores": [
@@ -322,7 +322,7 @@
       "category": "Tools",
       "price": 219.0,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 76,
+      "trendScore": 72,
       "interestDelta": 5,
       "whyTrending": "The drill kit is the first buy of every Boxing Week tool run — winter reno and repair season is exactly when Canadians upgrade to brushless.",
       "stores": [
@@ -371,7 +371,7 @@
       "category": "Organization",
       "price": 7.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 76,
+      "trendScore": 72,
       "interestDelta": 5,
       "whyTrending": "Salt and slush season: a boot tray at the door is the five-minute fix that saves entry floors all winter.",
       "stores": [
@@ -421,7 +421,7 @@
       "category": "Tools",
       "price": 39.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 74,
+      "trendScore": 70,
       "interestDelta": 5,
       "whyTrending": "Short December days mean garage and reno work happens after dark - a rechargeable work light is a winter-work essential.",
       "stores": [
@@ -470,7 +470,7 @@
       "category": "Cozy Living",
       "price": 69.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 73,
+      "trendScore": 69,
       "interestDelta": 5,
       "whyTrending": "A focused radiant heater for the one cold room every Canadian house has.",
       "stores": [
@@ -520,7 +520,7 @@
       "category": "Tools",
       "price": 107.4,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 72,
+      "trendScore": 68,
       "interestDelta": 5,
       "whyTrending": "Impact drivers top Boxing Week tool lists — deck screws, lag bolts and flat-pack season all call for one.",
       "stores": [
@@ -569,7 +569,7 @@
       "category": "Tools",
       "price": 52.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 72,
+      "trendScore": 68,
       "interestDelta": 5,
       "whyTrending": "New tools from Boxing Week need somewhere to live - a 28-inch box is the garage-reset buy that follows the tool run.",
       "stores": [
@@ -618,7 +618,7 @@
       "category": "Cleaning & Reset",
       "price": 55.59,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 71,
+      "trendScore": 67,
       "interestDelta": 5,
       "whyTrending": "The first real snowfall sells out shovels — a wide poly blade moves snow fast.",
       "stores": [
@@ -668,7 +668,7 @@
       "category": "Tools",
       "price": 169.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 70,
+      "trendScore": 66,
       "interestDelta": 5,
       "whyTrending": "A full socket set is the classic Boxing Week garage upgrade — winter is when the car work moves indoors.",
       "stores": [
@@ -717,7 +717,7 @@
       "category": "Tools",
       "price": 31.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 70,
+      "trendScore": 66,
       "interestDelta": 5,
       "whyTrending": "The most-reached-for tool in any project kit - and the one that always goes missing, so Boxing Week restocks are a ritual.",
       "stores": [
@@ -766,7 +766,7 @@
       "category": "Cleaning & Reset",
       "price": 10.92,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 69,
+      "trendScore": 65,
       "interestDelta": 5,
       "whyTrending": "Ice melt is the first thing gone after a freezing-rain night — stock up before, not after.",
       "stores": [
@@ -816,7 +816,7 @@
       "category": "Tools",
       "price": 178.0,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 67,
+      "trendScore": 63,
       "interestDelta": 5,
       "whyTrending": "The problem-solver tool of winter reno season — it cuts, sands and scrapes in places no other saw reaches.",
       "stores": [
@@ -865,7 +865,7 @@
       "category": "Tools",
       "price": 199.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 65,
+      "trendScore": 61,
       "interestDelta": 5,
       "whyTrending": "New tools from Boxing Week need somewhere to live — rolling storage tops the January organization list.",
       "stores": [
@@ -914,7 +914,7 @@
       "category": "Tools",
       "price": 148.0,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 64,
+      "trendScore": 60,
       "interestDelta": 5,
       "whyTrending": "Circular saws anchor Boxing Week tool deals — shelving, framing and winter workshop projects start here.",
       "stores": [
@@ -963,7 +963,7 @@
       "category": "Tools",
       "price": 139.0,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 62,
+      "trendScore": 58,
       "interestDelta": 5,
       "whyTrending": "Measure a whole room solo in seconds — a Boxing Week favourite for anyone planning winter renovations.",
       "stores": [
@@ -1012,7 +1012,7 @@
       "category": "Tools",
       "price": 34.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 61,
+      "trendScore": 57,
       "interestDelta": 5,
       "whyTrending": "Short December days make a bright work light the most-used tool in the garage.",
       "stores": [
@@ -1061,7 +1061,7 @@
       "category": "Cozy Living",
       "price": 9.29,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 60,
+      "trendScore": 56,
       "interestDelta": 5,
       "whyTrending": "Sealing drafty windows is the cheapest heat a Canadian can buy in January.",
       "stores": [
@@ -1111,7 +1111,7 @@
       "category": "Tools",
       "price": 49.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 59,
+      "trendScore": 55,
       "interestDelta": 5,
       "whyTrending": "Shelves, TVs and cabinets go up over the holidays — a stud sensor is what keeps them on the wall.",
       "stores": [
@@ -1160,7 +1160,7 @@
       "category": "Tools",
       "price": 49.97,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 57,
+      "trendScore": 53,
       "interestDelta": 5,
       "whyTrending": "Dead outlets, tripped circuits and battery checks spike in winter — a real multimeter answers in seconds.",
       "stores": [
@@ -1209,7 +1209,7 @@
       "category": "Organization",
       "price": 4.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 56,
+      "trendScore": 52,
       "interestDelta": 5,
       "whyTrending": "Slush season: a boot tray at the door saves every floor in the house.",
       "stores": [
@@ -1259,7 +1259,7 @@
       "category": "Tools",
       "price": 212.0,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 54,
+      "trendScore": 50,
       "interestDelta": 5,
       "whyTrending": "Pros swear by Stabila — a Boxing Week splurge that makes every shelf, door and cabinet actually level.",
       "stores": [
@@ -1308,7 +1308,7 @@
       "category": "Cozy Living",
       "price": 82.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 52,
+      "trendScore": 48,
       "interestDelta": 5,
       "whyTrending": "A sealed garage door keeps the whole house warmer — and the snow out of the garage.",
       "stores": [
@@ -1358,7 +1358,7 @@
       "category": "Tools",
       "price": 15.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 51,
+      "trendScore": 47,
       "interestDelta": 5,
       "whyTrending": "The tape measure that lives in every junk drawer — cheap, tough, and replaced every Boxing Week.",
       "stores": [
@@ -1407,7 +1407,7 @@
       "category": "Cleaning & Reset",
       "price": 129.98,
       "priceNote": "Typical CA price",
-      "trendScore": 46,
+      "trendScore": 42,
       "interestDelta": 5,
       "whyTrending": "Post-holiday spill resets & winter boot salt stains driving #1 cleaning searches.",
       "stores": [
@@ -1453,7 +1453,7 @@
       "category": "Kitchen",
       "price": 139.98,
       "priceNote": "Boxing Week price",
-      "trendScore": 44,
+      "trendScore": 40,
       "interestDelta": 5,
       "whyTrending": "Compact glass-container air frying saves counter space in condos and apartments.",
       "stores": [
@@ -1499,7 +1499,7 @@
       "category": "Cleaning & Reset",
       "price": 49.97,
       "priceNote": "Rollback from $69.97",
-      "trendScore": 42,
+      "trendScore": 38,
       "interestDelta": 5,
       "whyTrending": "Separate clean-and-dirty water tank system going viral for winter slush cleanups.",
       "stores": [
@@ -1541,7 +1541,7 @@
       "category": "Smart Home",
       "price": 173.0,
       "priceNote": "ENERGY STAR certified",
-      "trendScore": 40,
+      "trendScore": 36,
       "interestDelta": 5,
       "whyTrending": "Canadian homeowners cutting peak winter heating bills with smart scheduling.",
       "stores": [
@@ -1588,7 +1588,7 @@
       "category": "Cozy Living",
       "price": 44.99,
       "priceNote": "On sale from $59.99",
-      "trendScore": 38,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Top-fill cool mist relief as dry furnace air peaks across Canadian provinces.",
       "stores": [
@@ -1631,7 +1631,7 @@
       "category": "Cleaning & Reset",
       "price": 8.98,
       "priceNote": "Under $10 staple",
-      "trendScore": 37,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Repeat #CleanTok favourite for stovetops, baked-on sheet pans, and grout.",
       "stores": [
