@@ -42,22 +42,29 @@ def _product_entry(position: int, product: dict) -> dict:
     stores = product.get("stores") or []
     if stores:
         offers_url = str(stores[0].get("url", ""))
+    item = {
+        "@type": "Product",
+        "name": product["name"],
+        "brand": {"@type": "Brand", "name": product["brand"]},
+        "image": image,
+    }
+    # Real per-product description written for the site's detail view
+    # (data/products.json, added Dec 28). Google Merchant listings flags a
+    # missing "description"; emit it whenever the catalog carries one.
+    description = str(product.get("description", "")).strip()
+    if description:
+        item["description"] = description
+    item["category"] = product["category"]
+    item["offers"] = {
+        "@type": "Offer",
+        "priceCurrency": "CAD",
+        "price": f"{float(product['price']):.2f}",
+        "url": offers_url,
+    }
     return {
         "@type": "ListItem",
         "position": position,
-        "item": {
-            "@type": "Product",
-            "name": product["name"],
-            "brand": {"@type": "Brand", "name": product["brand"]},
-            "image": image,
-            "category": product["category"],
-            "offers": {
-                "@type": "Offer",
-                "priceCurrency": "CAD",
-                "price": f"{float(product['price']):.2f}",
-                "url": offers_url,
-            },
-        },
+        "item": item,
     }
 
 
