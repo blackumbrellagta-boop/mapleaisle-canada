@@ -2,18 +2,17 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-29T15:00:02Z",
+  "last_updated_iso": "2026-12-29T15:02:53Z",
   "last_updated_label": "Dec 29, 2026",
-  "source_mode": "vultr_scanner_price_run",
+  "source_mode": "live_rss_enriched",
   "price_check_summary": {
     "attempted": 55,
-    "verified": 1,
+    "verified": 42,
     "changed": 0,
-    "failed": 46,
+    "failed": 5,
     "no_product_url": 8,
-    "run_iso": "2026-12-29T15:00:02Z",
-    "mode": "price_only",
-    "runner": "vultr-scanner"
+    "run_iso": "2026-12-29T15:02:53Z",
+    "mode": "full"
   },
   "products": [
     {
@@ -24,7 +23,7 @@
       "category": "Cleaning & Reset",
       "price": 129.98,
       "priceNote": "Typical CA price",
-      "trendScore": 62,
+      "trendScore": 58,
       "interestDelta": 5,
       "whyTrending": "Post-holiday spill resets & winter boot salt stains driving #1 cleaning searches.",
       "stores": [
@@ -70,7 +69,7 @@
       "category": "Kitchen",
       "price": 139.98,
       "priceNote": "Boxing Week price",
-      "trendScore": 60,
+      "trendScore": 56,
       "interestDelta": 5,
       "whyTrending": "Compact glass-container air frying saves counter space in condos and apartments.",
       "stores": [
@@ -116,7 +115,7 @@
       "category": "Cleaning & Reset",
       "price": 49.97,
       "priceNote": "Rollback from $69.97",
-      "trendScore": 58,
+      "trendScore": 54,
       "interestDelta": 5,
       "whyTrending": "Separate clean-and-dirty water tank system going viral for winter slush cleanups.",
       "stores": [
@@ -158,7 +157,7 @@
       "category": "Smart Home",
       "price": 173.0,
       "priceNote": "ENERGY STAR certified",
-      "trendScore": 56,
+      "trendScore": 52,
       "interestDelta": 5,
       "whyTrending": "Canadian homeowners cutting peak winter heating bills with smart scheduling.",
       "stores": [
@@ -204,7 +203,7 @@
       "category": "Cozy Living",
       "price": 44.99,
       "priceNote": "On sale from $59.99",
-      "trendScore": 54,
+      "trendScore": 50,
       "interestDelta": 5,
       "whyTrending": "Top-fill cool mist relief as dry furnace air peaks across Canadian provinces.",
       "stores": [
@@ -246,7 +245,7 @@
       "category": "Cleaning & Reset",
       "price": 8.98,
       "priceNote": "Under $10 staple",
-      "trendScore": 53,
+      "trendScore": 49,
       "interestDelta": 5,
       "whyTrending": "Repeat #CleanTok favourite for stovetops, baked-on sheet pans, and grout.",
       "stores": [
@@ -292,7 +291,7 @@
       "category": "Organization",
       "price": 29.99,
       "priceNote": "Regular IKEA CA price",
-      "trendScore": 51,
+      "trendScore": 47,
       "interestDelta": 5,
       "whyTrending": "Small-space steel cart trending for coffee stations, pantries, and craft nooks.",
       "stores": [
@@ -305,7 +304,7 @@
       "priceDelta": 0.0,
       "priceChecked": "2026-12-29",
       "priceSource": "https://www.ikea.com/ca/en/p/nissafors-utility-cart-black-20399777/",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -332,7 +331,7 @@
       "category": "Laundry",
       "price": 19.99,
       "priceNote": "Handmade in Canada",
-      "trendScore": 49,
+      "trendScore": 45,
       "interestDelta": 5,
       "whyTrending": "Low-waste dryer sheet swap that cuts drying time and winter static.",
       "stores": [
@@ -370,7 +369,7 @@
       "category": "Smart Home",
       "price": 34.99,
       "priceNote": "Under $9 per plug",
-      "trendScore": 48,
+      "trendScore": 44,
       "interestDelta": 5,
       "whyTrending": "Easy automation for holiday lights, floor lamps, and winter space-saving routines.",
       "stores": [
@@ -412,14 +411,14 @@
       "category": "Organization",
       "price": 9.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 48,
+      "trendScore": 44,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/skubb-box-set-of-6-white-00428549/",
       "priceSource": "https://www.ikea.com/ca/en/p/skubb-box-set-of-6-white-00428549/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -453,14 +452,14 @@
       "category": "Kitchen",
       "price": 19.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 48,
+      "trendScore": 44,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/annons-5-piece-cookware-set-glass-stainless-steel-30577854/",
       "priceSource": "https://www.ikea.com/ca/en/p/annons-5-piece-cookware-set-glass-stainless-steel-30577854/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -494,7 +493,7 @@
       "category": "Cleaning & Reset",
       "price": 6.98,
       "priceNote": "Everyday value",
-      "trendScore": 47,
+      "trendScore": 43,
       "interestDelta": 5,
       "whyTrending": "Squeeze-bottle favourite for stainless sinks, cookware, and hard-water rings.",
       "stores": [
@@ -536,14 +535,14 @@
       "category": "Organization",
       "price": 0.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 47,
+      "trendScore": 43,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/nojig-organizer-plastic-beige-20468105/",
       "priceSource": "https://www.ikea.com/ca/en/p/nojig-organizer-plastic-beige-20468105/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -577,14 +576,14 @@
       "category": "Kitchen",
       "price": 19.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 47,
+      "trendScore": 43,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/ikea-365-frying-pan-stainless-steel-non-stick-coating-20580705/",
       "priceSource": "https://www.ikea.com/ca/en/p/ikea-365-frying-pan-stainless-steel-non-stick-coating-20580705/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -618,7 +617,7 @@
       "category": "Kitchen",
       "price": 99.99,
       "priceNote": "Costco $30 off deal",
-      "trendScore": 46,
+      "trendScore": 42,
       "interestDelta": 5,
       "whyTrending": "Home café upgrade surging as shoppers brew lattes instead of daily takeout.",
       "stores": [
@@ -660,14 +659,14 @@
       "category": "Organization",
       "price": 59.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 46,
+      "trendScore": 42,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/bekvaem-step-stool-beech-50484670/",
       "priceSource": "https://www.ikea.com/ca/en/p/bekvaem-step-stool-beech-50484670/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -701,14 +700,14 @@
       "category": "Kitchen",
       "price": 12.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 46,
+      "trendScore": 42,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/upphetta-french-press-coffee-maker-glass-stainless-steel-00297850/",
       "priceSource": "https://www.ikea.com/ca/en/p/upphetta-french-press-coffee-maker-glass-stainless-steel-00297850/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -742,14 +741,14 @@
       "category": "Organization",
       "price": 14.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 45,
+      "trendScore": 41,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/vesken-cart-white-00471222/",
       "priceSource": "https://www.ikea.com/ca/en/p/vesken-cart-white-00471222/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -783,14 +782,14 @@
       "category": "Kitchen",
       "price": 9.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 45,
+      "trendScore": 41,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/riklig-teapot-glass-90150071/",
       "priceSource": "https://www.ikea.com/ca/en/p/riklig-teapot-glass-90150071/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -824,14 +823,14 @@
       "category": "Organization",
       "price": 14.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 44,
+      "trendScore": 40,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/hallbar-bin-with-lid-light-gray-20420203/",
       "priceSource": "https://www.ikea.com/ca/en/p/hallbar-bin-with-lid-light-gray-20420203/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -865,14 +864,14 @@
       "category": "Kitchen",
       "price": 3.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 44,
+      "trendScore": 40,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/korken-jar-with-lid-clear-glass-20227984/",
       "priceSource": "https://www.ikea.com/ca/en/p/korken-jar-with-lid-clear-glass-20227984/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -906,7 +905,7 @@
       "category": "Organization",
       "price": 29.99,
       "priceNote": "Refreshed compact size",
-      "trendScore": 44,
+      "trendScore": 40,
       "interestDelta": 5,
       "whyTrending": "Popular rolling organizer for entryways, bathroom resets, and home desks.",
       "stores": [
@@ -919,7 +918,7 @@
       "priceDelta": 0.0,
       "priceChecked": "2026-12-29",
       "priceSource": "https://www.ikea.com/ca/en/p/raskog-utility-cart-white-00586789/",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -946,14 +945,14 @@
       "category": "Organization",
       "price": 1.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 43,
+      "trendScore": 39,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/fniss-trash-can-white-40295439/",
       "priceSource": "https://www.ikea.com/ca/en/p/fniss-trash-can-white-40295439/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -987,14 +986,14 @@
       "category": "Kitchen",
       "price": 14.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 43,
+      "trendScore": 39,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/ikea-365-food-container-with-lid-rectangular-glass-20625252/",
       "priceSource": "https://www.ikea.com/ca/en/p/ikea-365-food-container-with-lid-rectangular-glass-20625252/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1028,7 +1027,7 @@
       "category": "Laundry",
       "price": 28.16,
       "priceNote": "~$0.44/load at Well.ca",
-      "trendScore": 43,
+      "trendScore": 39,
       "interestDelta": 5,
       "whyTrending": "Plastic-free, space-saving Canadian detergent strips trending for condo laundry.",
       "stores": [
@@ -1070,14 +1069,14 @@
       "category": "Kitchen",
       "price": 7.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 42,
+      "trendScore": 38,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/vardagen-jar-with-lid-clear-glass-70584211/",
       "priceSource": "https://www.ikea.com/ca/en/p/vardagen-jar-with-lid-clear-glass-70584211/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1111,14 +1110,14 @@
       "category": "Smart Home",
       "price": 9.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 42,
+      "trendScore": 38,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/grillplats-plug-smart-70624740/",
       "priceSource": "https://www.ikea.com/ca/en/p/grillplats-plug-smart-70624740/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1152,14 +1151,14 @@
       "category": "Kitchen",
       "price": 4.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 41,
+      "trendScore": 37,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/aptitlig-chopping-board-bamboo-60233426/",
       "priceSource": "https://www.ikea.com/ca/en/p/aptitlig-chopping-board-bamboo-60233426/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1193,7 +1192,7 @@
       "category": "Smart Home",
       "price": 169.99,
       "priceNote": "Down from $199.99",
-      "trendScore": 41,
+      "trendScore": 37,
       "interestDelta": 5,
       "whyTrending": "Tri-zone ripple wall lighting brightening short December evenings indoors.",
       "stores": [
@@ -1241,14 +1240,14 @@
       "category": "Cozy Living",
       "price": 79.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 41,
+      "trendScore": 37,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/foernuftig-air-purifier-white-50461961/",
       "priceSource": "https://www.ikea.com/ca/en/p/foernuftig-air-purifier-white-50461961/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1282,7 +1281,7 @@
       "category": "Cozy Living",
       "price": 119.97,
       "priceNote": "Voice & app control",
-      "trendScore": 40,
+      "trendScore": 36,
       "interestDelta": 5,
       "whyTrending": "Cozy winter essential for warming beds fast before turning the thermostat down.",
       "stores": [
@@ -1324,14 +1323,14 @@
       "category": "Cozy Living",
       "price": 49.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 40,
+      "trendScore": 36,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/uppatvind-air-purifier-beige-10641318/",
       "priceSource": "https://www.ikea.com/ca/en/p/uppatvind-air-purifier-beige-10641318/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1365,14 +1364,14 @@
       "category": "Kitchen",
       "price": 9.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 40,
+      "trendScore": 36,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/aendlig-3-piece-knife-set-light-gray-white-80578342/",
       "priceSource": "https://www.ikea.com/ca/en/p/aendlig-3-piece-knife-set-light-gray-white-80578342/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1406,7 +1405,7 @@
       "category": "Cleaning & Reset",
       "price": 349.99,
       "priceNote": "Costco $200 off deal",
-      "trendScore": 39,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Deep post-holiday markdown making cordless pet-hair cleanup more accessible.",
       "stores": [
@@ -1448,14 +1447,14 @@
       "category": "Smart Home",
       "price": 6.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 39,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal-white-30583925/",
       "priceSource": "https://www.ikea.com/ca/en/p/solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal-white-30583925/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1489,14 +1488,14 @@
       "category": "Kitchen",
       "price": 14.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 39,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/genomsnitt-scale-40480494/",
       "priceSource": "https://www.ikea.com/ca/en/p/genomsnitt-scale-40480494/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1530,14 +1529,14 @@
       "category": "Smart Home",
       "price": 11.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 38,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/kajplats-led-bulb-e26-1100-lumen-smart-color-and-white-spectrum-globe-opal-white-10611463/",
       "priceSource": "https://www.ikea.com/ca/en/p/kajplats-led-bulb-e26-1100-lumen-smart-color-and-white-spectrum-globe-opal-white-10611463/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1571,14 +1570,14 @@
       "category": "Kitchen",
       "price": 7.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 38,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/mixtur-oven-serving-dish-clear-glass-60058762/",
       "priceSource": "https://www.ikea.com/ca/en/p/mixtur-oven-serving-dish-clear-glass-60058762/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1612,14 +1611,14 @@
       "category": "Cozy Living",
       "price": 14.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 37,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/hornmal-throw-off-white-20529095/",
       "priceSource": "https://www.ikea.com/ca/en/p/hornmal-throw-off-white-20529095/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1653,14 +1652,14 @@
       "category": "Kitchen",
       "price": 5.49,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 37,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/flundra-dish-drainer-white-40176950/",
       "priceSource": "https://www.ikea.com/ca/en/p/flundra-dish-drainer-white-40176950/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1694,14 +1693,14 @@
       "category": "Cozy Living",
       "price": 2.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 36,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/vitmossa-throw-gray-90304889/",
       "priceSource": "https://www.ikea.com/ca/en/p/vitmossa-throw-gray-90304889/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1735,14 +1734,14 @@
       "category": "Cleaning & Reset",
       "price": 1.99,
       "priceNote": "IKEA Canada posted price",
-      "trendScore": 36,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/rinnig-dish-brush-gray-30407814/",
       "priceSource": "https://www.ikea.com/ca/en/p/rinnig-dish-brush-gray-30407814/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1783,7 +1782,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pepprig-dust-pan-and-brush-gray-10527087/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1824,7 +1823,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/tisken-hook-with-suction-cup-white-70381275/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1865,7 +1864,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pepprig-microfibre-cloth-20575638/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1906,7 +1905,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/bolmen-toilet-brush-holder-black-90574433/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1947,7 +1946,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/koppla-5-outlet-power-strip-2-usb-ports-white-10280825/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1988,7 +1987,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/baestis-lint-roller-gray-90425626/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2029,7 +2028,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/frost-drying-rack-indoor-outdoor-white-40244831/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2070,7 +2069,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/mulig-drying-rack-indoor-outdoor-white-50228755/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2111,7 +2110,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pressa-hanging-dryer-with-16-clothes-clips-green-90579157/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2152,7 +2151,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/jaell-laundry-bag-with-stand-white-30553607/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2193,7 +2192,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/slibb-flexible-laundry-basket-green-20567723/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2234,7 +2233,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/dimpa-storage-bag-transparent-10056770/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2275,7 +2274,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/kuggis-box-white-10568520/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
