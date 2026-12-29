@@ -1269,11 +1269,6 @@
           class="px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap chip-transition bg-white text-ink shadow-sm">
           Discover
         </button>
-        <button id="tabPipeline" type="button"
-          class="px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap chip-transition text-muted hover:text-ink">
-          <span class="hidden sm:inline">Daily Auto-Update Pipeline</span>
-          <span class="sm:hidden">Pipeline</span>
-        </button>
       </nav>
 
       <!-- Saved Pill -->
@@ -1438,176 +1433,6 @@
       <p class="mt-6 text-xs text-muted text-center">
         Prices shown are representative Canadian retail snapshots in CAD (late Dec 2026) and may vary by province, Boxing Week promotion, or stock. Store chips open verified retailer pages or official Canadian store search results in a new tab.
       </p>
-    </section>
-
-    <!-- ==================== PIPELINE VIEW ==================== -->
-    <section id="viewPipeline" class="hidden fade-in">
-      <div class="bg-white border border-borderline rounded-2xl p-5 sm:p-8 mb-6 shadow-sm">
-        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
-          <div class="max-w-2xl">
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emeraldsoft text-emeraldca border border-emerald-200 mb-3">
-              Blueprint • Zero Backend Required Today
-            </span>
-            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-ink">
-              Daily Auto-Update Pipeline
-            </h1>
-            <p class="mt-2 text-sm sm:text-base text-muted leading-relaxed">
-              A simple, low-cost architecture to keep MapleAisle Canada automatically refreshed every morning at 6:00 AM ET with real Canadian demand signals and affiliate-ready store links.
-            </p>
-          </div>
-          <button id="backToDiscoverBtn" type="button"
-            class="self-start md:self-auto px-4 py-2 rounded-xl border border-borderline bg-canvas hover:bg-white text-sm font-semibold text-ink chip-transition">
-            ← Back to Live Grid
-          </button>
-        </div>
-
-        <!-- 4-Step Flow Strip -->
-        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-          <div class="p-4 rounded-xl bg-canvas border border-borderline">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-emeraldca mb-1">Step 1 • 05:45 ET</div>
-            <div class="font-semibold text-sm text-ink">Collect Signals</div>
-            <p class="text-xs text-muted mt-1">Pull Canadian movers, trends & community buzz.</p>
-          </div>
-          <div class="p-4 rounded-xl bg-canvas border border-borderline">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-emeraldca mb-1">Step 2 • 05:55 ET</div>
-            <div class="font-semibold text-sm text-ink">Score & Deduplicate</div>
-            <p class="text-xs text-muted mt-1">Match SKUs across stores and compute daily rank.</p>
-          </div>
-          <div class="p-4 rounded-xl bg-canvas border border-borderline">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-emeraldca mb-1">Step 3 • 06:00 ET</div>
-            <div class="font-semibold text-sm text-ink">Publish Snapshot</div>
-            <p class="text-xs text-muted mt-1">Save JSON/SQL row and tag affiliate links.</p>
-          </div>
-          <div class="p-4 rounded-xl bg-canvas border border-borderline">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-emeraldca mb-1">Step 4 • Always Live</div>
-            <div class="font-semibold text-sm text-ink">Edge Delivery</div>
-            <p class="text-xs text-muted mt-1">Serve cached daily snapshot fast across Canada.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Data Sources & Monetization Grid -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
-        <!-- Data Sources -->
-        <div class="bg-white border border-borderline rounded-2xl p-5 sm:p-6 shadow-sm">
-          <h2 class="text-lg font-bold text-ink mb-1">1. Canadian Data Sources</h2>
-          <p class="text-xs text-muted mb-4">Combine fast search spikes with durable household quality checks.</p>
-          <div class="space-y-3">
-            <div class="flex items-start gap-3 p-3 rounded-xl bg-canvas/70 border border-borderline">
-              <span class="w-2 h-2 rounded-full bg-emeraldca mt-1.5 shrink-0"></span>
-              <div>
-                <div class="text-sm font-semibold text-ink">Google Trends (CA, `geo=CA`)</div>
-                <p class="text-xs text-muted">Spots breakout queries in Home & Garden over the past 24 hours vs. 30-day baseline.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-3 p-3 rounded-xl bg-canvas/70 border border-borderline">
-              <span class="w-2 h-2 rounded-full bg-emeraldca mt-1.5 shrink-0"></span>
-              <div>
-                <div class="text-sm font-semibold text-ink">Amazon.ca Movers & Shakers</div>
-                <p class="text-xs text-muted">Top 24-hour sales rank climbers across Kitchen & Dining, Home & Cleaning via PA-API 5.0.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-3 p-3 rounded-xl bg-canvas/70 border border-borderline">
-              <span class="w-2 h-2 rounded-full bg-emeraldca mt-1.5 shrink-0"></span>
-              <div>
-                <div class="text-sm font-semibold text-ink">Canadian Retailer Feeds</div>
-                <p class="text-xs text-muted">Daily CAD price & stock feeds for Canadian Tire, Walmart.ca, Home Depot CA, Best Buy CA, IKEA CA, and Well.ca.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-3 p-3 rounded-xl bg-canvas/70 border border-borderline">
-              <span class="w-2 h-2 rounded-full bg-emeraldca mt-1.5 shrink-0"></span>
-              <div>
-                <div class="text-sm font-semibold text-ink">Reddit & Social Signals</div>
-                <p class="text-xs text-muted">Lightweight mention velocity from r/BuyItForLife, r/CleaningTips, and Canadian #CleanTok hashtags.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Affiliate / Monetization -->
-        <div class="bg-white border border-borderline rounded-2xl p-5 sm:p-6 shadow-sm">
-          <h2 class="text-lg font-bold text-ink mb-1">2. Affiliate & Monetization Links</h2>
-          <p class="text-xs text-muted mb-4">Swap raw store URLs for tracked Canadian affiliate links inside the publish step.</p>
-          <div class="space-y-2.5 text-sm">
-            <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-canvas/70 border border-borderline">
-              <div>
-                <div class="font-semibold text-ink">Amazon Associates Canada</div>
-                <div class="text-xs text-muted">Append your CA tracking tag (`?tag=yourid-20`)</div>
-              </div>
-              <span class="text-xs font-semibold px-2 py-0.5 rounded bg-white border border-borderline text-ink">Amazon.ca</span>
-            </div>
-            <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-canvas/70 border border-borderline">
-              <div>
-                <div class="font-semibold text-ink">CJ Affiliate / Impact</div>
-                <div class="text-xs text-muted">Direct deep links + product catalog XML feeds</div>
-              </div>
-              <span class="text-xs font-semibold px-2 py-0.5 rounded bg-white border border-borderline text-ink">Canadian Tire</span>
-            </div>
-            <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-canvas/70 border border-borderline">
-              <div>
-                <div class="font-semibold text-ink">Impact Radius</div>
-                <div class="text-xs text-muted">Automated CAD pricing & in-stock verification</div>
-              </div>
-              <span class="text-xs font-semibold px-2 py-0.5 rounded bg-white border border-borderline text-ink">Walmart / Home Depot</span>
-            </div>
-            <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-canvas/70 border border-borderline">
-              <div>
-                <div class="font-semibold text-ink">Rakuten Advertising / Partnerize</div>
-                <div class="text-xs text-muted">Seasonal promos, Boxing Week & eco-home bundles</div>
-              </div>
-              <span class="text-xs font-semibold px-2 py-0.5 rounded bg-white border border-borderline text-ink">Best Buy / Well.ca</span>
-            </div>
-          </div>
-          <p class="mt-3 text-[11px] text-muted">
-            Tip: Always display a subtle "May earn commission" note and follow Canadian Competition Bureau disclosure rules when activating affiliate links.
-          </p>
-        </div>
-      </div>
-
-      <!-- Scheduled Refresh Job Switcher -->
-      <div class="bg-white border border-borderline rounded-2xl p-5 sm:p-6 shadow-sm mb-6">
-        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
-          <div>
-            <h2 class="text-lg font-bold text-ink">3. Scheduled Daily Refresh Job</h2>
-            <p class="text-xs text-muted">Runs hands-free every morning at 06:00 AM ET (`0 11 * * *` UTC).</p>
-          </div>
-          <div class="inline-flex bg-canvas p-1 rounded-xl border border-borderline">
-            <button id="schedTabGHA" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-ink shadow-sm chip-transition">GitHub Actions</button>
-            <button id="schedTabSupa" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink chip-transition">Supabase Edge Cron</button>
-          </div>
-        </div>
-        <div id="schedDesc" class="text-xs text-muted mb-3">
-          Best for static sites: commits a fresh <code class="px-1 py-0.5 rounded bg-canvas text-ink">trends-ca.json</code> file daily at zero monthly cost.
-        </div>
-        <div class="relative">
-          <button id="copyScheduleBtn" type="button"
-            class="absolute right-3 top-3 px-2.5 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-white text-xs font-medium chip-transition">
-            Copy
-          </button>
-          <pre id="scheduleCodeBlock" class="p-4 pr-20 rounded-xl bg-slate-900 text-slate-100 text-xs overflow-x-auto leading-relaxed font-mono"></pre>
-        </div>
-      </div>
-
-      <!-- Starter Schema Copy Block -->
-      <div class="bg-white border border-borderline rounded-2xl p-5 sm:p-6 shadow-sm">
-        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
-          <div>
-            <h2 class="text-lg font-bold text-ink">4. Copy-Ready Starter Schema</h2>
-            <p class="text-xs text-muted">Store one clean snapshot per day so you can compare week-over-week movers.</p>
-          </div>
-          <div class="inline-flex bg-canvas p-1 rounded-xl border border-borderline">
-            <button id="schemaTabJSON" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-ink shadow-sm chip-transition">JSON Snapshot</button>
-            <button id="schemaTabSQL" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink chip-transition">PostgreSQL / Supabase</button>
-          </div>
-        </div>
-        <div class="relative">
-          <button id="copySchemaBtn" type="button"
-            class="absolute right-3 top-3 px-2.5 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-white text-xs font-medium chip-transition">
-            Copy
-          </button>
-          <pre id="schemaCodeBlock" class="p-4 pr-20 rounded-xl bg-slate-900 text-slate-100 text-xs overflow-x-auto leading-relaxed font-mono"></pre>
-        </div>
-      </div>
     </section>
 
   </main>
@@ -2245,21 +2070,10 @@ CREATE INDEX idx_trends_date_rank
         document.getElementById('headerSavedCount').textContent = String(savedIds.size);
 
         const tabD = document.getElementById('tabDiscover');
-        const tabP = document.getElementById('tabPipeline');
         const viewD = document.getElementById('viewDiscover');
-        const viewP = document.getElementById('viewPipeline');
 
-        if (state.view === 'discover') {
-          tabD.className = 'px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap chip-transition bg-white text-ink shadow-sm';
-          tabP.className = 'px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap chip-transition text-muted hover:text-ink';
-          viewD.classList.remove('hidden');
-          viewP.classList.add('hidden');
-        } else {
-          tabP.className = 'px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap chip-transition bg-white text-ink shadow-sm';
-          tabD.className = 'px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap chip-transition text-muted hover:text-ink';
-          viewP.classList.remove('hidden');
-          viewD.classList.add('hidden');
-        }
+        tabD.className = 'px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap chip-transition bg-white text-ink shadow-sm';
+        viewD.classList.remove('hidden');
 
         const badgeText = document.getElementById('updatedBadgeText');
         const refreshLabel = document.getElementById('simulateRefreshLabel');
@@ -2528,31 +2342,6 @@ CREATE INDEX idx_trends_date_rank
         modalReturnFocus = null;
       }
 
-      function renderPipelineTabs() {
-        const ghaBtn = document.getElementById('schedTabGHA');
-        const supaBtn = document.getElementById('schedTabSupa');
-        if (state.schedTab === 'gha') {
-          ghaBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-ink shadow-sm chip-transition';
-          supaBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink chip-transition';
-        } else {
-          supaBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-ink shadow-sm chip-transition';
-          ghaBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink chip-transition';
-        }
-        document.getElementById('schedDesc').textContent = SCHEDULE_SNIPPETS[state.schedTab].desc;
-        document.getElementById('scheduleCodeBlock').textContent = SCHEDULE_SNIPPETS[state.schedTab].code;
-
-        const jsonBtn = document.getElementById('schemaTabJSON');
-        const sqlBtn = document.getElementById('schemaTabSQL');
-        if (state.schemaTab === 'json') {
-          jsonBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-ink shadow-sm chip-transition';
-          sqlBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink chip-transition';
-        } else {
-          sqlBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-ink shadow-sm chip-transition';
-          jsonBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink chip-transition';
-        }
-        document.getElementById('schemaCodeBlock').textContent = SCHEMA_SNIPPETS[state.schemaTab];
-      }
-
       function renderFeaturedPick() {
         const slot = document.getElementById('featuredPickSlot');
         if (!slot) return;
@@ -2654,7 +2443,6 @@ CREATE INDEX idx_trends_date_rank
         renderCategoryChips();
         renderFeaturedPick();
         renderProducts();
-        renderPipelineTabs();
       }
 
       function resetFilters() {
@@ -2685,15 +2473,6 @@ CREATE INDEX idx_trends_date_rank
           state.view = 'discover';
           renderHeader();
         });
-        document.getElementById('tabPipeline').addEventListener('click', () => {
-          state.view = 'pipeline';
-          renderHeader();
-        });
-        document.getElementById('backToDiscoverBtn').addEventListener('click', () => {
-          state.view = 'discover';
-          renderHeader();
-        });
-
         document.getElementById('headerSavedBtn').addEventListener('click', () => {
           state.view = 'discover';
           state.onlySaved = !state.onlySaved;
@@ -2777,31 +2556,6 @@ CREATE INDEX idx_trends_date_rank
 
         document.getElementById('clearFiltersBtn').addEventListener('click', resetFilters);
         document.getElementById('emptyResetBtn').addEventListener('click', resetFilters);
-
-        // Pipeline tab controls
-        document.getElementById('schedTabGHA').addEventListener('click', () => {
-          state.schedTab = 'gha';
-          renderPipelineTabs();
-        });
-        document.getElementById('schedTabSupa').addEventListener('click', () => {
-          state.schedTab = 'supa';
-          renderPipelineTabs();
-        });
-        document.getElementById('schemaTabJSON').addEventListener('click', () => {
-          state.schemaTab = 'json';
-          renderPipelineTabs();
-        });
-        document.getElementById('schemaTabSQL').addEventListener('click', () => {
-          state.schemaTab = 'sql';
-          renderPipelineTabs();
-        });
-
-        document.getElementById('copyScheduleBtn').addEventListener('click', () => {
-          copyText(SCHEDULE_SNIPPETS[state.schedTab].code, 'Schedule snippet copied');
-        });
-        document.getElementById('copySchemaBtn').addEventListener('click', () => {
-          copyText(SCHEMA_SNIPPETS[state.schemaTab], 'Schema copied to clipboard');
-        });
       }
 
       // ---------- Live Snapshot Loader (GitHub Pages + Offline Fallback) ----------
