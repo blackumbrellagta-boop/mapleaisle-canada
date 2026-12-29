@@ -450,6 +450,22 @@ def main() -> None:
     except Exception:
         logger.exception("Failed to sync JSON-LD structured data in index.html")
 
+    # Keep the Boxing Week deals page and the homepage rail in sync with
+    # the same tracked data, so a product is only ever listed as a deal
+    # while its tracked price genuinely qualifies.
+    try:
+        from build_boxing_week import build_boxing_week
+
+        summary = build_boxing_week()
+        if summary["changed"]:
+            logger.info(
+                "Rebuilt Boxing Week page (%d qualifying deal(s)); changed: %s",
+                summary["deals"],
+                ", ".join(summary["changed"]),
+            )
+    except Exception:
+        logger.exception("Failed to rebuild Boxing Week page")
+
 
 if __name__ == "__main__":
     main()
