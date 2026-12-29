@@ -1987,6 +1987,7 @@
     .tabular { font-variant-numeric: tabular-nums; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    #searchInput::-webkit-search-cancel-button { display: none; }
     .card-lift {
       transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
     }
@@ -2151,8 +2152,25 @@
             <svg class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
-            <input id="searchInput" type="search" placeholder="Search products, brands, stores, or trends…"
-              class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-borderline text-sm text-ink placeholder:text-slate-400 focus:outline-none focus:border-emeraldca focus:ring-2 focus:ring-emeraldca/15" />
+            <input id="searchInput" type="search" placeholder="Search products, brands, stores, or trends…" autocomplete="off"
+              class="w-full pl-10 pr-10 py-2.5 rounded-xl bg-white border border-borderline text-sm text-ink placeholder:text-slate-400 focus:outline-none focus:border-emeraldca focus:ring-2 focus:ring-emeraldca/15" />
+            <!-- Clear (X) button: one press empties the search and closes the results panel -->
+            <button id="searchClearBtn" type="button" aria-label="Clear search"
+              class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 z-10 w-6 h-6 rounded-full bg-slate-100 hover:bg-slate-200 text-muted hover:text-ink items-center justify-center chip-transition">
+              <svg class="w-3.5 h-3.5 mx-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            <!-- Live search results: pops open directly under the search box while typing -->
+            <div id="searchResultsPanel" class="hidden absolute left-0 right-0 top-full mt-2 z-40 bg-white border border-borderline rounded-2xl shadow-2xl overflow-hidden">
+              <div class="px-4 py-2.5 border-b border-borderline/70 bg-canvas/70 flex items-center justify-between gap-2">
+                <span id="searchResultsTitle" class="text-xs font-bold uppercase tracking-wider text-muted">Results</span>
+                <span class="text-[11px] text-muted">Tap a result to view it</span>
+              </div>
+              <div id="searchResultsList" class="max-h-[55vh] overflow-y-auto overscroll-contain"></div>
+              <div id="searchResultsEmpty" class="hidden px-4 py-8 text-center">
+                <p class="text-sm font-semibold text-ink">No matching products found</p>
+                <p class="text-xs text-muted mt-1">Try a different word, or clear the search to see everything again.</p>
+              </div>
+            </div>
           </div>
 
           <!-- Retailer Filter -->
@@ -2936,6 +2954,8 @@ CREATE INDEX idx_trends_date_rank
         summary.textContent = `Showing ${filtered.length} ${scopeLabel}${filtered.length === 1 ? '' : 's'} across Canada`;
         document.getElementById('statProductCount').textContent = String(activeList.length);
 
+        renderSearchPanel(filtered);
+
         if (filtered.length === 0) {
           grid.innerHTML = '';
           empty.classList.remove('hidden');
@@ -3042,6 +3062,65 @@ CREATE INDEX idx_trends_date_rank
               </div>
             </article>`;
         }).join('');
+      }
+
+      // ---------- Live Search Results Panel ----------
+      // While the search box has text, matching products pop up in a panel
+      // directly under the search box (in view, scrollable). Clearing the
+      // search — or pressing the X button — closes it again.
+      function renderSearchPanel(filtered) {
+        const panel = document.getElementById('searchResultsPanel');
+        const list = document.getElementById('searchResultsList');
+        const emptyMsg = document.getElementById('searchResultsEmpty');
+        const title = document.getElementById('searchResultsTitle');
+        const clearBtn = document.getElementById('searchClearBtn');
+        const q = state.search.trim();
+        if (clearBtn) {
+          clearBtn.classList.toggle('hidden', q.length === 0);
+          clearBtn.classList.toggle('flex', q.length > 0);
+        }
+        if (!panel || !list) return;
+        if (q.length === 0) {
+          panel.classList.add('hidden');
+          list.innerHTML = '';
+          return;
+        }
+        title.textContent = `${filtered.length} result${filtered.length === 1 ? '' : 's'} for \u201C${q}\u201D`;
+        if (filtered.length === 0) {
+          list.innerHTML = '';
+          emptyMsg.classList.remove('hidden');
+        } else {
+          emptyMsg.classList.add('hidden');
+          list.innerHTML = filtered.map((item) => {
+            const meta = CATEGORY_META[item.category] || CATEGORY_META['Organization'];
+            const storeNames = (item.stores || []).map((s) => s.name).join(' \u00B7 ');
+            return `
+              <button type="button" data-detail-id="${escapeHtml(item.id)}"
+                class="w-full flex items-center gap-3 px-3.5 py-2.5 hover:bg-canvas chip-transition text-left border-b border-borderline/50 last:border-b-0">
+                <span class="relative w-12 h-12 shrink-0 rounded-lg bg-white border border-borderline/70 overflow-hidden flex items-center justify-center">
+                  <span class="absolute inset-0 bg-gradient-to-br ${meta.bg} flex items-center justify-center"><span class="${meta.iconColor} opacity-85">${meta.svg}</span></span>
+                  ${item.image ? `<img src="${escapeHtml(item.image)}" alt="" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-contain p-1 bg-white">` : ''}
+                </span>
+                <span class="flex-1 min-w-0">
+                  <span class="block font-semibold text-sm text-ink leading-snug truncate">${escapeHtml(item.name)}</span>
+                  <span class="block text-[11px] text-muted truncate">${escapeHtml(item.brand)} \u00B7 ${escapeHtml(item.category)}${storeNames ? ' \u00B7 ' + escapeHtml(storeNames) : ''}</span>
+                </span>
+                <span class="shrink-0 text-right">
+                  <span class="block text-sm font-extrabold text-ink tabular">${formatCAD(item.price)}</span>
+                  <span class="block text-[10px] font-semibold text-muted">CAD</span>
+                </span>
+              </button>`;
+          }).join('');
+        }
+        panel.classList.remove('hidden');
+      }
+
+      function clearSearch() {
+        const input = document.getElementById('searchInput');
+        if (input) input.value = '';
+        state.search = '';
+        renderProducts();
+        if (input) input.focus();
       }
 
       // ---------- Product Detail Modal ----------
@@ -3276,6 +3355,17 @@ CREATE INDEX idx_trends_date_rank
           state.search = e.target.value;
           renderProducts();
         });
+        const searchClearBtn = document.getElementById('searchClearBtn');
+        if (searchClearBtn) {
+          searchClearBtn.addEventListener('click', clearSearch);
+        }
+        const searchResultsList = document.getElementById('searchResultsList');
+        if (searchResultsList) {
+          searchResultsList.addEventListener('click', (e) => {
+            const row = e.target.closest('[data-detail-id]');
+            if (row) openProductDetail(row.dataset.detailId);
+          });
+        }
         document.getElementById('retailerSelect').addEventListener('change', (e) => {
           state.retailer = e.target.value;
           renderProducts();
