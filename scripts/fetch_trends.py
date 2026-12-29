@@ -466,6 +466,23 @@ def main() -> None:
     except Exception:
         logger.exception("Failed to rebuild Boxing Week page")
 
+    # Keep the Winter deals page and the homepage Winter rail in sync with
+    # the same tracked data, under the same honesty rule as Boxing Week:
+    # only a genuine tracked drop is ever presented as a deal.
+    try:
+        from build_winter import build_winter
+
+        summary = build_winter()
+        if summary["changed"]:
+            logger.info(
+                "Rebuilt Winter page (%d winter product(s), %d qualifying deal(s)); changed: %s",
+                summary["winter"],
+                summary["deals"],
+                ", ".join(summary["changed"]),
+            )
+    except Exception:
+        logger.exception("Failed to rebuild Winter page")
+
 
 if __name__ == "__main__":
     main()
