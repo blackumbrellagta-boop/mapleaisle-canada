@@ -2,19 +2,363 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-29T17:41:45Z",
+  "last_updated_iso": "2026-12-29T18:00:02Z",
   "last_updated_label": "Dec 29, 2026",
-  "source_mode": "live_rss_enriched",
+  "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
-    "attempted": 83,
-    "verified": 64,
+    "attempted": 91,
+    "verified": 13,
     "changed": 0,
-    "failed": 11,
+    "failed": 70,
     "no_product_url": 8,
-    "run_iso": "2026-12-29T17:41:45Z",
-    "mode": "full"
+    "run_iso": "2026-12-29T18:00:02Z",
+    "mode": "price_only",
+    "runner": "vultr-scanner"
   },
   "products": [
+    {
+      "atLowest30d": false,
+      "brand": "LG",
+      "category": "Appliances",
+      "description": "LG's 36-inch French door refrigerator with a maximum-capacity 31.7 cu. ft. interior, Door Cooling+ to keep food fresher longer, an internal water dispenser and an automatic ice maker. Energy Star certified.",
+      "id": "lg-36-31-7-french-door-refrigerator",
+      "image": "assets/products/lg-36-31-7-french-door-refrigerator.jpg",
+      "interestDelta": 5,
+      "lowestPrice30d": 1799.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "name": "LG 36\" 31.7 Cu. Ft. Max Capacity Energy Star French Door Refrigerator w/ Internal Water Dispenser & Automatic Ice Maker - Stainless Steel",
+      "previousPrice": null,
+      "price": 1799.99,
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceChecked": "2026-12-29",
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 1799.99
+        }
+      ],
+      "priceHistoryDays": 1,
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/lg-36-31-7-cu-ft-max-capacity-energy-star-french-door-refrigerator-w-internal-water-dispenser-automatic-ice-maker-stainless-steel/17811134",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/lg-36-31-7-cu-ft-max-capacity-energy-star-french-door-refrigerator-w-internal-water-dispenser-automatic-ice-maker-stainless-steel/17811134"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=LG+36+31.7+cu+ft+french+door+refrigerator&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=LG%2036%20french%20door%20refrigerator"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/lg-36-french-door-refrigerator"
+        }
+      ],
+      "trendScore": 90,
+      "whyTrending": "The deepest fridge discount we tracked this Boxing Week - $1,400 off a maximum-capacity LG French door."
+    },
+    {
+      "atLowest30d": false,
+      "brand": "Hisense",
+      "category": "Appliances",
+      "description": "Hisense's 32-inch counter-depth French door fridge with 19 cu. ft. of storage, fingerprint-resistant stainless steel, Wi-Fi connectivity and adjustable glass shelves. Energy Star certified.",
+      "id": "hisense-32-19-french-door-refrigerator",
+      "image": "assets/products/hisense-32-19-french-door-refrigerator.jpg",
+      "interestDelta": 5,
+      "lowestPrice30d": 999.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "name": "Hisense 32\" 19 Cu. Ft. Fingerprint Resistant Energy Star French Door Refrigerator w/ Wifi and Ajustable Glass Shelves- Stainless Steel",
+      "previousPrice": null,
+      "price": 999.99,
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceChecked": "2026-12-29",
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 999.99
+        }
+      ],
+      "priceHistoryDays": 1,
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/hisense-32-19-cu-ft-fingerprint-resistant-energy-star-french-door-refrigerator-w-wifi-and-ajustable-glass-shelves-stainless-steel/19994652",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/hisense-32-19-cu-ft-fingerprint-resistant-energy-star-french-door-refrigerator-w-wifi-and-ajustable-glass-shelves-stainless-steel/19994652"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Hisense+32+19+cu+ft+french+door+refrigerator&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Hisense%20french%20door%20refrigerator"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/hisense-french-door-refrigerator"
+        }
+      ],
+      "trendScore": 88,
+      "whyTrending": "A French door fridge under $1,000 for Boxing Week - counter-depth fit with Wi-Fi, at a price that rarely survives the sale."
+    },
+    {
+      "atLowest30d": false,
+      "brand": "Insignia",
+      "category": "Appliances",
+      "description": "Insignia's 18 cu. ft. top-freezer refrigerator with a fingerprint-resistant stainless steel finish and LED lighting - a full-size fridge at a compact price. Energy Star certified. Only at Best Buy.",
+      "id": "insignia-30-18-top-freezer-refrigerator",
+      "image": "assets/products/insignia-30-18-top-freezer-refrigerator.jpg",
+      "interestDelta": 5,
+      "lowestPrice30d": 599.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "name": "Insignia 30\" 18 Cu. Ft. Energy Star Top Freezer Refrigerator(NS-RTM18SS7)- Fingerprint-resistant Stainless Steel- Only at Best Buy",
+      "previousPrice": null,
+      "price": 599.99,
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceChecked": "2026-12-29",
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 599.99
+        }
+      ],
+      "priceHistoryDays": 1,
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/insignia-insignia-30-18-cu-ft-top-freezer-refrigerator-with-led-lighting-ns-rtm18ss7-stainless-steel-ns-rtm18ss7/10451342",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/insignia-insignia-30-18-cu-ft-top-freezer-refrigerator-with-led-lighting-ns-rtm18ss7-stainless-steel-ns-rtm18ss7/10451342"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Insignia+30+18+cu+ft+top+freezer+refrigerator&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Insignia%2018%20cu%20ft%20top%20freezer%20refrigerator"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/insignia-18-cu-ft-top-freezer-refrigerator"
+        }
+      ],
+      "trendScore": 86,
+      "whyTrending": "A full-size 18 cu. ft. fridge under $600 - the Boxing Week price makes this the budget pick for rentals, basements and first homes."
+    },
+    {
+      "atLowest30d": false,
+      "brand": "Samsung",
+      "category": "Appliances",
+      "description": "Samsung's 36-inch counter-depth French door refrigerator with 25.5 cu. ft. of roomy storage, all-around cooling for even temperatures, and an external water and ice dispenser in stainless steel.",
+      "id": "samsung-36-25-5-counter-depth-french-door-refrigerator",
+      "image": "assets/products/samsung-36-25-5-counter-depth-french-door-refrigerator.jpg",
+      "interestDelta": 5,
+      "lowestPrice30d": 1674.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "name": "Samsung 36\" 25.5 Cu. Ft. Counter Depth French Door Refrigerator with External Water & Ice Dispenser - Stainless",
+      "previousPrice": null,
+      "price": 1674.99,
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceChecked": "2026-12-29",
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 1674.99
+        }
+      ],
+      "priceHistoryDays": 1,
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/samsung-36-25-5-cu-ft-counter-depth-french-door-refrigerator-with-external-water-ice-dispenser-stainless/19352634",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/samsung-36-25-5-cu-ft-counter-depth-french-door-refrigerator-with-external-water-ice-dispenser-stainless/19352634"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Samsung+36+25.5+cu+ft+counter+depth+french+door+refrigerator&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Samsung%2036%20counter%20depth%20french%20door%20refrigerator"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/samsung-36-counter-depth-french-door-refrigerator"
+        }
+      ],
+      "trendScore": 84,
+      "whyTrending": "Boxing Week is the biggest appliance-sale week of the year - counter-depth French door fridges like this Samsung are exactly what kitchen renovators hunt for."
+    },
+    {
+      "atLowest30d": false,
+      "brand": "Samsung",
+      "category": "Appliances",
+      "description": "Samsung's 36-inch 4-door French door refrigerator with a spacious 28 cu. ft. capacity, a FlexZone drawer that adjusts to what you store, and an ice and water dispenser in stainless steel.",
+      "id": "samsung-36-28-4-door-french-door-refrigerator",
+      "image": "assets/products/samsung-36-28-4-door-french-door-refrigerator.jpg",
+      "interestDelta": 5,
+      "lowestPrice30d": 1699.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "name": "Samsung 36\" 28 Cu. Ft. 4-Door French Door Refrigerator with FlexZone Drawer, Ice & Water Dispenser - Stainless Steel",
+      "previousPrice": null,
+      "price": 1699.99,
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceChecked": "2026-12-29",
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 1699.99
+        }
+      ],
+      "priceHistoryDays": 1,
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/samsung-36-28-cu-ft-4-door-french-door-refrigerator-with-flexzone-drawer-ice-water-dispenser-stainless-steel/13366568",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/samsung-36-28-cu-ft-4-door-french-door-refrigerator-with-flexzone-drawer-ice-water-dispenser-stainless-steel/13366568"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Samsung+36+28+cu+ft+4-door+french+door+refrigerator+FlexZone&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Samsung%204-door%20french%20door%20refrigerator"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/samsung-4-door-french-door-refrigerator"
+        }
+      ],
+      "trendScore": 82,
+      "whyTrending": "Four-door flexibility is the upgrade everyone wants - Samsung's FlexZone drawer fridge is marked down for Boxing Week."
+    },
+    {
+      "atLowest30d": false,
+      "brand": "Frigidaire",
+      "category": "Appliances",
+      "description": "Frigidaire's 30-inch French door refrigerator sized for smaller kitchens, with 18.4 cu. ft. of storage and CrispSeal crispers to keep produce fresher in stainless steel.",
+      "id": "frigidaire-30-18-4-french-door-refrigerator",
+      "image": "assets/products/frigidaire-30-18-4-french-door-refrigerator.jpg",
+      "interestDelta": 5,
+      "lowestPrice30d": 1299.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "name": "Frigidaire 30\" 18.4 Cu. Ft. French Door Refrigerator (FRFN1801AF) - Stainless Steel",
+      "previousPrice": null,
+      "price": 1299.99,
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceChecked": "2026-12-29",
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 1299.99
+        }
+      ],
+      "priceHistoryDays": 1,
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/frigidaire-30-18-4-cu-ft-french-door-refrigerator-frfn1801af-stainless-steel/19963875",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/frigidaire-30-18-4-cu-ft-french-door-refrigerator-frfn1801af-stainless-steel/19963875"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Frigidaire+30+18.4+cu+ft+french+door+refrigerator+FRFN1801AF&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Frigidaire%2030%20french%20door%20refrigerator"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/frigidaire-30-french-door-refrigerator"
+        }
+      ],
+      "trendScore": 81,
+      "whyTrending": "Apartment-size kitchens get a French door option too - this 30-inch Frigidaire is $600 off for Boxing Week."
+    },
+    {
+      "atLowest30d": false,
+      "brand": "GE",
+      "category": "Appliances",
+      "description": "GE's 33-inch French door refrigerator with a generous 25 cu. ft. interior, a Quick Space shelf, humidity-controlled drawers and adjustable door storage in stainless steel.",
+      "id": "ge-33-25-french-door-refrigerator",
+      "image": "assets/products/ge-33-25-french-door-refrigerator.jpg",
+      "interestDelta": 5,
+      "lowestPrice30d": 1599.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "name": "GE 33\" 25 Cu. Ft. French Door Refrigerator (GNE25DYRKFS) - Stainless Steel",
+      "previousPrice": null,
+      "price": 1599.99,
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceChecked": "2026-12-29",
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 1599.99
+        }
+      ],
+      "priceHistoryDays": 1,
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/ge-33-25-cu-ft-french-door-refrigerator-gne25dyrkfs-stainless-steel/15923682",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/ge-33-25-cu-ft-french-door-refrigerator-gne25dyrkfs-stainless-steel/15923682"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=GE+33+25+cu+ft+french+door+refrigerator+GNE25DYRKFS&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=GE%20french%20door%20refrigerator"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/ge-french-door-refrigerator"
+        }
+      ],
+      "trendScore": 79,
+      "whyTrending": "GE's 25 cu. ft. French door is a Boxing Week staple - big capacity, a quick-space shelf, and $200 off."
+    },
     {
       "id": "home-essentials-ice-melter-20kg",
       "image": "assets/products/home-essentials-ice-melter-20kg.jpg",
@@ -48,7 +392,7 @@
       "priceSource": "https://www.homehardware.ca/en/high-performance-ice-melter-20-kg/p/5548555",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -64,6 +408,55 @@
       "priceHistoryDays": 1,
       "description": "A 20 kg bag of high-performance ice melter with calcium chloride and CMA, effective down to -30C, with a blue tint so you can see exactly where it has been spread.",
       "season": "winter"
+    },
+    {
+      "atLowest30d": false,
+      "brand": "Frigidaire",
+      "category": "Appliances",
+      "description": "Frigidaire's 33-inch side-by-side refrigerator with 22.3 cu. ft. of family-size capacity, an EvenTemp cooling system, and an ice and water dispenser in stainless steel.",
+      "id": "frigidaire-33-22-3-side-by-side-refrigerator",
+      "image": "assets/products/frigidaire-33-22-3-side-by-side-refrigerator.jpg",
+      "interestDelta": 5,
+      "lowestPrice30d": 1495.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "name": "Frigidaire 33\" 22.3 Cu. Ft. Side-By-Side Refrigerator with Ice & Water Dispenser (FRSS2323AS) - Stainless Steel",
+      "previousPrice": null,
+      "price": 1495.99,
+      "priceCheckAttempted": "2026-12-29",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceChecked": "2026-12-29",
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 1495.99
+        }
+      ],
+      "priceHistoryDays": 1,
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/frigidaire-33-22-3-cu-ft-side-by-side-refrigerator-with-ice-water-dispenser-frss2323as-stainless-steel/16235326",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/frigidaire-33-22-3-cu-ft-side-by-side-refrigerator-with-ice-water-dispenser-frss2323as-stainless-steel/16235326"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Frigidaire+33+22.3+cu+ft+side+by+side+refrigerator+FRSS2323AS&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Frigidaire%20side%20by%20side%20refrigerator"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/frigidaire-side-by-side-refrigerator"
+        }
+      ],
+      "trendScore": 77,
+      "whyTrending": "Side-by-side storage with ice and water through the door - a family-size Frigidaire at a Boxing Week price."
     },
     {
       "id": "benchmark-18-snow-shovel",
@@ -98,7 +491,7 @@
       "priceSource": "https://www.homehardware.ca/en/18-poly-blade-snow-shovel-with-fiberglass-d-grip-handle/p/5550106",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -148,7 +541,7 @@
       "priceSource": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -198,7 +591,7 @@
       "priceSource": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -248,7 +641,7 @@
       "priceSource": "https://www.homehardware.ca/en/64-x-210-insulation-window-kit/p/2396188",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -298,7 +691,7 @@
       "priceSource": "https://www.homehardware.ca/en/p/1170471",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -396,7 +789,7 @@
       "priceSource": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -446,7 +839,7 @@
       "priceSource": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -594,7 +987,7 @@
       "priceSource": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -742,7 +1135,7 @@
       "priceSource": "https://www.homehardware.ca/en/fatmax-heavy-duty-tape-measure-25/p/1048878",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1684,7 +2077,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/hallbar-bin-with-lid-light-gray-20420203/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1725,7 +2118,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/korken-jar-with-lid-clear-glass-20227984/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1772,7 +2165,7 @@
       "priceDelta": 0.0,
       "priceChecked": "2026-12-29",
       "priceSource": "https://www.ikea.com/ca/en/p/nissafors-utility-cart-black-20399777/",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -1806,7 +2199,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/vardagen-jar-with-lid-clear-glass-70584211/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1927,7 +2320,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/skubb-box-set-of-6-white-00428549/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -1968,7 +2361,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/annons-5-piece-cookware-set-glass-stainless-steel-30577854/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2051,7 +2444,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/nojig-organizer-plastic-beige-20468105/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2092,7 +2485,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/ikea-365-frying-pan-stainless-steel-non-stick-coating-20580705/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2133,7 +2526,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/tisken-hook-with-suction-cup-white-70381275/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2174,7 +2567,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/koppla-5-outlet-power-strip-2-usb-ports-white-10280825/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2215,7 +2608,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/jaell-laundry-bag-with-stand-white-30553607/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2298,7 +2691,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/bekvaem-step-stool-beech-50484670/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2339,7 +2732,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/upphetta-french-press-coffee-maker-glass-stainless-steel-00297850/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2380,7 +2773,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/vesken-cart-white-00471222/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2421,7 +2814,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/riklig-teapot-glass-90150071/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2468,7 +2861,7 @@
       "priceDelta": 0.0,
       "priceChecked": "2026-12-29",
       "priceSource": "https://www.ikea.com/ca/en/p/raskog-utility-cart-white-00586789/",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -2502,7 +2895,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/fniss-trash-can-white-40295439/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2543,7 +2936,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/ikea-365-food-container-with-lid-rectangular-glass-20625252/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2626,7 +3019,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/grillplats-plug-smart-70624740/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2667,7 +3060,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/aptitlig-chopping-board-bamboo-60233426/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2756,7 +3149,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/foernuftig-air-purifier-white-50461961/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2840,7 +3233,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/uppatvind-air-purifier-beige-10641318/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2881,7 +3274,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/aendlig-3-piece-knife-set-light-gray-white-80578342/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -2964,7 +3357,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal-white-30583925/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3005,7 +3398,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/genomsnitt-scale-40480494/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3046,7 +3439,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/kajplats-led-bulb-e26-1100-lumen-smart-color-and-white-spectrum-globe-opal-white-10611463/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3087,7 +3480,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/mixtur-oven-serving-dish-clear-glass-60058762/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3128,7 +3521,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/hornmal-throw-off-white-20529095/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3170,7 +3563,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/flundra-dish-drainer-white-40176950/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3211,7 +3604,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/vitmossa-throw-gray-90304889/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3253,7 +3646,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/rinnig-dish-brush-gray-30407814/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3294,7 +3687,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pepprig-dust-pan-and-brush-gray-10527087/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3335,7 +3728,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pepprig-microfibre-cloth-20575638/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3376,7 +3769,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/bolmen-toilet-brush-holder-black-90574433/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3417,7 +3810,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/baestis-lint-roller-gray-90425626/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3458,7 +3851,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/frost-drying-rack-indoor-outdoor-white-40244831/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3499,7 +3892,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/mulig-drying-rack-indoor-outdoor-white-50228755/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3540,7 +3933,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pressa-hanging-dryer-with-16-clothes-clips-green-90579157/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3581,7 +3974,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/slibb-flexible-laundry-basket-green-20567723/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3622,7 +4015,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/dimpa-storage-bag-transparent-10056770/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3663,7 +4056,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/kuggis-box-white-10568520/",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3688,398 +4081,6 @@
       "atLowest30d": true,
       "priceHistoryDays": 2,
       "description": "A white storage box from IKEA with clean lines that stacks neatly on shelves, in cabinets or inside wardrobes. It is a versatile size for corralling craft supplies, cables, paperwork and other household clutter."
-    },
-    {
-      "atLowest30d": false,
-      "brand": "Samsung",
-      "category": "Appliances",
-      "description": "Samsung's 36-inch counter-depth French door refrigerator with 25.5 cu. ft. of roomy storage, all-around cooling for even temperatures, and an external water and ice dispenser in stainless steel.",
-      "id": "samsung-36-25-5-counter-depth-french-door-refrigerator",
-      "image": "assets/products/samsung-36-25-5-counter-depth-french-door-refrigerator.jpg",
-      "interestDelta": 5,
-      "lowestPrice30d": 1674.99,
-      "lowestPrice30dDate": "2026-12-29",
-      "name": "Samsung 36\" 25.5 Cu. Ft. Counter Depth French Door Refrigerator with External Water & Ice Dispenser - Stainless",
-      "previousPrice": null,
-      "price": 1674.99,
-      "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
-      "priceChecked": "2026-12-29",
-      "priceDelta": 0.0,
-      "priceDrop": false,
-      "priceHistory": [
-        {
-          "date": "2026-12-29",
-          "price": 1674.99
-        }
-      ],
-      "priceHistoryDays": 1,
-      "priceNote": "Best Buy Canada posted price",
-      "priceSource": "Best Buy Canada",
-      "priceUrl": "https://www.bestbuy.ca/en-ca/product/samsung-36-25-5-cu-ft-counter-depth-french-door-refrigerator-with-external-water-ice-dispenser-stainless/19352634",
-      "stores": [
-        {
-          "name": "Best Buy Canada",
-          "url": "https://www.bestbuy.ca/en-ca/product/samsung-36-25-5-cu-ft-counter-depth-french-door-refrigerator-with-external-water-ice-dispenser-stainless/19352634"
-        },
-        {
-          "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Samsung+36+25.5+cu+ft+counter+depth+french+door+refrigerator&tag=mapleaisle1019-20"
-        },
-        {
-          "name": "Canadian Tire",
-          "url": "https://www.canadiantire.ca/en/search-results.html?q=Samsung%2036%20counter%20depth%20french%20door%20refrigerator"
-        },
-        {
-          "name": "Walmart Canada",
-          "url": "https://www.walmart.ca/en/c/kp/samsung-36-counter-depth-french-door-refrigerator"
-        }
-      ],
-      "trendScore": 84,
-      "whyTrending": "Boxing Week is the biggest appliance-sale week of the year - counter-depth French door fridges like this Samsung are exactly what kitchen renovators hunt for."
-    },
-    {
-      "atLowest30d": false,
-      "brand": "LG",
-      "category": "Appliances",
-      "description": "LG's 36-inch French door refrigerator with a maximum-capacity 31.7 cu. ft. interior, Door Cooling+ to keep food fresher longer, an internal water dispenser and an automatic ice maker. Energy Star certified.",
-      "id": "lg-36-31-7-french-door-refrigerator",
-      "image": "assets/products/lg-36-31-7-french-door-refrigerator.jpg",
-      "interestDelta": 5,
-      "lowestPrice30d": 1799.99,
-      "lowestPrice30dDate": "2026-12-29",
-      "name": "LG 36\" 31.7 Cu. Ft. Max Capacity Energy Star French Door Refrigerator w/ Internal Water Dispenser & Automatic Ice Maker - Stainless Steel",
-      "previousPrice": null,
-      "price": 1799.99,
-      "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
-      "priceChecked": "2026-12-29",
-      "priceDelta": 0.0,
-      "priceDrop": false,
-      "priceHistory": [
-        {
-          "date": "2026-12-29",
-          "price": 1799.99
-        }
-      ],
-      "priceHistoryDays": 1,
-      "priceNote": "Best Buy Canada posted price",
-      "priceSource": "Best Buy Canada",
-      "priceUrl": "https://www.bestbuy.ca/en-ca/product/lg-36-31-7-cu-ft-max-capacity-energy-star-french-door-refrigerator-w-internal-water-dispenser-automatic-ice-maker-stainless-steel/17811134",
-      "stores": [
-        {
-          "name": "Best Buy Canada",
-          "url": "https://www.bestbuy.ca/en-ca/product/lg-36-31-7-cu-ft-max-capacity-energy-star-french-door-refrigerator-w-internal-water-dispenser-automatic-ice-maker-stainless-steel/17811134"
-        },
-        {
-          "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=LG+36+31.7+cu+ft+french+door+refrigerator&tag=mapleaisle1019-20"
-        },
-        {
-          "name": "Canadian Tire",
-          "url": "https://www.canadiantire.ca/en/search-results.html?q=LG%2036%20french%20door%20refrigerator"
-        },
-        {
-          "name": "Walmart Canada",
-          "url": "https://www.walmart.ca/en/c/kp/lg-36-french-door-refrigerator"
-        }
-      ],
-      "trendScore": 90,
-      "whyTrending": "The deepest fridge discount we tracked this Boxing Week - $1,400 off a maximum-capacity LG French door."
-    },
-    {
-      "atLowest30d": false,
-      "brand": "Hisense",
-      "category": "Appliances",
-      "description": "Hisense's 32-inch counter-depth French door fridge with 19 cu. ft. of storage, fingerprint-resistant stainless steel, Wi-Fi connectivity and adjustable glass shelves. Energy Star certified.",
-      "id": "hisense-32-19-french-door-refrigerator",
-      "image": "assets/products/hisense-32-19-french-door-refrigerator.jpg",
-      "interestDelta": 5,
-      "lowestPrice30d": 999.99,
-      "lowestPrice30dDate": "2026-12-29",
-      "name": "Hisense 32\" 19 Cu. Ft. Fingerprint Resistant Energy Star French Door Refrigerator w/ Wifi and Ajustable Glass Shelves- Stainless Steel",
-      "previousPrice": null,
-      "price": 999.99,
-      "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
-      "priceChecked": "2026-12-29",
-      "priceDelta": 0.0,
-      "priceDrop": false,
-      "priceHistory": [
-        {
-          "date": "2026-12-29",
-          "price": 999.99
-        }
-      ],
-      "priceHistoryDays": 1,
-      "priceNote": "Best Buy Canada posted price",
-      "priceSource": "Best Buy Canada",
-      "priceUrl": "https://www.bestbuy.ca/en-ca/product/hisense-32-19-cu-ft-fingerprint-resistant-energy-star-french-door-refrigerator-w-wifi-and-ajustable-glass-shelves-stainless-steel/19994652",
-      "stores": [
-        {
-          "name": "Best Buy Canada",
-          "url": "https://www.bestbuy.ca/en-ca/product/hisense-32-19-cu-ft-fingerprint-resistant-energy-star-french-door-refrigerator-w-wifi-and-ajustable-glass-shelves-stainless-steel/19994652"
-        },
-        {
-          "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Hisense+32+19+cu+ft+french+door+refrigerator&tag=mapleaisle1019-20"
-        },
-        {
-          "name": "Canadian Tire",
-          "url": "https://www.canadiantire.ca/en/search-results.html?q=Hisense%20french%20door%20refrigerator"
-        },
-        {
-          "name": "Walmart Canada",
-          "url": "https://www.walmart.ca/en/c/kp/hisense-french-door-refrigerator"
-        }
-      ],
-      "trendScore": 88,
-      "whyTrending": "A French door fridge under $1,000 for Boxing Week - counter-depth fit with Wi-Fi, at a price that rarely survives the sale."
-    },
-    {
-      "atLowest30d": false,
-      "brand": "Insignia",
-      "category": "Appliances",
-      "description": "Insignia's 18 cu. ft. top-freezer refrigerator with a fingerprint-resistant stainless steel finish and LED lighting - a full-size fridge at a compact price. Energy Star certified. Only at Best Buy.",
-      "id": "insignia-30-18-top-freezer-refrigerator",
-      "image": "assets/products/insignia-30-18-top-freezer-refrigerator.jpg",
-      "interestDelta": 5,
-      "lowestPrice30d": 599.99,
-      "lowestPrice30dDate": "2026-12-29",
-      "name": "Insignia 30\" 18 Cu. Ft. Energy Star Top Freezer Refrigerator(NS-RTM18SS7)- Fingerprint-resistant Stainless Steel- Only at Best Buy",
-      "previousPrice": null,
-      "price": 599.99,
-      "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
-      "priceChecked": "2026-12-29",
-      "priceDelta": 0.0,
-      "priceDrop": false,
-      "priceHistory": [
-        {
-          "date": "2026-12-29",
-          "price": 599.99
-        }
-      ],
-      "priceHistoryDays": 1,
-      "priceNote": "Best Buy Canada posted price",
-      "priceSource": "Best Buy Canada",
-      "priceUrl": "https://www.bestbuy.ca/en-ca/product/insignia-insignia-30-18-cu-ft-top-freezer-refrigerator-with-led-lighting-ns-rtm18ss7-stainless-steel-ns-rtm18ss7/10451342",
-      "stores": [
-        {
-          "name": "Best Buy Canada",
-          "url": "https://www.bestbuy.ca/en-ca/product/insignia-insignia-30-18-cu-ft-top-freezer-refrigerator-with-led-lighting-ns-rtm18ss7-stainless-steel-ns-rtm18ss7/10451342"
-        },
-        {
-          "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Insignia+30+18+cu+ft+top+freezer+refrigerator&tag=mapleaisle1019-20"
-        },
-        {
-          "name": "Canadian Tire",
-          "url": "https://www.canadiantire.ca/en/search-results.html?q=Insignia%2018%20cu%20ft%20top%20freezer%20refrigerator"
-        },
-        {
-          "name": "Walmart Canada",
-          "url": "https://www.walmart.ca/en/c/kp/insignia-18-cu-ft-top-freezer-refrigerator"
-        }
-      ],
-      "trendScore": 86,
-      "whyTrending": "A full-size 18 cu. ft. fridge under $600 - the Boxing Week price makes this the budget pick for rentals, basements and first homes."
-    },
-    {
-      "atLowest30d": false,
-      "brand": "Samsung",
-      "category": "Appliances",
-      "description": "Samsung's 36-inch 4-door French door refrigerator with a spacious 28 cu. ft. capacity, a FlexZone drawer that adjusts to what you store, and an ice and water dispenser in stainless steel.",
-      "id": "samsung-36-28-4-door-french-door-refrigerator",
-      "image": "assets/products/samsung-36-28-4-door-french-door-refrigerator.jpg",
-      "interestDelta": 5,
-      "lowestPrice30d": 1699.99,
-      "lowestPrice30dDate": "2026-12-29",
-      "name": "Samsung 36\" 28 Cu. Ft. 4-Door French Door Refrigerator with FlexZone Drawer, Ice & Water Dispenser - Stainless Steel",
-      "previousPrice": null,
-      "price": 1699.99,
-      "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
-      "priceChecked": "2026-12-29",
-      "priceDelta": 0.0,
-      "priceDrop": false,
-      "priceHistory": [
-        {
-          "date": "2026-12-29",
-          "price": 1699.99
-        }
-      ],
-      "priceHistoryDays": 1,
-      "priceNote": "Best Buy Canada posted price",
-      "priceSource": "Best Buy Canada",
-      "priceUrl": "https://www.bestbuy.ca/en-ca/product/samsung-36-28-cu-ft-4-door-french-door-refrigerator-with-flexzone-drawer-ice-water-dispenser-stainless-steel/13366568",
-      "stores": [
-        {
-          "name": "Best Buy Canada",
-          "url": "https://www.bestbuy.ca/en-ca/product/samsung-36-28-cu-ft-4-door-french-door-refrigerator-with-flexzone-drawer-ice-water-dispenser-stainless-steel/13366568"
-        },
-        {
-          "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Samsung+36+28+cu+ft+4-door+french+door+refrigerator+FlexZone&tag=mapleaisle1019-20"
-        },
-        {
-          "name": "Canadian Tire",
-          "url": "https://www.canadiantire.ca/en/search-results.html?q=Samsung%204-door%20french%20door%20refrigerator"
-        },
-        {
-          "name": "Walmart Canada",
-          "url": "https://www.walmart.ca/en/c/kp/samsung-4-door-french-door-refrigerator"
-        }
-      ],
-      "trendScore": 82,
-      "whyTrending": "Four-door flexibility is the upgrade everyone wants - Samsung's FlexZone drawer fridge is marked down for Boxing Week."
-    },
-    {
-      "atLowest30d": false,
-      "brand": "Frigidaire",
-      "category": "Appliances",
-      "description": "Frigidaire's 33-inch side-by-side refrigerator with 22.3 cu. ft. of family-size capacity, an EvenTemp cooling system, and an ice and water dispenser in stainless steel.",
-      "id": "frigidaire-33-22-3-side-by-side-refrigerator",
-      "image": "assets/products/frigidaire-33-22-3-side-by-side-refrigerator.jpg",
-      "interestDelta": 5,
-      "lowestPrice30d": 1495.99,
-      "lowestPrice30dDate": "2026-12-29",
-      "name": "Frigidaire 33\" 22.3 Cu. Ft. Side-By-Side Refrigerator with Ice & Water Dispenser (FRSS2323AS) - Stainless Steel",
-      "previousPrice": null,
-      "price": 1495.99,
-      "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
-      "priceChecked": "2026-12-29",
-      "priceDelta": 0.0,
-      "priceDrop": false,
-      "priceHistory": [
-        {
-          "date": "2026-12-29",
-          "price": 1495.99
-        }
-      ],
-      "priceHistoryDays": 1,
-      "priceNote": "Best Buy Canada posted price",
-      "priceSource": "Best Buy Canada",
-      "priceUrl": "https://www.bestbuy.ca/en-ca/product/frigidaire-33-22-3-cu-ft-side-by-side-refrigerator-with-ice-water-dispenser-frss2323as-stainless-steel/16235326",
-      "stores": [
-        {
-          "name": "Best Buy Canada",
-          "url": "https://www.bestbuy.ca/en-ca/product/frigidaire-33-22-3-cu-ft-side-by-side-refrigerator-with-ice-water-dispenser-frss2323as-stainless-steel/16235326"
-        },
-        {
-          "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Frigidaire+33+22.3+cu+ft+side+by+side+refrigerator+FRSS2323AS&tag=mapleaisle1019-20"
-        },
-        {
-          "name": "Canadian Tire",
-          "url": "https://www.canadiantire.ca/en/search-results.html?q=Frigidaire%20side%20by%20side%20refrigerator"
-        },
-        {
-          "name": "Walmart Canada",
-          "url": "https://www.walmart.ca/en/c/kp/frigidaire-side-by-side-refrigerator"
-        }
-      ],
-      "trendScore": 77,
-      "whyTrending": "Side-by-side storage with ice and water through the door - a family-size Frigidaire at a Boxing Week price."
-    },
-    {
-      "atLowest30d": false,
-      "brand": "GE",
-      "category": "Appliances",
-      "description": "GE's 33-inch French door refrigerator with a generous 25 cu. ft. interior, a Quick Space shelf, humidity-controlled drawers and adjustable door storage in stainless steel.",
-      "id": "ge-33-25-french-door-refrigerator",
-      "image": "assets/products/ge-33-25-french-door-refrigerator.jpg",
-      "interestDelta": 5,
-      "lowestPrice30d": 1599.99,
-      "lowestPrice30dDate": "2026-12-29",
-      "name": "GE 33\" 25 Cu. Ft. French Door Refrigerator (GNE25DYRKFS) - Stainless Steel",
-      "previousPrice": null,
-      "price": 1599.99,
-      "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
-      "priceChecked": "2026-12-29",
-      "priceDelta": 0.0,
-      "priceDrop": false,
-      "priceHistory": [
-        {
-          "date": "2026-12-29",
-          "price": 1599.99
-        }
-      ],
-      "priceHistoryDays": 1,
-      "priceNote": "Best Buy Canada posted price",
-      "priceSource": "Best Buy Canada",
-      "priceUrl": "https://www.bestbuy.ca/en-ca/product/ge-33-25-cu-ft-french-door-refrigerator-gne25dyrkfs-stainless-steel/15923682",
-      "stores": [
-        {
-          "name": "Best Buy Canada",
-          "url": "https://www.bestbuy.ca/en-ca/product/ge-33-25-cu-ft-french-door-refrigerator-gne25dyrkfs-stainless-steel/15923682"
-        },
-        {
-          "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=GE+33+25+cu+ft+french+door+refrigerator+GNE25DYRKFS&tag=mapleaisle1019-20"
-        },
-        {
-          "name": "Canadian Tire",
-          "url": "https://www.canadiantire.ca/en/search-results.html?q=GE%20french%20door%20refrigerator"
-        },
-        {
-          "name": "Walmart Canada",
-          "url": "https://www.walmart.ca/en/c/kp/ge-french-door-refrigerator"
-        }
-      ],
-      "trendScore": 79,
-      "whyTrending": "GE's 25 cu. ft. French door is a Boxing Week staple - big capacity, a quick-space shelf, and $200 off."
-    },
-    {
-      "atLowest30d": false,
-      "brand": "Frigidaire",
-      "category": "Appliances",
-      "description": "Frigidaire's 30-inch French door refrigerator sized for smaller kitchens, with 18.4 cu. ft. of storage and CrispSeal crispers to keep produce fresher in stainless steel.",
-      "id": "frigidaire-30-18-4-french-door-refrigerator",
-      "image": "assets/products/frigidaire-30-18-4-french-door-refrigerator.jpg",
-      "interestDelta": 5,
-      "lowestPrice30d": 1299.99,
-      "lowestPrice30dDate": "2026-12-29",
-      "name": "Frigidaire 30\" 18.4 Cu. Ft. French Door Refrigerator (FRFN1801AF) - Stainless Steel",
-      "previousPrice": null,
-      "price": 1299.99,
-      "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
-      "priceChecked": "2026-12-29",
-      "priceDelta": 0.0,
-      "priceDrop": false,
-      "priceHistory": [
-        {
-          "date": "2026-12-29",
-          "price": 1299.99
-        }
-      ],
-      "priceHistoryDays": 1,
-      "priceNote": "Best Buy Canada posted price",
-      "priceSource": "Best Buy Canada",
-      "priceUrl": "https://www.bestbuy.ca/en-ca/product/frigidaire-30-18-4-cu-ft-french-door-refrigerator-frfn1801af-stainless-steel/19963875",
-      "stores": [
-        {
-          "name": "Best Buy Canada",
-          "url": "https://www.bestbuy.ca/en-ca/product/frigidaire-30-18-4-cu-ft-french-door-refrigerator-frfn1801af-stainless-steel/19963875"
-        },
-        {
-          "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Frigidaire+30+18.4+cu+ft+french+door+refrigerator+FRFN1801AF&tag=mapleaisle1019-20"
-        },
-        {
-          "name": "Canadian Tire",
-          "url": "https://www.canadiantire.ca/en/search-results.html?q=Frigidaire%2030%20french%20door%20refrigerator"
-        },
-        {
-          "name": "Walmart Canada",
-          "url": "https://www.walmart.ca/en/c/kp/frigidaire-30-french-door-refrigerator"
-        }
-      ],
-      "trendScore": 81,
-      "whyTrending": "Apartment-size kitchens get a French door option too - this 30-inch Frigidaire is $600 off for Boxing Week."
     }
   ],
   "featured": {
