@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-29T21:30:02Z",
+  "last_updated_iso": "2026-12-29T22:00:02Z",
   "last_updated_label": "Dec 29, 2026",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 23,
+    "verified": 15,
     "changed": 0,
-    "failed": 81,
+    "failed": 89,
     "no_product_url": 8,
-    "run_iso": "2026-12-29T21:30:02Z",
+    "run_iso": "2026-12-29T22:00:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -774,7 +774,7 @@
       "priceHistoryDays": 1,
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 70,
       "interestDelta": 5,
       "whyTrending": "72 FINISH Quantum Ultramax tabs - the dishwasher staple, tracked at Home Hardware.",
@@ -922,7 +922,7 @@
       "priceHistoryDays": 1,
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 68,
       "interestDelta": 5,
       "whyTrending": "Vileda's One Sweep broom with a step-on dustpan that clips to the handle.",
@@ -981,7 +981,7 @@
       "priceSource": "https://www.homehardware.ca/en/18-poly-blade-snow-shovel-with-fiberglass-d-grip-handle/p/5550106",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1058,7 +1058,7 @@
       "priceHistoryDays": 1,
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 66,
       "interestDelta": 5,
       "whyTrending": "52 extra-small GLAD easy-tie bags with Febreze freshness - $8.49 at Home Hardware.",
@@ -1117,7 +1117,7 @@
       "priceSource": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1167,7 +1167,7 @@
       "priceSource": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1513,7 +1513,7 @@
       "priceSource": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1785,7 +1785,7 @@
       "priceSource": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501",
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2026-12-29",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
