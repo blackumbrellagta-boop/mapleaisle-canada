@@ -440,6 +440,16 @@ def main() -> None:
         snapshot["last_updated_label"],
     )
 
+    # Keep the SEO JSON-LD ItemList in index.html in sync with the catalog
+    # just written, so the structured data never goes stale.
+    try:
+        from update_structured_data import update_structured_data
+
+        if update_structured_data():
+            logger.info("Updated JSON-LD ItemList in %s", ROOT_DIR / "index.html")
+    except Exception:
+        logger.exception("Failed to sync JSON-LD structured data in index.html")
+
 
 if __name__ == "__main__":
     main()

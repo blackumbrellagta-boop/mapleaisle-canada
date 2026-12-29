@@ -87,14 +87,14 @@ jobs:
           print(f"Validated {len(payload['products'])} products ({payload['last_updated_label']})")
           EOF
 
-      - name: Commit updated data/products.json if changed
+      - name: Commit updated data/products.json and index.html if changed
         if: ${{ github.event.inputs.dry_run != 'true' }}
         run: |
           git config user.name "mapleaisle-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/products.json
+          git add data/products.json index.html
           if git diff --cached --quiet; then
-            echo "No changes to data/products.json; skipping commit."
+            echo "No changes to commit; skipping commit."
           else
             git commit -m "chore(data): mapleaisle price/trends update $(date -u +%F_%H%M)"
             git push
