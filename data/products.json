@@ -2,18 +2,17 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-30T03:00:02Z",
+  "last_updated_iso": "2026-12-30T03:21:50Z",
   "last_updated_label": "Dec 30, 2026",
-  "source_mode": "vultr_scanner_price_run",
+  "source_mode": "price_only",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 13,
+    "verified": 77,
     "changed": 0,
-    "failed": 91,
+    "failed": 27,
     "no_product_url": 8,
-    "run_iso": "2026-12-30T03:00:02Z",
-    "mode": "price_only",
-    "runner": "vultr-scanner"
+    "run_iso": "2026-12-30T03:21:50Z",
+    "mode": "price_only"
   },
   "products": [
     {
@@ -763,6 +762,10 @@
         {
           "date": "2026-12-29",
           "price": 27.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 27.99
         }
       ],
       "lowestPrice30d": 27.99,
@@ -771,10 +774,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 70,
       "interestDelta": 5,
       "whyTrending": "72 FINISH Quantum Ultramax tabs - the dishwasher staple, tracked at Home Hardware.",
@@ -831,13 +834,17 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/high-performance-ice-melter-20-kg/p/5548555",
       "priceSource": "https://www.homehardware.ca/en/high-performance-ice-melter-20-kg/p/5548555",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
           "date": "2026-12-29",
+          "price": 9.97
+        },
+        {
+          "date": "2026-12-30",
           "price": 9.97
         }
       ],
@@ -846,7 +853,7 @@
       "previousPrice": 9.97,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
+      "priceHistoryDays": 2,
       "description": "A 20 kg bag of high-performance ice melter with calcium chloride and CMA, effective down to -30C, with a blue tint so you can see exactly where it has been spread.",
       "season": "winter"
     },
@@ -911,6 +918,10 @@
         {
           "date": "2026-12-29",
           "price": 19.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 19.99
         }
       ],
       "lowestPrice30d": 19.99,
@@ -919,10 +930,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 68,
       "interestDelta": 5,
       "whyTrending": "Vileda's One Sweep broom with a step-on dustpan that clips to the handle.",
@@ -979,13 +990,17 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/18-poly-blade-snow-shovel-with-fiberglass-d-grip-handle/p/5550106",
       "priceSource": "https://www.homehardware.ca/en/18-poly-blade-snow-shovel-with-fiberglass-d-grip-handle/p/5550106",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
           "date": "2026-12-29",
+          "price": 37.99
+        },
+        {
+          "date": "2026-12-30",
           "price": 37.99
         }
       ],
@@ -994,7 +1009,7 @@
       "previousPrice": 37.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
+      "priceHistoryDays": 2,
       "description": "An 18-inch poly-blade snow shovel with a lightweight fiberglass shaft, oversized D-grip and an aluminum wear strip - built for driveway after driveway of Canadian snow.",
       "season": "winter"
     },
@@ -1010,6 +1025,10 @@
         {
           "date": "2026-12-29",
           "price": 7.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 7.99
         }
       ],
       "lowestPrice30d": 7.99,
@@ -1018,10 +1037,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 67,
       "interestDelta": 5,
       "whyTrending": "On sale at IKEA until Jan 6 - $7.99 for the TOFTBO bath mat in bright blue (regular $9.99).",
@@ -1047,6 +1066,10 @@
         {
           "date": "2026-12-29",
           "price": 8.49
+        },
+        {
+          "date": "2026-12-30",
+          "price": 8.49
         }
       ],
       "lowestPrice30d": 8.49,
@@ -1055,10 +1078,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 66,
       "interestDelta": 5,
       "whyTrending": "52 extra-small GLAD easy-tie bags with Febreze freshness - $8.49 at Home Hardware.",
@@ -1115,13 +1138,17 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
       "priceSource": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
           "date": "2026-12-29",
+          "price": 39.99
+        },
+        {
+          "date": "2026-12-30",
           "price": 39.99
         }
       ],
@@ -1130,7 +1157,7 @@
       "previousPrice": 39.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
+      "priceHistoryDays": 2,
       "description": "A compact ceramic heater with 950W/1500W settings, wide-angle oscillation and an adjustable thermostat - steady warmth for rooms up to 200 sq ft, with tip-over and overheat protection.",
       "season": "winter"
     },
@@ -1165,13 +1192,17 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101",
       "priceSource": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
           "date": "2026-12-29",
+          "price": 24.99
+        },
+        {
+          "date": "2026-12-30",
           "price": 24.99
         }
       ],
@@ -1180,7 +1211,7 @@
       "previousPrice": 24.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
+      "priceHistoryDays": 2,
       "description": "Garant's 21-inch poly-blade snow pusher on a stained ash handle - clears a wide path in one pass without the lifting, easy on the back after a storm.",
       "season": "winter"
     },
@@ -1196,6 +1227,10 @@
         {
           "date": "2026-12-29",
           "price": 14.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 14.99
         }
       ],
       "lowestPrice30d": 14.99,
@@ -1204,10 +1239,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 64,
       "interestDelta": 5,
       "whyTrending": "DRAGON's 20-piece stainless set - service for four at $14.99.",
@@ -1252,13 +1287,17 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/64-x-210-insulation-window-kit/p/2396188",
       "priceSource": "https://www.homehardware.ca/en/64-x-210-insulation-window-kit/p/2396188",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
           "date": "2026-12-29",
+          "price": 13.99
+        },
+        {
+          "date": "2026-12-30",
           "price": 13.99
         }
       ],
@@ -1267,7 +1306,7 @@
       "previousPrice": 13.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
+      "priceHistoryDays": 2,
       "description": "Climaloc's indoor window insulation kit - clear film and double-sided tape for five standard windows, shrink-sealed with a hair dryer to cut drafts, frost and condensation.",
       "season": "winter"
     },
@@ -1283,6 +1322,10 @@
         {
           "date": "2026-12-29",
           "price": 69.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 69.99
         }
       ],
       "lowestPrice30d": 69.99,
@@ -1291,10 +1334,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 62,
       "interestDelta": 5,
       "whyTrending": "IKEA's best-selling ergonomic pillow for side and back sleepers.",
@@ -1339,13 +1382,17 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/p/1170471",
       "priceSource": "https://www.homehardware.ca/en/p/1170471",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
           "date": "2026-12-29",
+          "price": 79.99
+        },
+        {
+          "date": "2026-12-30",
           "price": 79.99
         }
       ],
@@ -1354,7 +1401,7 @@
       "previousPrice": 79.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
+      "priceHistoryDays": 2,
       "description": "STANLEY's 40-piece mechanic's socket set in a blow-moulded carry case - 1/4\" and 3/8\" drive sockets with a 72-tooth ratchet, built for garage, auto and around-the-house repairs."
     },
     {
@@ -1369,6 +1416,10 @@
         {
           "date": "2026-12-29",
           "price": 7.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 7.99
         }
       ],
       "lowestPrice30d": 7.99,
@@ -1377,10 +1428,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 61,
       "interestDelta": 5,
       "whyTrending": "Eight solid-wood BUMERANG hangers for $7.99 - IKEA's best-selling hanger.",
@@ -1406,6 +1457,10 @@
         {
           "date": "2026-12-29",
           "price": 7.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 7.99
         }
       ],
       "lowestPrice30d": 7.99,
@@ -1414,10 +1469,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 60,
       "interestDelta": 5,
       "whyTrending": "Six 14 oz everyday glasses for $7.99 - IKEA's GODIS set.",
@@ -1511,13 +1566,17 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615",
       "priceSource": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
           "date": "2026-12-29",
+          "price": 7.99
+        },
+        {
+          "date": "2026-12-30",
           "price": 7.99
         }
       ],
@@ -1526,7 +1585,7 @@
       "previousPrice": 7.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
+      "priceHistoryDays": 2,
       "description": "A Canadian-made 25\" x 14\" boot tray in grey recycled plastic - corrals melting snow, salt and mud at the door and keeps entry floors dry all winter.",
       "season": "winter"
     },
@@ -1542,6 +1601,10 @@
         {
           "date": "2026-12-29",
           "price": 39.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 39.99
         }
       ],
       "lowestPrice30d": 39.99,
@@ -1550,10 +1613,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 59,
       "interestDelta": 5,
       "whyTrending": "FÄRGKLAR's 18-piece matte stoneware set - service for six.",
@@ -1579,6 +1642,10 @@
         {
           "date": "2026-12-29",
           "price": 74.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 74.99
         }
       ],
       "lowestPrice30d": 74.99,
@@ -1587,10 +1654,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 58,
       "interestDelta": 5,
       "whyTrending": "IKEA's sateen-woven NATTJASMIN set - the everyday bedding staple the catalogue was missing.",
@@ -1635,13 +1702,17 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452",
       "priceSource": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
           "date": "2026-12-29",
+          "price": 39.99
+        },
+        {
+          "date": "2026-12-30",
           "price": 39.99
         }
       ],
@@ -1650,7 +1721,7 @@
       "previousPrice": 39.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
+      "priceHistoryDays": 2,
       "description": "A 20W rechargeable COB work light putting out 1,500 lumens on high, on a flexible stand, with a USB power-bank function - cordless light for the garage, the jobsite or a power outage."
     },
     {
@@ -1787,13 +1858,17 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501",
       "priceSource": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
           "date": "2026-12-29",
+          "price": 52.99
+        },
+        {
+          "date": "2026-12-30",
           "price": 52.99
         }
       ],
@@ -1802,7 +1877,7 @@
       "previousPrice": 52.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
+      "priceHistoryDays": 2,
       "description": "STANLEY's 28-inch FATMAX structural-foam tool box with a water-resistant seal, soft-grip handle and a portable half tray - room for power tools and gear, built to be carried daily."
     },
     {
@@ -1817,6 +1892,10 @@
         {
           "date": "2026-12-29",
           "price": 69.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 69.99
         }
       ],
       "lowestPrice30d": 69.99,
@@ -1825,10 +1904,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 56,
       "interestDelta": 5,
       "whyTrending": "The matching NATTJASMIN duvet cover set in white, Full/Queen.",
@@ -1980,13 +2059,17 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/fatmax-heavy-duty-tape-measure-25/p/1048878",
       "priceSource": "https://www.homehardware.ca/en/fatmax-heavy-duty-tape-measure-25/p/1048878",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
           "date": "2026-12-29",
+          "price": 31.99
+        },
+        {
+          "date": "2026-12-30",
           "price": 31.99
         }
       ],
@@ -1995,7 +2078,7 @@
       "previousPrice": 31.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
+      "priceHistoryDays": 2,
       "description": "STANLEY's FatMax 25 ft tape with an extra-wide 1-1/4\" blade, 11 ft of standout and BladeArmor coating at the hook - the jobsite standard for measuring solo."
     },
     {
@@ -2010,6 +2093,10 @@
         {
           "date": "2026-12-29",
           "price": 25.96
+        },
+        {
+          "date": "2026-12-30",
+          "price": 25.96
         }
       ],
       "lowestPrice30d": 25.96,
@@ -2018,10 +2105,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 54,
       "interestDelta": 5,
       "whyTrending": "A matched hand and bath towel set from IKEA's VÅGSJÖN line.",
@@ -2101,6 +2188,10 @@
         {
           "date": "2026-12-29",
           "price": 21.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 21.99
         }
       ],
       "lowestPrice30d": 21.99,
@@ -2109,10 +2200,10 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 1,
-      "priceChecked": "2026-12-29",
+      "priceHistoryDays": 2,
+      "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 53,
       "interestDelta": 5,
       "whyTrending": "A full-size 72x72 white shower curtain - the bathroom basic every home needs.",
@@ -3032,9 +3123,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/hallbar-bin-with-lid-light-gray-20420203/",
       "priceSource": "https://www.ikea.com/ca/en/p/hallbar-bin-with-lid-light-gray-20420203/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3050,6 +3141,10 @@
         {
           "date": "2026-12-29",
           "price": 14.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 14.99
         }
       ],
       "lowestPrice30d": 14.99,
@@ -3057,7 +3152,7 @@
       "previousPrice": 14.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A lidded bin from IKEA in light grey, designed to make sorting recycling and household waste simpler. The lid helps contain odours, and the size works well under a sink or beside a desk."
     },
     {
@@ -3073,9 +3168,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/korken-jar-with-lid-clear-glass-20227984/",
       "priceSource": "https://www.ikea.com/ca/en/p/korken-jar-with-lid-clear-glass-20227984/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3091,6 +3186,10 @@
         {
           "date": "2026-12-29",
           "price": 3.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 3.99
         }
       ],
       "lowestPrice30d": 3.99,
@@ -3098,7 +3197,7 @@
       "previousPrice": 3.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A clear glass jar from IKEA with an airtight lid, made for storing dry goods like pasta, rice, coffee and baking supplies. The transparent glass makes it easy to see what is inside and when it is time to refill."
     },
     {
@@ -3120,9 +3219,9 @@
       ],
       "priceCheckAttempted": "2026-12-30",
       "priceDelta": 0.0,
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceSource": "https://www.ikea.com/ca/en/p/nissafors-utility-cart-black-20399777/",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -3131,6 +3230,10 @@
         {
           "date": "2026-12-29",
           "price": 29.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 29.99
         }
       ],
       "lowestPrice30d": 29.99,
@@ -3138,7 +3241,7 @@
       "previousPrice": 29.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A slim three-tier rolling cart from IKEA that tucks into narrow gaps in kitchens, bathrooms and laundry rooms. The steel frame and smooth castors make it easy to move extra storage wherever it is needed."
     },
     {
@@ -3154,9 +3257,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/vardagen-jar-with-lid-clear-glass-70584211/",
       "priceSource": "https://www.ikea.com/ca/en/p/vardagen-jar-with-lid-clear-glass-70584211/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3172,6 +3275,10 @@
         {
           "date": "2026-12-29",
           "price": 7.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 7.99
         }
       ],
       "lowestPrice30d": 7.99,
@@ -3179,7 +3286,7 @@
       "previousPrice": 7.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A clear glass storage jar from IKEA with a lid, suited to flour, sugar, grains and other pantry staples. The simple, traditional shape looks at home on open shelves and countertops."
     },
     {
@@ -3275,9 +3382,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/skubb-box-set-of-6-white-00428549/",
       "priceSource": "https://www.ikea.com/ca/en/p/skubb-box-set-of-6-white-00428549/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3293,6 +3400,10 @@
         {
           "date": "2026-12-29",
           "price": 9.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 9.99
         }
       ],
       "lowestPrice30d": 9.99,
@@ -3300,7 +3411,7 @@
       "previousPrice": 9.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A set of six fabric storage boxes from IKEA in assorted sizes, for sorting clothes, accessories and seasonal items in wardrobes and drawers. They fold flat when not in use and have handles for pulling them out easily."
     },
     {
@@ -3316,9 +3427,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/annons-5-piece-cookware-set-glass-stainless-steel-30577854/",
       "priceSource": "https://www.ikea.com/ca/en/p/annons-5-piece-cookware-set-glass-stainless-steel-30577854/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3334,6 +3445,10 @@
         {
           "date": "2026-12-29",
           "price": 19.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 19.99
         }
       ],
       "lowestPrice30d": 19.99,
@@ -3341,7 +3456,7 @@
       "previousPrice": 19.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A five-piece cookware set from IKEA made from stainless steel with glass lids, covering the basics for everyday boiling, simmering and sauteing. The glass lids let you keep an eye on food without lifting them and losing heat."
     },
     {
@@ -3399,9 +3514,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/nojig-organizer-plastic-beige-20468105/",
       "priceSource": "https://www.ikea.com/ca/en/p/nojig-organizer-plastic-beige-20468105/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3417,6 +3532,10 @@
         {
           "date": "2026-12-29",
           "price": 0.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 0.99
         }
       ],
       "lowestPrice30d": 0.99,
@@ -3424,7 +3543,7 @@
       "previousPrice": 0.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A beige plastic organizer from IKEA sized to tidy drawers, shelves and cupboards. Use it to corral small items like batteries, cables, cosmetics or cutlery so they stop sliding around loose."
     },
     {
@@ -3440,9 +3559,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/ikea-365-frying-pan-stainless-steel-non-stick-coating-20580705/",
       "priceSource": "https://www.ikea.com/ca/en/p/ikea-365-frying-pan-stainless-steel-non-stick-coating-20580705/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3458,6 +3577,10 @@
         {
           "date": "2026-12-29",
           "price": 19.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 19.99
         }
       ],
       "lowestPrice30d": 19.99,
@@ -3465,7 +3588,7 @@
       "previousPrice": 19.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A stainless steel frying pan from the IKEA 365+ range with a non-stick coating, for everyday frying with less sticking and easier cleanup. It suits eggs, fish, vegetables and other foods that tend to catch on uncoated pans."
     },
     {
@@ -3481,9 +3604,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/tisken-hook-with-suction-cup-white-70381275/",
       "priceSource": "https://www.ikea.com/ca/en/p/tisken-hook-with-suction-cup-white-70381275/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3499,6 +3622,10 @@
         {
           "date": "2026-12-29",
           "price": 3.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 3.99
         }
       ],
       "lowestPrice30d": 3.99,
@@ -3506,7 +3633,7 @@
       "previousPrice": 3.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A hook from IKEA that attaches to smooth surfaces like tile and glass with a strong suction cup, no drilling or screws needed. It is handy for towels and bathroom accessories, and it removes without leaving marks."
     },
     {
@@ -3522,9 +3649,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/koppla-5-outlet-power-strip-2-usb-ports-white-10280825/",
       "priceSource": "https://www.ikea.com/ca/en/p/koppla-5-outlet-power-strip-2-usb-ports-white-10280825/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3540,6 +3667,10 @@
         {
           "date": "2026-12-29",
           "price": 29.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 29.99
         }
       ],
       "lowestPrice30d": 29.99,
@@ -3547,7 +3678,7 @@
       "previousPrice": 29.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A power strip from IKEA with five outlets and two USB ports for charging phones and tablets. It turns one wall socket into a tidy power and charging hub for desks, media units and bedside tables."
     },
     {
@@ -3563,9 +3694,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/jaell-laundry-bag-with-stand-white-30553607/",
       "priceSource": "https://www.ikea.com/ca/en/p/jaell-laundry-bag-with-stand-white-30553607/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3581,6 +3712,10 @@
         {
           "date": "2026-12-29",
           "price": 4.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 4.99
         }
       ],
       "lowestPrice30d": 4.99,
@@ -3588,7 +3723,7 @@
       "previousPrice": 4.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A laundry bag on a folding stand from IKEA that stands open on its own, so tossing in clothes is easy. The bag lifts off the frame for trips to the laundry room and holds a generous load."
     },
     {
@@ -3646,9 +3781,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/bekvaem-step-stool-beech-50484670/",
       "priceSource": "https://www.ikea.com/ca/en/p/bekvaem-step-stool-beech-50484670/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3664,6 +3799,10 @@
         {
           "date": "2026-12-29",
           "price": 59.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 59.99
         }
       ],
       "lowestPrice30d": 59.99,
@@ -3671,7 +3810,7 @@
       "previousPrice": 59.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A solid beech step stool from IKEA that gives a stable boost for reaching high shelves and cupboards. The hand-hole in the top step makes it easy to carry from room to room."
     },
     {
@@ -3687,9 +3826,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/upphetta-french-press-coffee-maker-glass-stainless-steel-00297850/",
       "priceSource": "https://www.ikea.com/ca/en/p/upphetta-french-press-coffee-maker-glass-stainless-steel-00297850/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3705,6 +3844,10 @@
         {
           "date": "2026-12-29",
           "price": 12.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 12.99
         }
       ],
       "lowestPrice30d": 12.99,
@@ -3712,7 +3855,7 @@
       "previousPrice": 12.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A French press coffee maker from IKEA with a glass jug and stainless steel parts, for brewing rich, full-bodied coffee or loose-leaf tea. Add grounds and hot water, let it steep, then press the plunger down slowly."
     },
     {
@@ -3728,9 +3871,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/vesken-cart-white-00471222/",
       "priceSource": "https://www.ikea.com/ca/en/p/vesken-cart-white-00471222/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3746,6 +3889,10 @@
         {
           "date": "2026-12-29",
           "price": 14.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 14.99
         }
       ],
       "lowestPrice30d": 14.99,
@@ -3753,7 +3900,7 @@
       "previousPrice": 14.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A compact four-tier cart from IKEA in white plastic, sized for tight bathroom corners and other small spaces. The open shelves hold toiletries, cleaning supplies or pantry extras and wipe clean easily."
     },
     {
@@ -3769,9 +3916,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/riklig-teapot-glass-90150071/",
       "priceSource": "https://www.ikea.com/ca/en/p/riklig-teapot-glass-90150071/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3787,6 +3934,10 @@
         {
           "date": "2026-12-29",
           "price": 9.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 9.99
         }
       ],
       "lowestPrice30d": 9.99,
@@ -3794,7 +3945,7 @@
       "previousPrice": 9.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A glass teapot from IKEA that lets you watch loose-leaf and flowering teas steep as they brew. Glass does not hold flavours from previous brews, so each pot tastes clean."
     },
     {
@@ -3816,9 +3967,9 @@
       ],
       "priceCheckAttempted": "2026-12-30",
       "priceDelta": 0.0,
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceSource": "https://www.ikea.com/ca/en/p/raskog-utility-cart-white-00586789/",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -3827,6 +3978,10 @@
         {
           "date": "2026-12-29",
           "price": 29.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 29.99
         }
       ],
       "lowestPrice30d": 29.99,
@@ -3834,7 +3989,7 @@
       "previousPrice": 29.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A sturdy three-tier utility cart from IKEA with lockable casters, so it rolls where you need it and stays put when you do not. It is a popular pick for craft supplies, kitchen extras, nursery gear and home-office storage."
     },
     {
@@ -3850,9 +4005,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/fniss-trash-can-white-40295439/",
       "priceSource": "https://www.ikea.com/ca/en/p/fniss-trash-can-white-40295439/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3868,6 +4023,10 @@
         {
           "date": "2026-12-29",
           "price": 1.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 1.99
         }
       ],
       "lowestPrice30d": 1.99,
@@ -3875,7 +4034,7 @@
       "previousPrice": 1.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A small, simple trash can from IKEA in white plastic. Its compact size fits bathrooms, bedrooms and beside desks, and the smooth surface wipes clean in seconds."
     },
     {
@@ -3891,9 +4050,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/ikea-365-food-container-with-lid-rectangular-glass-20625252/",
       "priceSource": "https://www.ikea.com/ca/en/p/ikea-365-food-container-with-lid-rectangular-glass-20625252/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3909,6 +4068,10 @@
         {
           "date": "2026-12-29",
           "price": 14.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 14.99
         }
       ],
       "lowestPrice30d": 14.99,
@@ -3916,7 +4079,7 @@
       "previousPrice": 14.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A rectangular glass food container from the IKEA 365+ range with a snap-on lid, for storing leftovers and meal prep in the fridge or freezer. Glass resists stains and odours, and the container can go straight from storage to the table."
     },
     {
@@ -3974,9 +4137,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/grillplats-plug-smart-70624740/",
       "priceSource": "https://www.ikea.com/ca/en/p/grillplats-plug-smart-70624740/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3992,6 +4155,10 @@
         {
           "date": "2026-12-29",
           "price": 9.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 9.99
         }
       ],
       "lowestPrice30d": 9.99,
@@ -3999,7 +4166,7 @@
       "previousPrice": 9.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A smart plug from IKEA that lets you switch lamps and small appliances on and off remotely or on a schedule. It works with IKEA's smart-home system and can be controlled through the app or a wireless remote."
     },
     {
@@ -4015,9 +4182,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/aptitlig-chopping-board-bamboo-60233426/",
       "priceSource": "https://www.ikea.com/ca/en/p/aptitlig-chopping-board-bamboo-60233426/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4033,6 +4200,10 @@
         {
           "date": "2026-12-29",
           "price": 4.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 4.99
         }
       ],
       "lowestPrice30d": 4.99,
@@ -4040,7 +4211,7 @@
       "previousPrice": 4.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A bamboo chopping board from IKEA for everyday slicing, dicing and prep work. Bamboo is lightweight and durable, and the board is easy to wash and store between uses."
     },
     {
@@ -4108,9 +4279,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/foernuftig-air-purifier-white-50461961/",
       "priceSource": "https://www.ikea.com/ca/en/p/foernuftig-air-purifier-white-50461961/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4126,6 +4297,10 @@
         {
           "date": "2026-12-29",
           "price": 79.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 79.99
         }
       ],
       "lowestPrice30d": 79.99,
@@ -4133,7 +4308,7 @@
       "previousPrice": 79.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "An air purifier from IKEA designed to help clear dust, pollen and odours from indoor air. Its compact, fabric-fronted design blends into living rooms and bedrooms, and it can be fitted with particle or gas filters."
     },
     {
@@ -4192,9 +4367,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/uppatvind-air-purifier-beige-10641318/",
       "priceSource": "https://www.ikea.com/ca/en/p/uppatvind-air-purifier-beige-10641318/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4210,6 +4385,10 @@
         {
           "date": "2026-12-29",
           "price": 49.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 49.99
         }
       ],
       "lowestPrice30d": 49.99,
@@ -4217,7 +4396,7 @@
       "previousPrice": 49.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A small, portable air purifier from IKEA in beige that helps reduce dust and pollen in a single room. Its compact size makes it easy to move between a bedroom, nursery and home office."
     },
     {
@@ -4233,9 +4412,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/aendlig-3-piece-knife-set-light-gray-white-80578342/",
       "priceSource": "https://www.ikea.com/ca/en/p/aendlig-3-piece-knife-set-light-gray-white-80578342/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4251,6 +4430,10 @@
         {
           "date": "2026-12-29",
           "price": 9.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 9.99
         }
       ],
       "lowestPrice30d": 9.99,
@@ -4258,7 +4441,7 @@
       "previousPrice": 9.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A three-piece knife set from IKEA covering the core knives most home cooks reach for daily. The light grey and white handles give the set a clean, coordinated look on the counter."
     },
     {
@@ -4316,9 +4499,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal-white-30583925/",
       "priceSource": "https://www.ikea.com/ca/en/p/solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal-white-30583925/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4334,6 +4517,10 @@
         {
           "date": "2026-12-29",
           "price": 6.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 6.99
         }
       ],
       "lowestPrice30d": 6.99,
@@ -4341,7 +4528,7 @@
       "previousPrice": 6.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "An E26 LED bulb from IKEA's SOLHETTA range, rated at 800 lumens in an opal white globe, roughly the output of a 60-watt incandescent bulb. It is dimmable and gives warm, even light for table lamps, pendants and ceiling fixtures while using far less energy."
     },
     {
@@ -4357,9 +4544,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/genomsnitt-scale-40480494/",
       "priceSource": "https://www.ikea.com/ca/en/p/genomsnitt-scale-40480494/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4375,6 +4562,10 @@
         {
           "date": "2026-12-29",
           "price": 14.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 14.99
         }
       ],
       "lowestPrice30d": 14.99,
@@ -4382,7 +4573,7 @@
       "previousPrice": 14.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A digital kitchen scale from IKEA for weighing ingredients while cooking and baking. A flat, easy-clean surface and simple controls make it handy for portioning, coffee brewing and recipe prep."
     },
     {
@@ -4398,9 +4589,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/kajplats-led-bulb-e26-1100-lumen-smart-color-and-white-spectrum-globe-opal-white-10611463/",
       "priceSource": "https://www.ikea.com/ca/en/p/kajplats-led-bulb-e26-1100-lumen-smart-color-and-white-spectrum-globe-opal-white-10611463/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4416,6 +4607,10 @@
         {
           "date": "2026-12-29",
           "price": 11.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 11.99
         }
       ],
       "lowestPrice30d": 11.99,
@@ -4423,7 +4618,7 @@
       "previousPrice": 11.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A smart E26 LED bulb from IKEA's KAJPLATS range, rated at 1100 lumens with adjustable white tones and colour. Paired with a remote control or IKEA's smart-home hub, it lets you dim the lights and change the mood of a room without getting up."
     },
     {
@@ -4439,9 +4634,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/mixtur-oven-serving-dish-clear-glass-60058762/",
       "priceSource": "https://www.ikea.com/ca/en/p/mixtur-oven-serving-dish-clear-glass-60058762/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4457,6 +4652,10 @@
         {
           "date": "2026-12-29",
           "price": 7.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 7.99
         }
       ],
       "lowestPrice30d": 7.99,
@@ -4464,7 +4663,7 @@
       "previousPrice": 7.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A clear glass oven and serving dish from IKEA that goes from oven to table in one piece. Glass heats evenly and does not absorb food odours or colours, making it a reliable choice for gratins, roasts and baked pasta."
     },
     {
@@ -4480,9 +4679,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/hornmal-throw-off-white-20529095/",
       "priceSource": "https://www.ikea.com/ca/en/p/hornmal-throw-off-white-20529095/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4498,6 +4697,10 @@
         {
           "date": "2026-12-29",
           "price": 14.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 14.99
         }
       ],
       "lowestPrice30d": 14.99,
@@ -4505,7 +4708,7 @@
       "previousPrice": 14.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A soft throw blanket from IKEA in off-white, sized for draping over a sofa or the foot of a bed. It adds a layer of warmth and texture to living rooms and bedrooms through the colder months.",
       "season": "winter"
     },
@@ -4522,9 +4725,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/flundra-dish-drainer-white-40176950/",
       "priceSource": "https://www.ikea.com/ca/en/p/flundra-dish-drainer-white-40176950/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4540,6 +4743,10 @@
         {
           "date": "2026-12-29",
           "price": 5.49
+        },
+        {
+          "date": "2026-12-30",
+          "price": 5.49
         }
       ],
       "lowestPrice30d": 5.49,
@@ -4547,7 +4754,7 @@
       "previousPrice": 5.49,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A white plastic dish drainer from IKEA that holds plates, bowls and cutlery while they air-dry beside the sink. Its compact footprint suits smaller kitchens, and the plastic wipes clean easily."
     },
     {
@@ -4563,9 +4770,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/vitmossa-throw-gray-90304889/",
       "priceSource": "https://www.ikea.com/ca/en/p/vitmossa-throw-gray-90304889/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4581,6 +4788,10 @@
         {
           "date": "2026-12-29",
           "price": 2.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 2.99
         }
       ],
       "lowestPrice30d": 2.99,
@@ -4588,7 +4799,7 @@
       "previousPrice": 2.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A budget-friendly grey throw from IKEA for extra warmth on the couch or as a spare layer for guests. The lightweight fabric is easy to fold, store and wash.",
       "season": "winter"
     },
@@ -4605,9 +4816,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/rinnig-dish-brush-gray-30407814/",
       "priceSource": "https://www.ikea.com/ca/en/p/rinnig-dish-brush-gray-30407814/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4623,6 +4834,10 @@
         {
           "date": "2026-12-29",
           "price": 1.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 1.99
         }
       ],
       "lowestPrice30d": 1.99,
@@ -4630,7 +4845,7 @@
       "previousPrice": 1.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A dish brush from IKEA for scrubbing plates, pots and pans at the sink. The handle keeps your hands out of the dishwater, and the brush is easy to rinse and set aside between washes."
     },
     {
@@ -4646,9 +4861,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/pepprig-dust-pan-and-brush-gray-10527087/",
       "priceSource": "https://www.ikea.com/ca/en/p/pepprig-dust-pan-and-brush-gray-10527087/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4664,6 +4879,10 @@
         {
           "date": "2026-12-29",
           "price": 4.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 4.99
         }
       ],
       "lowestPrice30d": 4.99,
@@ -4671,7 +4890,7 @@
       "previousPrice": 4.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A dustpan and brush set from IKEA for quick floor cleanups around the home. The brush nests into the pan for compact storage, and the slim profile tucks into a cupboard or hangs from a hook."
     },
     {
@@ -4687,9 +4906,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/pepprig-microfibre-cloth-20575638/",
       "priceSource": "https://www.ikea.com/ca/en/p/pepprig-microfibre-cloth-20575638/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4705,6 +4924,10 @@
         {
           "date": "2026-12-29",
           "price": 1.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 1.99
         }
       ],
       "lowestPrice30d": 1.99,
@@ -4712,7 +4935,7 @@
       "previousPrice": 1.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A microfibre cleaning cloth from IKEA for wiping counters, glass, stainless steel and screens. Microfibre lifts dust and grease with just water or a little cleaner, and the cloth can be washed and reused many times."
     },
     {
@@ -4728,9 +4951,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/bolmen-toilet-brush-holder-black-90574433/",
       "priceSource": "https://www.ikea.com/ca/en/p/bolmen-toilet-brush-holder-black-90574433/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4746,6 +4969,10 @@
         {
           "date": "2026-12-29",
           "price": 1.49
+        },
+        {
+          "date": "2026-12-30",
+          "price": 1.49
         }
       ],
       "lowestPrice30d": 1.49,
@@ -4753,7 +4980,7 @@
       "previousPrice": 1.49,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A toilet brush and holder set from IKEA in black. The brush stores neatly inside its holder to keep it out of sight, and both pieces are plastic for easy rinsing and cleaning."
     },
     {
@@ -4769,9 +4996,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/baestis-lint-roller-gray-90425626/",
       "priceSource": "https://www.ikea.com/ca/en/p/baestis-lint-roller-gray-90425626/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4787,6 +5014,10 @@
         {
           "date": "2026-12-29",
           "price": 0.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 0.99
         }
       ],
       "lowestPrice30d": 0.99,
@@ -4794,7 +5025,7 @@
       "previousPrice": 0.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A lint roller from IKEA for picking up lint, dust and pet hair from clothing and upholstery. Used sheets tear off cleanly, and refills are widely available so the handle keeps working."
     },
     {
@@ -4810,9 +5041,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/frost-drying-rack-indoor-outdoor-white-40244831/",
       "priceSource": "https://www.ikea.com/ca/en/p/frost-drying-rack-indoor-outdoor-white-40244831/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4828,6 +5059,10 @@
         {
           "date": "2026-12-29",
           "price": 29.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 29.99
         }
       ],
       "lowestPrice30d": 29.99,
@@ -4835,7 +5070,7 @@
       "previousPrice": 29.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A folding drying rack from IKEA for air-drying laundry indoors or out on a balcony. Air-drying saves energy and is gentler on clothes than a tumble dryer, and the rack folds flat for storage between loads."
     },
     {
@@ -4851,9 +5086,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/mulig-drying-rack-indoor-outdoor-white-50228755/",
       "priceSource": "https://www.ikea.com/ca/en/p/mulig-drying-rack-indoor-outdoor-white-50228755/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4869,6 +5104,10 @@
         {
           "date": "2026-12-29",
           "price": 44.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 44.99
         }
       ],
       "lowestPrice30d": 44.99,
@@ -4876,7 +5115,7 @@
       "previousPrice": 44.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A sturdy folding clothes rack from IKEA for drying laundry indoors or outdoors. It offers generous hanging space for a full load, then folds away flat when the washing is done."
     },
     {
@@ -4892,9 +5131,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/pressa-hanging-dryer-with-16-clothes-clips-green-90579157/",
       "priceSource": "https://www.ikea.com/ca/en/p/pressa-hanging-dryer-with-16-clothes-clips-green-90579157/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4910,6 +5149,10 @@
         {
           "date": "2026-12-29",
           "price": 4.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 4.99
         }
       ],
       "lowestPrice30d": 4.99,
@@ -4917,7 +5160,7 @@
       "previousPrice": 4.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A hanging dryer from IKEA with 16 clips for socks, underwear and other small laundry items. It hangs from a shower rail, door or drying rack and keeps small pieces together in one spot while they air-dry."
     },
     {
@@ -4933,9 +5176,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/slibb-flexible-laundry-basket-green-20567723/",
       "priceSource": "https://www.ikea.com/ca/en/p/slibb-flexible-laundry-basket-green-20567723/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4951,6 +5194,10 @@
         {
           "date": "2026-12-29",
           "price": 9.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 9.99
         }
       ],
       "lowestPrice30d": 9.99,
@@ -4958,7 +5205,7 @@
       "previousPrice": 9.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A flexible laundry basket from IKEA in green that bends to fit through doorways and around corners while you carry it. The soft material and handles make hauling a full load of washing more comfortable."
     },
     {
@@ -4974,9 +5221,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/dimpa-storage-bag-transparent-10056770/",
       "priceSource": "https://www.ikea.com/ca/en/p/dimpa-storage-bag-transparent-10056770/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4992,6 +5239,10 @@
         {
           "date": "2026-12-29",
           "price": 7.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 7.99
         }
       ],
       "lowestPrice30d": 7.99,
@@ -4999,7 +5250,7 @@
       "previousPrice": 7.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A large transparent storage bag from IKEA for stashing bulky items like duvets, blankets, seasonal clothes and decorations. The see-through material lets you spot what is inside without opening it, and it fits under beds or on closet shelves."
     },
     {
@@ -5015,9 +5266,9 @@
       "whyTrending": "Tracked daily — price is pulled automatically from IKEA Canada's posted price and the trend score is recalculated every full refresh.",
       "priceUrl": "https://www.ikea.com/ca/en/p/kuggis-box-white-10568520/",
       "priceSource": "https://www.ikea.com/ca/en/p/kuggis-box-white-10568520/",
-      "priceChecked": "2026-12-29",
+      "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5033,6 +5284,10 @@
         {
           "date": "2026-12-29",
           "price": 19.99
+        },
+        {
+          "date": "2026-12-30",
+          "price": 19.99
         }
       ],
       "lowestPrice30d": 19.99,
@@ -5040,7 +5295,7 @@
       "previousPrice": 19.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 2,
+      "priceHistoryDays": 3,
       "description": "A white storage box from IKEA with clean lines that stacks neatly on shelves, in cabinets or inside wardrobes. It is a versatile size for corralling craft supplies, cables, paperwork and other household clutter."
     }
   ],
