@@ -11,6 +11,15 @@ What this script does on every run:
   price cannot be pulled (store blocks the request, or the product only has
   search/listing links) keep their last verified price and the failed check
   is recorded on the product (priceCheckAttempted / priceCheckStatus).
+- BOXING WEEK LABELS (scripts/price_check.py): the product page already
+  fetched for the price check is also tested for the store's own Boxing
+  Week / Boxing Day label. The flag is persisted on the product
+  (boxingWeek / boxingWeekChecked / boxingWeekSource) and cleared only on
+  a successful fetch whose page carries no label — a failed fetch keeps
+  the last flag state, exactly like prices. The curated list in
+  data/boxing-week-overrides.json covers the cases no page scan can see
+  (flyer, banner, TV advertising); an active override wins over the scan
+  result, and an expired override stops flagging a product it alone held.
 - TREND SCORING (full runs only): Google Trends CA RSS matched per product,
   plus SerpApi Google Trends CA interest for EVERY product when SERPAPI_KEY
   is set. Scores move both ways: a product with no live trend signal decays
@@ -55,6 +64,7 @@ logger = logging.getLogger("mapleaisle.fetch_trends")
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT_DIR / "data" / "products.json"
+BOXING_WEEK_OVERRIDES_FILE = ROOT_DIR / "data" / "boxing-week-overrides.json"
 REQUEST_TIMEOUT = 15
 
 USER_AGENT = (
@@ -205,6 +215,86 @@ def apply_affiliate_tag(store_name: str, raw_url: str) -> str:
     return raw_url
 
 
+# ---------------------------------------------------------------------------
+# Boxing Week overrides — the curated half of the owner's rule. The scan
+# flags a product when the store's own product page says "Boxing Week";
+# this list covers the cases a page scan cannot see (a store advertising
+# the product as a Boxing Week sale in a flyer, on a banner, or on TV).
+# Format: data/boxing-week-overrides.json — {"overrides": [{"productId",
+# "store", "ends", "note", optional "starts"}]}. An override is active
+# from its "starts" date (if any) through its "ends" date, inclusive, and
+# an active override wins over the scan result.
+# ---------------------------------------------------------------------------
+
+def load_boxing_week_overrides(
+    path: Path = BOXING_WEEK_OVERRIDES_FILE,
+) -> dict[str, dict[str, Any]]:
+    """Load the curated Boxing Week overrides as {productId: entry}."""
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    entries = raw.get("overrides") if isinstance(raw, dict) else raw
+    out: dict[str, dict[str, Any]] = {}
+    if isinstance(entries, list):
+        for entry in entries:
+            if isinstance(entry, dict) and entry.get("productId"):
+                out[str(entry["productId"])] = entry
+    return out
+
+
+def _override_active(entry: dict[str, Any], today_iso: str) -> bool:
+    starts = str(entry.get("starts") or "")[:10]
+    ends = str(entry.get("ends") or "")[:10]
+    if starts and today_iso < starts:
+        return False
+    if ends and today_iso > ends:
+        return False
+    return True
+
+
+def apply_boxing_week_result(
+    item: dict[str, Any], result: dict[str, Any], today_iso: str
+) -> None:
+    """Persist the scan's Boxing Week label result onto a product, in place.
+
+    Only a check that actually read a product page may set or clear the
+    flag (boxingWeekChecked on the result); anything else keeps the last
+    flag state — the same rule prices follow.
+    """
+    if result.get("boxingWeekChecked"):
+        item["boxingWeek"] = bool(result.get("boxingWeek"))
+        item["boxingWeekChecked"] = today_iso
+        item["boxingWeekSource"] = "scan"
+    else:
+        item.setdefault("boxingWeek", False)
+        item.setdefault("boxingWeekChecked", None)
+
+
+def apply_boxing_week_overrides(
+    products: list[dict[str, Any]],
+    overrides: dict[str, dict[str, Any]],
+    today_iso: str,
+) -> None:
+    """Merge the curated override list into the products, in place.
+
+    An active override wins over the scan result. An expired override no
+    longer flags a product whose only basis was that override (a product
+    the scan itself confirmed keeps its scan flag — the scan step above
+    already rewrote its source in that case).
+    """
+    for item in products:
+        entry = overrides.get(str(item.get("id") or ""))
+        if entry is not None and _override_active(entry, today_iso):
+            item["boxingWeek"] = True
+            item["boxingWeekSource"] = "override"
+            item["boxingWeekOverrideEnds"] = str(entry.get("ends") or "")[:10] or None
+        elif item.get("boxingWeekSource") == "override":
+            item["boxingWeek"] = False
+            item["boxingWeekSource"] = None
+            item["boxingWeekOverrideEnds"] = None
+
+
 def apply_price_checks(
     products: list[dict[str, Any]], today_iso: str
 ) -> tuple[list[dict[str, Any]], dict[str, int]]:
@@ -243,6 +333,10 @@ def apply_price_checks(
                 "Price check failed for %s (keeping %.2f): %s",
                 item.get("id"), old_price, result.get("detail"),
             )
+        # Boxing Week label: persist this run's label result from the page
+        # already fetched for the price check. Overrides are merged after
+        # all products have been checked (see apply_price_checks).
+        apply_boxing_week_result(item, result, today_iso)
         # Price history: record today's point only when the price was
         # actually verified at the store this run; recompute the derived
         # fields (lowestPrice30d, priceDrop, ...) either way. History is
@@ -255,6 +349,12 @@ def apply_price_checks(
 
     with ThreadPoolExecutor(max_workers=6) as pool:
         updated = list(pool.map(run_one, products))
+
+    # Curated Boxing Week overrides (flyer/banner/TV cases the page scan
+    # cannot see) win over the scan result.
+    apply_boxing_week_overrides(
+        updated, load_boxing_week_overrides(), today_iso
+    )
 
     for item in updated:
         status = item.pop("_price_result")
@@ -450,16 +550,16 @@ def main() -> None:
     except Exception:
         logger.exception("Failed to sync JSON-LD structured data in index.html")
 
-    # Keep the Boxing Week deals page and the homepage rail in sync with
-    # the same tracked data, so a product is only ever listed as a deal
-    # while its tracked price genuinely qualifies.
+    # Keep the Boxing Week page and the homepage rail in sync with the
+    # same tracked data, so a product is listed exactly while its store
+    # advertises it as a Boxing Week sale (scan flag or active override).
     try:
         from build_boxing_week import build_boxing_week
 
         summary = build_boxing_week()
         if summary["changed"]:
             logger.info(
-                "Rebuilt Boxing Week page (%d qualifying deal(s)); changed: %s",
+                "Rebuilt Boxing Week page (%d Boxing Week sale product(s)); changed: %s",
                 summary["deals"],
                 ", ".join(summary["changed"]),
             )

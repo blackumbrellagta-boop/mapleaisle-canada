@@ -1,22 +1,35 @@
 #!/usr/bin/env python3
-"""Generate the Boxing Week deals page and the homepage Boxing Week rail.
+"""Generate the Boxing Week page and the homepage Boxing Week rail.
 
-A product earns a place on the Boxing Week page ONLY when MapleAisle's own
-tracked price history shows a genuine deal:
+The owner's rule (Dec 30, 2026): a product earns a place on the Boxing
+Week page the moment its store advertises it as a Boxing Week sale — on
+its site, in a flyer, on TV, whichever. The store's own "Boxing Week
+sale" label is what qualifies a product — NOT a tracked price drop.
 
-  * a tracked price drop (priceDrop is set and the current price is below
-    the previous tracked price), or
-  * a genuine tracked low: the product is at its lowest tracked price AND
-    that price is below an earlier tracked price in its own history.
+A product qualifies when either:
 
-A product whose price has simply never moved since tracking began is NOT a
-deal and is never listed as one. No "was" price, discount percentage, sale
-end date or stock claim is ever invented here: the reference price shown is
-the highest price actually recorded in the product's own tracked history,
-and the percentage is plain arithmetic on those two tracked numbers.
+  * its record in data/products.json carries ``boxingWeek: true`` — set
+    by the price scan (scripts/price_check.py) when the store's own
+    product page carries a Boxing Week / Boxing Day label, and persisted
+    by scripts/fetch_trends.py; or
+  * an active entry for it exists in data/boxing-week-overrides.json —
+    the curated list for flyer / banner / TV cases no page scan can see
+    (an override is active from its optional "starts" date through its
+    "ends" date, inclusive).
+
+fetch_trends.py already merges active overrides into products.json on
+every run; this builder ALSO reads the override file itself, so running
+it standalone can never drop an override product whose flag has not been
+persisted yet, and an expired override stops listing here even before
+the next scan run clears the persisted flag.
+
+Nothing is invented here: each card shows the product's tracked CAD
+price, and the previously tracked price struck through only when one was
+actually recorded above the current price. No discount percentage, sale
+end date or stock claim is ever fabricated.
 
 Outputs:
-  * boxing-week.html  — the dedicated deals page (SEO + OG + JSON-LD).
+  * boxing-week.html  — the dedicated Boxing Week page (SEO + OG + JSON-LD).
   * index.html        — the Boxing Week rail between the BOXING-WEEK-RAIL
                         markers (inserted on first run, replaced after).
   * sitemap.xml       — gains the boxing-week.html entry if missing.
@@ -36,6 +49,7 @@ import argparse
 import html
 import json
 import sys
+from datetime import date
 from pathlib import Path
 
 SITE_BASE = "https://mapleaisle.ca/"
@@ -43,60 +57,96 @@ PAGE_URL = "https://mapleaisle.ca/boxing-week.html"
 RAIL_START = "<!-- BOXING-WEEK-RAIL:START -->"
 RAIL_END = "<!-- BOXING-WEEK-RAIL:END -->"
 DISCOVER_ANCHOR = "<!-- ==================== DISCOVER VIEW ==================== -->"
+OVERRIDES_FILE = "data/boxing-week-overrides.json"
 
 PAGE_TITLE = (
-    "Boxing Week Deals Canada — Tracked Price Drops & Extended Boxing Week "
+    "Boxing Week Deals Canada — Boxing Week Sales & Extended Boxing Week "
     "Sales | MapleAisle Canada"
 )
 PAGE_DESCRIPTION = (
-    "Boxing Week and extended Boxing Week deals in Canada, verified by daily "
-    "price tracking. MapleAisle Canada lists only products whose tracked "
-    "price has genuinely dropped or hit its lowest tracked price — prices in "
-    "CAD, with direct links to Canadian retailers."
+    "Boxing Week and extended Boxing Week sales in Canada. MapleAisle "
+    "Canada tracks household products daily at Canadian retailers and "
+    "lists a product here the moment its store advertises it as a Boxing "
+    "Week sale — prices in CAD, with direct links to Canadian retailers."
 )
 
 
-def qualifies_as_deal(product: dict) -> bool:
-    """True only for a genuine tracked drop or a genuine tracked low."""
+def load_overrides(root: Path) -> dict[str, dict]:
+    """Load data/boxing-week-overrides.json as {productId: entry}."""
     try:
-        current = float(product["price"])
-    except (KeyError, TypeError, ValueError):
+        raw = json.loads((root / OVERRIDES_FILE).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    entries = raw.get("overrides") if isinstance(raw, dict) else raw
+    out: dict[str, dict] = {}
+    if isinstance(entries, list):
+        for entry in entries:
+            if isinstance(entry, dict) and entry.get("productId"):
+                out[str(entry["productId"])] = entry
+    return out
+
+
+def _override_active(entry: dict, today_iso: str) -> bool:
+    starts = str(entry.get("starts") or "")[:10]
+    ends = str(entry.get("ends") or "")[:10]
+    if starts and today_iso < starts:
         return False
-    history_prices = []
-    for point in product.get("priceHistory") or []:
-        try:
-            history_prices.append(float(point["price"]))
-        except (KeyError, TypeError, ValueError):
-            continue
-    previous = product.get("previousPrice")
-    dropped = (
-        bool(product.get("priceDrop"))
-        and previous is not None
-        and current < float(previous)
-    )
-    fell_to_low = (
-        bool(product.get("atLowest30d"))
-        and bool(history_prices)
-        and current < max(history_prices)
-    )
-    return dropped or fell_to_low
+    if ends and today_iso > ends:
+        return False
+    return True
 
 
-def deal_facts(product: dict) -> dict:
-    """Real tracked numbers for a qualifying product. Nothing invented."""
+def qualifies_as_boxing_week(
+    product: dict, overrides: dict[str, dict] | None = None, today_iso: str = ""
+) -> bool:
+    """True when the store advertises this product as a Boxing Week sale.
+
+    Either the scan flag on the record (boxingWeek is true and was not
+    left behind by an override that has since expired) or an active
+    curated override for the product.
+    """
+    overrides = overrides or {}
+    today_iso = today_iso or date.today().isoformat()
+    entry = overrides.get(str(product.get("id") or ""))
+    if entry is not None:
+        if _override_active(entry, today_iso):
+            return True
+        if product.get("boxingWeekSource") == "override":
+            # Its only basis was this override, and the override expired.
+            return False
+    return product.get("boxingWeek") is True
+
+
+def sale_facts(product: dict) -> dict:
+    """Display facts for a Boxing Week product. Nothing invented.
+
+    - store: the retailer whose price is tracked (priceSource), falling
+      back to the first listed store when priceSource holds a URL (the
+      price checker stores the checked page URL there on verified runs).
+    - url: the direct product link (priceUrl), else the first store URL.
+    - previous: the previously tracked price, only when one was recorded
+      above the current price (shown struck through); otherwise None.
+    """
     current = float(product["price"])
-    history = product.get("priceHistory") or []
-    tracked = [float(p["price"]) for p in history if p.get("price") is not None]
-    reference = max(tracked) if tracked else float(product.get("previousPrice") or current)
-    savings = reference - current
-    pct = round(100 * savings / reference) if reference > 0 else 0
-    return {
-        "current": current,
-        "reference": reference,
-        "savings": savings,
-        "pct": pct,
-        "low_date": product.get("lowestPrice30dDate", ""),
-    }
+    stores = product.get("stores") or []
+    source = str(product.get("priceSource") or "").strip()
+    if source and not source.startswith("http"):
+        store = source
+    elif stores:
+        store = str(stores[0].get("name", ""))
+    else:
+        store = ""
+    url = str(product.get("priceUrl") or "").strip()
+    if not url and stores:
+        url = str(stores[0].get("url", ""))
+    previous = product.get("previousPrice")
+    try:
+        previous = float(previous) if previous is not None else None
+    except (TypeError, ValueError):
+        previous = None
+    if previous is not None and previous <= current:
+        previous = None
+    return {"current": current, "previous": previous, "store": store, "url": url}
 
 
 def _money(value: float) -> str:
@@ -107,8 +157,7 @@ def _product_jsonld(position: int, product: dict) -> dict:
     image = str(product.get("image", ""))
     if image and not image.startswith("http"):
         image = SITE_BASE + image.lstrip("/")
-    stores = product.get("stores") or []
-    offers_url = str(stores[0].get("url", "")) if stores else ""
+    offers_url = sale_facts(product)["url"]
     item = {
         "@type": "Product",
         "name": product["name"],
@@ -128,57 +177,28 @@ def _product_jsonld(position: int, product: dict) -> dict:
     return {"@type": "ListItem", "position": position, "item": item}
 
 
-def _deal_card(product: dict) -> str:
-    facts = deal_facts(product)
+def _sale_card(product: dict) -> str:
+    facts = sale_facts(product)
     name = html.escape(str(product["name"]))
-    brand = html.escape(str(product.get("brand", "")))
-    category = html.escape(str(product.get("category", "")))
     image = html.escape(str(product.get("image", "")), quote=True)
-    pct_badge = ""
-    if facts["pct"] >= 1:
-        pct_badge = (
-            f'<span class="inline-flex items-center px-2.5 py-1 rounded-full '
-            f'bg-emeraldsoft text-emeraldca text-xs font-bold">'
-            f'{facts["pct"]}% below its highest tracked price</span>'
-        )
-    store_links = []
-    for store in product.get("stores") or []:
-        sname = html.escape(str(store.get("name", "")))
-        surl = html.escape(str(store.get("url", "")), quote=True)
-        store_links.append(
-            f'<a href="{surl}" target="_blank" rel="noopener noreferrer" '
-            f'class="inline-flex items-center px-3 py-2 rounded-lg border '
-            f'border-borderline bg-white text-[13px] font-semibold text-ink '
-            f'hover:border-maple hover:text-maple chip-transition">'
-            f"View at {sname}</a>"
-        )
-    low_line = ""
-    if facts["low_date"]:
-        low_line = (
-            f'<p class="text-xs text-muted">Lowest tracked price, recorded '
-            f"{html.escape(str(facts['low_date']))}. Prices are tracked daily; "
-            f"the retailer’s site shows the final price.</p>"
+    store = html.escape(facts["store"])
+    url = html.escape(facts["url"], quote=True)
+    was = ""
+    if facts["previous"] is not None:
+        was = (
+            f'<span class="text-sm text-muted line-through tabular ml-2">'
+            f"{_money(facts['previous'])}</span>"
         )
     return f"""      <article class="bg-white border border-borderline rounded-2xl overflow-hidden card-lift flex flex-col">
         <div class="relative h-44 bg-white flex items-center justify-center border-b border-borderline/70 overflow-hidden">
           <img src="{image}" alt="{name}" class="max-h-full max-w-full object-contain" loading="lazy" />
         </div>
-        <div class="p-4 flex flex-col gap-2 flex-1">
-          <div class="flex items-center gap-2 flex-wrap">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-maple">{brand}</span>
-            <span class="text-[11px] font-medium text-muted">{category}</span>
-          </div>
-          <h3 class="font-bold text-[15px] leading-snug text-ink">{name}</h3>
-          <div class="flex items-end gap-2 flex-wrap mt-1">
-            <span class="text-2xl font-extrabold text-ink tabular">{_money(facts['current'])}</span>
-            <span class="text-sm text-muted line-through tabular">{_money(facts['reference'])}</span>
-            {pct_badge}
-          </div>
-          <p class="text-[13px] text-muted">Down {_money(facts['savings'])} from the highest price we have tracked for this product.</p>
-          {low_line}
-          <div class="flex flex-wrap gap-2 mt-auto pt-2">
-            {''.join(store_links)}
-          </div>
+        <div class="p-4 flex flex-col flex-1">
+          <span class="self-start text-[11px] font-extrabold tracking-wide uppercase bg-maple text-white rounded-full px-2.5 py-1 mb-2">Boxing Week Sale</span>
+          <h3 class="font-bold text-[15px] leading-snug text-ink mb-1">{name}</h3>
+          <p class="text-xs text-muted mb-3">{store}</p>
+          <p class="mt-auto"><span class="text-2xl font-extrabold text-ink tabular">{_money(facts['current'])}</span>{was}</p>
+          <a href="{url}" target="_blank" rel="noopener sponsored" class="mt-3 inline-flex justify-center px-4 py-2.5 rounded-full bg-maple text-white text-sm font-bold">See it at {store}</a>
         </div>
       </article>"""
 
@@ -188,30 +208,33 @@ def _rail(deals: list[dict], tracked_count: int, retailer_count: int) -> str:
         top = deals[:3]
         cards = []
         for product in top:
-            facts = deal_facts(product)
+            facts = sale_facts(product)
             name = html.escape(str(product["name"]))
             image = html.escape(str(product.get("image", "")), quote=True)
+            was = ""
+            if facts["previous"] is not None:
+                was = f' <span class="line-through">{_money(facts["previous"])}</span>'
             cards.append(
                 f'<a href="boxing-week.html" class="flex items-center gap-3 bg-white '
                 f'rounded-xl px-3 py-2.5 shadow-sm hover:shadow chip-transition min-w-[240px]">'
                 f'<img src="{image}" alt="{name}" class="w-11 h-11 object-contain shrink-0" loading="lazy" />'
                 f'<span class="min-w-0"><span class="block text-[13px] font-semibold text-ink truncate">{name}</span>'
-                f'<span class="block text-[13px] text-muted tabular">{_money(facts["current"])} '
-                f'<span class="line-through">{_money(facts["reference"])}</span></span></span></a>'
+                f'<span class="block text-[13px] text-muted tabular">{_money(facts["current"])}'
+                f'{was}</span></span></a>'
             )
-        headline = f"{len(deals)} tracked Boxing Week price drop{'s' if len(deals) != 1 else ''} right now"
-        sub = "Real drops from our daily price tracking — no retailer “was” prices, ever."
+        headline = f"{len(deals)} Boxing Week sale product{'s' if len(deals) != 1 else ''} right now"
+        sub = "Products Canadian stores are advertising as Boxing Week sales right now — pulled in the moment a store puts its Boxing Week label on them."
         cards_html = (
             '<div class="flex gap-3 overflow-x-auto no-scrollbar pb-1 mt-3">'
             + "".join(cards)
             + "</div>"
         )
     else:
-        headline = "Boxing Week price tracking is live"
+        headline = "Boxing Week sale tracking is live"
         sub = (
             f"We are tracking {tracked_count} products across {retailer_count} "
-            "Canadian retailers. The moment a tracked price genuinely drops, "
-            "it appears on the Boxing Week page."
+            "Canadian retailers. The moment a store advertises one of them "
+            "as a Boxing Week sale, it appears on the Boxing Week page."
         )
         cards_html = ""
     return f"""{RAIL_START}
@@ -294,7 +317,7 @@ def _page(deals: list[dict], payload: dict, retailer_names: list[str]) -> str:
         graph.append(
             {
                 "@type": "ItemList",
-                "name": "Boxing Week Deals in Canada — Tracked Price Drops",
+                "name": "Boxing Week Deals in Canada — Boxing Week Sales",
                 "itemListElement": [
                     _product_jsonld(i + 1, p) for i, p in enumerate(deals)
                 ],
@@ -305,20 +328,20 @@ def _page(deals: list[dict], payload: dict, retailer_names: list[str]) -> str:
     if deals:
         grid = (
             '<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">\n'
-            + "\n".join(_deal_card(p) for p in deals)
+            + "\n".join(_sale_card(p) for p in deals)
             + "\n      </div>"
         )
         status_block = (
             f'<p class="text-sm text-muted mb-5">Showing {len(deals)} product'
-            f"{'s' if len(deals) != 1 else ''} whose tracked price has genuinely "
-            f"dropped or reached its lowest tracked price, out of {tracked_count} "
-            "products tracked daily.</p>"
+            f"{'s' if len(deals) != 1 else ''} that stores are advertising as "
+            f"Boxing Week sales right now, out of {tracked_count} products "
+            "tracked daily.</p>"
         )
     else:
         grid = ""
         status_block = f"""<div class="bg-white border border-borderline rounded-2xl p-8 text-center">
-        <h2 class="font-bold text-lg text-ink mb-2">No tracked price drops yet — and we won’t fake any</h2>
-        <p class="text-sm text-muted max-w-2xl mx-auto">Our price tracking began on Dec 28, 2026. So far, every one of the {tracked_count} products we track is holding at the first price we recorded, so nothing has earned a place on this page yet. This page rebuilds itself automatically: the moment a tracked price genuinely falls at any retailer we follow, that product appears here with its real tracked history.</p>
+        <h2 class="font-bold text-lg text-ink mb-2">No Boxing Week sales flagged yet</h2>
+        <p class="text-sm text-muted max-w-2xl mx-auto">Our tracker checks the stores every day. The moment a store advertises one of the {tracked_count} products we track as a Boxing Week sale, it appears here automatically — nothing is listed here before that happens, and we won’t fake any.</p>
         <a href="index.html" class="inline-flex items-center mt-5 px-5 py-2.5 rounded-full bg-maple text-white text-sm font-bold">Browse all {tracked_count} trending products</a>
       </div>"""
 
@@ -403,13 +426,13 @@ def _page(deals: list[dict], payload: dict, retailer_names: list[str]) -> str:
     <div class="relative overflow-hidden rounded-2xl mb-6 shadow-lg" style="background: linear-gradient(100deg, #A90419 0%, #D80621 45%, #EE243F 100%); box-shadow: 0 12px 28px -10px rgba(216,6,33,.45);">
       <div class="relative px-5 sm:px-7 py-6">
         <h1 class="text-white text-2xl sm:text-4xl font-extrabold tracking-wide" style="text-shadow: 0 1px 2px rgba(0,0,0,.25);">Boxing Week Deals in Canada</h1>
-        <p class="text-white/95 text-sm sm:text-base mt-2 max-w-3xl">Boxing Day and extended Boxing Week sales, checked against real tracked prices. MapleAisle Canada tracks household products every day at Canadian retailers — {retailers} — and a product only appears here when our own tracking shows its price has genuinely dropped or reached its lowest tracked price. Prices in CAD. Tracking data as of {updated_label}.</p>
+        <p class="text-white/95 text-sm sm:text-base mt-2 max-w-3xl">Boxing Day and extended Boxing Week sales, checked against real tracked prices. MapleAisle Canada tracks household products every day at Canadian retailers — {retailers} — and a product appears here the moment a store advertises it as a Boxing Week sale — the store's own Boxing Week label is what earns it a place on this page. Prices in CAD. Tracking data as of {updated_label}.</p>
       </div>
     </div>
 
     <section class="bg-white border border-borderline rounded-2xl p-5 sm:p-6 mb-6">
       <h2 class="font-bold text-base text-ink mb-2">How a deal earns its place here</h2>
-      <p class="text-sm text-muted leading-relaxed">Most Boxing Week pages copy whatever “was” price a retailer advertises. We don’t. MapleAisle records the price of every product it tracks, every day, and this page is built only from that record: a product qualifies when its current tracked price is below a price we previously recorded for it. The higher price shown beside each deal is the highest price we have actually tracked — never a number supplied by a retailer, and never invented. MapleAisle Canada does not sell these products; the buttons on each card take you to the retailer, where the final price and availability are confirmed.</p>
+      <p class="text-sm text-muted leading-relaxed">When a store puts a product in its Boxing Week sale, that product belongs here. MapleAisle Canada tracks household products every day at Canadian retailers, and the moment one of those stores advertises a tracked product as a Boxing Week sale — on its site or in its flyers — we pull it onto this page with the price we track for it. MapleAisle Canada does not sell these products; the buttons on each card take you to the retailer, where the final price and availability are confirmed.</p>
     </section>
 
     {status_block}
@@ -417,7 +440,7 @@ def _page(deals: list[dict], payload: dict, retailer_names: list[str]) -> str:
 
     <section class="mt-8 bg-white border border-borderline rounded-2xl p-5 sm:p-6">
       <h2 class="font-bold text-base text-ink mb-2">Extended Boxing Week sales, tracked daily</h2>
-      <p class="text-sm text-muted leading-relaxed">In Canada, Boxing Day deals now stretch well past December 26 into extended Boxing Week sales that run into the new year. Retailers change prices constantly through the whole period, which is exactly why a deal is only worth listing once the price movement is real. Our tracker keeps watching through the extended Boxing Week period and beyond — when a price drops, this page is where it shows up, with the tracked history to prove it. Looking for everything that is trending right now, deal or not? Browse the full daily list on the <a href="index.html" class="font-semibold text-emeraldca hover:underline">MapleAisle Canada homepage</a>.</p>
+      <p class="text-sm text-muted leading-relaxed">In Canada, Boxing Day deals now stretch well past December 26 into extended Boxing Week sales that run into the new year. Stores keep adding products to their Boxing Week sales through the whole period — and the moment a store advertises one of the products we track as a Boxing Week sale, this page is where it shows up, at the price we track for it. Looking for everything that is trending right now, deal or not? Browse the full daily list on the <a href="index.html" class="font-semibold text-emeraldca hover:underline">MapleAisle Canada homepage</a>.</p>
     </section>
   </main>
 
@@ -446,9 +469,12 @@ def build_boxing_week(root: Path | None = None) -> dict:
         root = Path(__file__).resolve().parent.parent
     payload = json.loads((root / "data" / "products.json").read_text(encoding="utf-8"))
     products = payload["products"]
-    deals = [p for p in products if qualifies_as_deal(p)]
-    # Biggest verified saving first.
-    deals.sort(key=lambda p: deal_facts(p)["savings"], reverse=True)
+    overrides = load_overrides(root)
+    today_iso = date.today().isoformat()
+    # Catalogue order is the tracker's trend ranking; keep it.
+    deals = [
+        p for p in products if qualifies_as_boxing_week(p, overrides, today_iso)
+    ]
     retailer_names = sorted(
         {str(s.get("name", "")).strip() for p in products for s in (p.get("stores") or []) if s.get("name")}
     )
@@ -502,7 +528,7 @@ def main() -> None:
     args = parser.parse_args()
     summary = build_boxing_week(args.root)
     print(
-        f"Boxing Week page built: {summary['deals']} qualifying deal(s); "
+        f"Boxing Week page built: {summary['deals']} Boxing Week sale product(s); "
         f"changed: {', '.join(summary['changed']) or 'nothing (already in sync)'}"
     )
 

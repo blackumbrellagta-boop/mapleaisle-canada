@@ -21,6 +21,17 @@ A candidate price is accepted only if it is a sane CAD amount and within
 fee, an accessory, or a different variant). If nothing plausible is found,
 the caller keeps the last verified price — a price is never fabricated.
 
+Boxing Week label detection (added Dec 30, 2026): while a product page's
+HTML is in hand, it is also tested for the store's own Boxing Week / Boxing
+Day label (``BOXING_WEEK_RE``). The result rides along with the price
+result as ``boxingWeek`` (True/False) plus ``boxingWeekChecked`` (True when
+at least one candidate page was actually read). A page counts as read only
+when the fetch returned HTTP 200 with a non-trivial body — bot-wall block
+pages are tiny and never count, so a blocked fetch can never clear a flag.
+The caller (fetch_trends.py) persists the flag onto the product record and
+clears it only on a checked page with no label; an unchecked product keeps
+its last flag state, exactly like prices.
+
 Known limits (verified Dec 28, 2026): Walmart.ca, Costco.ca, Best Buy CA,
 Canadian Tire and Home Depot CA answer plain HTTP clients with 403s,
 timeouts or bot walls, and Amazon.ca returns a stripped interstitial.
@@ -62,6 +73,13 @@ BROWSER_HEADERS = {
     "Accept-Language": "en-CA,en;q=0.9",
 }
 REQUEST_TIMEOUT = 20
+
+# The store's own Boxing Week / Boxing Day label, searched in the raw HTML
+# of a product page we already downloaded for the price check.
+BOXING_WEEK_RE = re.compile(r"boxing\s*(week|day)", re.I)
+# A fetched page shorter than this is a block/interstitial page, not a real
+# product page — it is never treated as a label check (see module docstring).
+MIN_LABEL_CHECK_BYTES = 2000
 
 # URL fragments that mark a single-product page (safe to parse a price from)
 PRODUCT_URL_MARKERS = ("/p/", "/ip/", "/products/", "/product/", "-p-", "/pdp/")
@@ -138,13 +156,24 @@ def parse_price_from_html(html_text: str, reference_price: float) -> float | Non
     return None
 
 
+def has_boxing_week_label(html_text: str) -> bool:
+    """True when the page HTML carries the store's own Boxing Week label."""
+    return bool(BOXING_WEEK_RE.search(html_text))
+
+
 def check_product_price(
     product: dict[str, Any], session: requests.Session | None = None
 ) -> dict[str, Any]:
     """Check one product's store-posted price.
 
     Returns a dict: {status: "verified"|"failed"|"no_product_url",
-    price: float|None, source: url|None, detail: str}.
+    price: float|None, source: url|None, detail: str,
+    boxingWeek: bool|None, boxingWeekChecked: bool}.
+
+    ``boxingWeek`` is True/False when at least one candidate page was
+    actually read (HTTP 200, non-trivial body); it is None — and
+    ``boxingWeekChecked`` False — when no page could be read, so the
+    caller keeps the product's last flag state.
     """
     urls = candidate_urls(product)
     if not urls:
@@ -153,19 +182,34 @@ def check_product_price(
             "price": None,
             "source": None,
             "detail": "No direct product-page URL; stores are search/listing links only.",
+            "boxingWeek": None,
+            "boxingWeekChecked": False,
         }
     reference = float(product.get("price") or 0)
     sess = session or requests.Session()
     errors: list[str] = []
+    boxing_checked = False
+    boxing_seen = False
     for url in urls:
         try:
             resp = sess.get(url, headers=BROWSER_HEADERS, timeout=REQUEST_TIMEOUT)
             if resp.status_code != 200:
                 errors.append(f"{url} -> HTTP {resp.status_code}")
                 continue
+            if len(resp.text) >= MIN_LABEL_CHECK_BYTES:
+                boxing_checked = True
+                if has_boxing_week_label(resp.text):
+                    boxing_seen = True
             price = parse_price_from_html(resp.text, reference)
             if price is not None:
-                return {"status": "verified", "price": price, "source": url, "detail": "ok"}
+                return {
+                    "status": "verified",
+                    "price": price,
+                    "source": url,
+                    "detail": "ok",
+                    "boxingWeek": boxing_seen if boxing_checked else None,
+                    "boxingWeekChecked": boxing_checked,
+                }
             errors.append(f"{url} -> 200 but no plausible price parsed")
         except Exception as exc:  # network, timeout, TLS — recorded, never fatal
             errors.append(f"{url} -> {type(exc).__name__}: {exc}")
@@ -174,6 +218,8 @@ def check_product_price(
         "price": None,
         "source": urls[0],
         "detail": "; ".join(errors)[:400],
+        "boxingWeek": boxing_seen if boxing_checked else None,
+        "boxingWeekChecked": boxing_checked,
     }
 
 
