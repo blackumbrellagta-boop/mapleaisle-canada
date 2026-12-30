@@ -2,18 +2,17 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-30T12:30:02Z",
+  "last_updated_iso": "2026-12-30T12:39:33Z",
   "last_updated_label": "Dec 30, 2026",
-  "source_mode": "vultr_scanner_price_run",
+  "source_mode": "price_only",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 26,
+    "verified": 77,
     "changed": 0,
-    "failed": 78,
+    "failed": 27,
     "no_product_url": 8,
-    "run_iso": "2026-12-30T12:30:02Z",
-    "mode": "price_only",
-    "runner": "vultr-scanner"
+    "run_iso": "2026-12-30T12:39:33Z",
+    "mode": "price_only"
   },
   "products": [
     {
@@ -1041,7 +1040,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 67,
       "interestDelta": 5,
       "whyTrending": "On sale at IKEA until Jan 6 - $7.99 for the TOFTBO bath mat in bright blue (regular $9.99).",
@@ -1243,7 +1242,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 64,
       "interestDelta": 5,
       "whyTrending": "DRAGON's 20-piece stainless set - service for four at $14.99.",
@@ -1338,7 +1337,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 62,
       "interestDelta": 5,
       "whyTrending": "IKEA's best-selling ergonomic pillow for side and back sleepers.",
@@ -1432,7 +1431,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 61,
       "interestDelta": 5,
       "whyTrending": "Eight solid-wood BUMERANG hangers for $7.99 - IKEA's best-selling hanger.",
@@ -1473,7 +1472,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 60,
       "interestDelta": 5,
       "whyTrending": "Six 14 oz everyday glasses for $7.99 - IKEA's GODIS set.",
@@ -1617,7 +1616,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 59,
       "interestDelta": 5,
       "whyTrending": "FÄRGKLAR's 18-piece matte stoneware set - service for six.",
@@ -1658,7 +1657,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 58,
       "interestDelta": 5,
       "whyTrending": "IKEA's sateen-woven NATTJASMIN set - the everyday bedding staple the catalogue was missing.",
@@ -1908,7 +1907,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 56,
       "interestDelta": 5,
       "whyTrending": "The matching NATTJASMIN duvet cover set in white, Full/Queen.",
@@ -2109,7 +2108,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 54,
       "interestDelta": 5,
       "whyTrending": "A matched hand and bath towel set from IKEA's VÅGSJÖN line.",
@@ -2204,7 +2203,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 53,
       "interestDelta": 5,
       "whyTrending": "A full-size 72x72 white shower curtain - the bathroom basic every home needs.",
@@ -3126,7 +3125,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/hallbar-bin-with-lid-light-gray-20420203/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3171,7 +3170,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/korken-jar-with-lid-clear-glass-20227984/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3222,7 +3221,7 @@
       "priceDelta": 0.0,
       "priceChecked": "2026-12-30",
       "priceSource": "https://www.ikea.com/ca/en/p/nissafors-utility-cart-black-20399777/",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -3260,7 +3259,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/vardagen-jar-with-lid-clear-glass-70584211/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3385,7 +3384,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/skubb-box-set-of-6-white-00428549/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3430,7 +3429,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/annons-5-piece-cookware-set-glass-stainless-steel-30577854/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3517,7 +3516,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/nojig-organizer-plastic-beige-20468105/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3562,7 +3561,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/ikea-365-frying-pan-stainless-steel-non-stick-coating-20580705/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3607,7 +3606,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/tisken-hook-with-suction-cup-white-70381275/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3652,7 +3651,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/koppla-5-outlet-power-strip-2-usb-ports-white-10280825/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3697,7 +3696,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/jaell-laundry-bag-with-stand-white-30553607/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3784,7 +3783,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/bekvaem-step-stool-beech-50484670/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3829,7 +3828,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/upphetta-french-press-coffee-maker-glass-stainless-steel-00297850/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3874,7 +3873,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/vesken-cart-white-00471222/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3919,7 +3918,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/riklig-teapot-glass-90150071/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3970,7 +3969,7 @@
       "priceDelta": 0.0,
       "priceChecked": "2026-12-30",
       "priceSource": "https://www.ikea.com/ca/en/p/raskog-utility-cart-white-00586789/",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4008,7 +4007,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/fniss-trash-can-white-40295439/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4053,7 +4052,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/ikea-365-food-container-with-lid-rectangular-glass-20625252/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4140,7 +4139,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/grillplats-plug-smart-70624740/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4185,7 +4184,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/aptitlig-chopping-board-bamboo-60233426/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4282,7 +4281,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/foernuftig-air-purifier-white-50461961/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4370,7 +4369,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/uppatvind-air-purifier-beige-10641318/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4415,7 +4414,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/aendlig-3-piece-knife-set-light-gray-white-80578342/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4502,7 +4501,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal-white-30583925/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4547,7 +4546,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/genomsnitt-scale-40480494/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4592,7 +4591,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/kajplats-led-bulb-e26-1100-lumen-smart-color-and-white-spectrum-globe-opal-white-10611463/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4637,7 +4636,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/mixtur-oven-serving-dish-clear-glass-60058762/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4682,7 +4681,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/hornmal-throw-off-white-20529095/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4728,7 +4727,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/flundra-dish-drainer-white-40176950/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4773,7 +4772,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/vitmossa-throw-gray-90304889/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4819,7 +4818,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/rinnig-dish-brush-gray-30407814/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4864,7 +4863,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pepprig-dust-pan-and-brush-gray-10527087/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4909,7 +4908,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pepprig-microfibre-cloth-20575638/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4954,7 +4953,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/bolmen-toilet-brush-holder-black-90574433/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4999,7 +4998,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/baestis-lint-roller-gray-90425626/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5044,7 +5043,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/frost-drying-rack-indoor-outdoor-white-40244831/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5089,7 +5088,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/mulig-drying-rack-indoor-outdoor-white-50228755/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5134,7 +5133,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pressa-hanging-dryer-with-16-clothes-clips-green-90579157/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5179,7 +5178,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/slibb-flexible-laundry-basket-green-20567723/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5224,7 +5223,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/dimpa-storage-bag-transparent-10056770/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5269,7 +5268,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/kuggis-box-white-10568520/",
       "priceChecked": "2026-12-30",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
