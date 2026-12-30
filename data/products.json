@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-30T16:00:03Z",
+  "last_updated_iso": "2026-12-30T16:30:02Z",
   "last_updated_label": "Dec 30, 2026",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
     "verified": 26,
-    "changed": 0,
+    "changed": 1,
     "failed": 78,
     "no_product_url": 8,
-    "run_iso": "2026-12-30T16:00:03Z",
+    "run_iso": "2026-12-30T16:30:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -4221,7 +4221,7 @@
       "name": "Govee Uplighter Smart Floor Lamp (Matter)",
       "brand": "Govee",
       "category": "Smart Home",
-      "price": 169.99,
+      "price": 179.99,
       "priceNote": "Down from $199.99",
       "trendScore": 35,
       "interestDelta": 5,
@@ -4241,7 +4241,7 @@
         }
       ],
       "priceCheckAttempted": "2026-12-30",
-      "priceDelta": 0.0,
+      "priceDelta": 10.0,
       "priceChecked": "2026-12-30",
       "priceSource": "https://ca.govee.com/products/govee-uplighter-floor-lamp",
       "priceCheckStatus": "verified",
@@ -4256,14 +4256,14 @@
         },
         {
           "date": "2026-12-30",
-          "price": 169.99
+          "price": 179.99
         }
       ],
       "lowestPrice30d": 169.99,
       "lowestPrice30dDate": "2026-12-28",
       "previousPrice": 169.99,
       "priceDrop": false,
-      "atLowest30d": true,
+      "atLowest30d": false,
       "priceHistoryDays": 3,
       "description": "A smart floor lamp from Govee that washes walls and ceilings with uplight while offering app and voice control. It supports Matter for smart-home setups, with adjustable brightness and colour scenes for living rooms and bedrooms."
     },
