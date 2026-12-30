@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-30T08:30:02Z",
+  "last_updated_iso": "2026-12-30T09:00:02Z",
   "last_updated_label": "Dec 30, 2026",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 19,
+    "verified": 24,
     "changed": 0,
-    "failed": 85,
+    "failed": 80,
     "no_product_url": 8,
-    "run_iso": "2026-12-30T08:30:02Z",
+    "run_iso": "2026-12-30T09:00:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -778,7 +778,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 70,
       "interestDelta": 5,
       "whyTrending": "72 FINISH Quantum Ultramax tabs - the dishwasher staple, tracked at Home Hardware.",
@@ -1082,7 +1082,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 66,
       "interestDelta": 5,
       "whyTrending": "52 extra-small GLAD easy-tie bags with Febreze freshness - $8.49 at Home Hardware.",
@@ -1195,7 +1195,7 @@
       "priceSource": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101",
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1290,7 +1290,7 @@
       "priceSource": "https://www.homehardware.ca/en/64-x-210-insulation-window-kit/p/2396188",
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1385,7 +1385,7 @@
       "priceSource": "https://www.homehardware.ca/en/p/1170471",
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1569,7 +1569,7 @@
       "priceSource": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615",
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1705,7 +1705,7 @@
       "priceSource": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452",
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1861,7 +1861,7 @@
       "priceSource": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501",
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -2062,7 +2062,7 @@
       "priceSource": "https://www.homehardware.ca/en/fatmax-heavy-duty-tape-measure-25/p/1048878",
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
