@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-30T08:00:02Z",
+  "last_updated_iso": "2026-12-30T08:30:02Z",
   "last_updated_label": "Dec 30, 2026",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 13,
+    "verified": 19,
     "changed": 0,
-    "failed": 91,
+    "failed": 85,
     "no_product_url": 8,
-    "run_iso": "2026-12-30T08:00:02Z",
+    "run_iso": "2026-12-30T08:30:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -837,7 +837,7 @@
       "priceSource": "https://www.homehardware.ca/en/high-performance-ice-melter-20-kg/p/5548555",
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -934,7 +934,7 @@
       "priceHistoryDays": 2,
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 68,
       "interestDelta": 5,
       "whyTrending": "Vileda's One Sweep broom with a step-on dustpan that clips to the handle.",
@@ -993,7 +993,7 @@
       "priceSource": "https://www.homehardware.ca/en/18-poly-blade-snow-shovel-with-fiberglass-d-grip-handle/p/5550106",
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1141,7 +1141,7 @@
       "priceSource": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1195,7 +1195,7 @@
       "priceSource": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101",
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1705,7 +1705,7 @@
       "priceSource": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452",
       "priceChecked": "2026-12-30",
       "priceCheckAttempted": "2026-12-30",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
