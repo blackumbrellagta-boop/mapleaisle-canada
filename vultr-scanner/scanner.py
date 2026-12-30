@@ -13,6 +13,14 @@ What it does:
 - A pulled price REPLACES the snapshot price automatically (priceDelta
   records the change). A failed pull keeps the last verified price and
   records the attempt. Prices are never invented.
+- Boxing Week label detection (added Dec 30, 2026): the product-page HTML
+  already downloaded for the price check is also tested for the store's
+  own Boxing Week / Boxing Day label, and the flag is persisted onto the
+  product (boxingWeek / boxingWeekChecked) with the same rules as
+  scripts/price_check.py — cleared only on a page actually read with no
+  label; a blocked or failed fetch keeps the last flag state. Active
+  entries in data/boxing-week-overrides.json (beside the data file) win
+  over the scan result, exactly as in scripts/fetch_trends.py.
 - Re-sorts products by the existing trendScore/interestDelta (trend scoring
   itself stays with the daily full refresh in GitHub Actions).
 - Writes the file back in place. run_scanner.sh then commits and pushes it
@@ -45,6 +53,12 @@ BROWSER_HEADERS = {
     "Accept-Language": "en-CA,en;q=0.9",
 }
 REQUEST_TIMEOUT = 20
+
+# The store's own Boxing Week / Boxing Day label (see module docstring).
+BOXING_WEEK_RE = re.compile(r"boxing\s*(week|day)", re.I)
+# A fetched page shorter than this is a block/interstitial page, not a real
+# product page — it never counts as a label check.
+MIN_LABEL_CHECK_BYTES = 2000
 
 PRODUCT_URL_MARKERS = ("/p/", "/ip/", "/products/", "/product/", "-p-", "/pdp/")
 LISTING_URL_MARKERS = (
@@ -122,24 +136,121 @@ def fetch(url: str) -> str:
         return resp.read().decode("utf-8", errors="ignore")
 
 
+def has_boxing_week_label(html_text: str) -> bool:
+    """True when the page HTML carries the store's own Boxing Week label."""
+    return bool(BOXING_WEEK_RE.search(html_text))
+
+
 def check_product_price(product: dict[str, Any]) -> dict[str, Any]:
+    """Price result plus the Boxing Week label result (see price_check.py).
+
+    boxingWeek is True/False when at least one candidate page was actually
+    read; None (with boxingWeekChecked False) when no page could be read,
+    so the caller keeps the product's last flag state.
+    """
     urls = candidate_urls(product)
     if not urls:
         return {"status": "no_product_url", "price": None, "source": None,
-                "detail": "No direct product-page URL."}
+                "detail": "No direct product-page URL.",
+                "boxingWeek": None, "boxingWeekChecked": False}
     reference = float(product.get("price") or 0)
     errors: list[str] = []
+    boxing_checked = False
+    boxing_seen = False
     for url in urls:
         try:
             html_text = fetch(url)
+            if len(html_text) >= MIN_LABEL_CHECK_BYTES:
+                boxing_checked = True
+                if has_boxing_week_label(html_text):
+                    boxing_seen = True
             price = parse_price_from_html(html_text, reference)
             if price is not None:
-                return {"status": "verified", "price": price, "source": url, "detail": "ok"}
+                return {"status": "verified", "price": price, "source": url,
+                        "detail": "ok",
+                        "boxingWeek": boxing_seen if boxing_checked else None,
+                        "boxingWeekChecked": boxing_checked}
             errors.append(f"{url} -> 200 but no plausible price parsed")
         except Exception as exc:
             errors.append(f"{url} -> {type(exc).__name__}: {exc}")
     return {"status": "failed", "price": None, "source": urls[0],
-            "detail": "; ".join(errors)[:400]}
+            "detail": "; ".join(errors)[:400],
+            "boxingWeek": boxing_seen if boxing_checked else None,
+            "boxingWeekChecked": boxing_checked}
+
+
+# ---------------------------------------------------------------------------
+# Boxing Week flag persistence + curated overrides — same semantics as
+# scripts/fetch_trends.py in the repo. The scan sets the flag from the
+# store's own page label; data/boxing-week-overrides.json covers the cases
+# no page scan can see (flyer, banner, TV) and an active override wins.
+# An override is active from its optional "starts" date through its "ends"
+# date, inclusive. When an override expires, a product it alone was
+# flagging loses the flag on the next run; a scan-confirmed flag is kept.
+# ---------------------------------------------------------------------------
+
+def load_boxing_week_overrides(overrides_path: Path) -> dict[str, dict[str, Any]]:
+    """Load data/boxing-week-overrides.json as {productId: entry}."""
+    try:
+        raw = json.loads(overrides_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    entries = raw.get("overrides") if isinstance(raw, dict) else raw
+    out: dict[str, dict[str, Any]] = {}
+    if isinstance(entries, list):
+        for entry in entries:
+            if isinstance(entry, dict) and entry.get("productId"):
+                out[str(entry["productId"])] = entry
+    return out
+
+
+def _override_active(entry: dict[str, Any], today_iso: str) -> bool:
+    starts = str(entry.get("starts") or "")[:10]
+    ends = str(entry.get("ends") or "")[:10]
+    if starts and today_iso < starts:
+        return False
+    if ends and today_iso > ends:
+        return False
+    return True
+
+
+def apply_boxing_week_result(
+    item: dict[str, Any], result: dict[str, Any], today_iso: str
+) -> None:
+    """Persist the scan's Boxing Week label result onto a product, in place.
+
+    Only a check that actually read a product page may set or clear the
+    flag; anything else keeps the last state (same rule as prices).
+    """
+    if result.get("boxingWeekChecked"):
+        item["boxingWeek"] = bool(result.get("boxingWeek"))
+        item["boxingWeekChecked"] = today_iso
+        item["boxingWeekSource"] = "scan"
+    else:
+        item.setdefault("boxingWeek", False)
+        item.setdefault("boxingWeekChecked", None)
+
+
+def apply_boxing_week_overrides(
+    products: list[dict[str, Any]],
+    overrides: dict[str, dict[str, Any]],
+    today_iso: str,
+) -> None:
+    """Merge the curated override list into the products, in place.
+
+    An active override wins over the scan result. An expired override no
+    longer flags a product whose only basis was that override.
+    """
+    for item in products:
+        entry = overrides.get(str(item.get("id") or ""))
+        if entry is not None and _override_active(entry, today_iso):
+            item["boxingWeek"] = True
+            item["boxingWeekSource"] = "override"
+            item["boxingWeekOverrideEnds"] = str(entry.get("ends") or "")[:10] or None
+        elif item.get("boxingWeekSource") == "override":
+            item["boxingWeek"] = False
+            item["boxingWeekSource"] = None
+            item["boxingWeekOverrideEnds"] = None
 
 
 # ---------------------------------------------------------------------------
@@ -276,6 +387,10 @@ def main() -> int:
             item.setdefault("priceDelta", 0)
             print(f"WARN price check failed for {item.get('id')} "
                   f"(keeping {old_price:.2f}): {result['detail']}")
+        # Boxing Week label: persist this run's label result (a page that
+        # was actually read may set or clear the flag; anything else keeps
+        # the last state). Overrides are merged after all products run.
+        apply_boxing_week_result(item, result, today_iso)
         # Price history: record today's point only on a verified pull;
         # recompute derived fields either way. Never wipes history.
         update_price_history(
@@ -286,6 +401,14 @@ def main() -> int:
 
     with ThreadPoolExecutor(max_workers=6) as pool:
         updated = list(pool.map(run_one, products))
+
+    # Curated Boxing Week overrides (flyer/banner/TV cases) win over the
+    # scan result — same merge as scripts/fetch_trends.py.
+    apply_boxing_week_overrides(
+        updated,
+        load_boxing_week_overrides(data_path.parent / "boxing-week-overrides.json"),
+        today_iso,
+    )
 
     for item in updated:
         status = item.pop("_status")
