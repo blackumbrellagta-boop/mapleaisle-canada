@@ -178,6 +178,52 @@ def _rail(winter: list[dict], deals: list[dict], retailer_count: int) -> str:
     {RAIL_END}"""
 
 
+FLOAT_BUTTONS_HTML = """<style>
+  .ma-float-stack {
+    position: fixed; right: 20px;
+    bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+    z-index: 40; display: flex; flex-direction: column; align-items: flex-end; gap: 10px;
+    opacity: 0; visibility: hidden; transform: translateY(8px);
+    transition: opacity 200ms ease, transform 200ms ease, visibility 200ms;
+  }
+  .ma-float-stack.ma-show { opacity: 1; visibility: visible; transform: translateY(0); }
+  .ma-float-btn {
+    background: #1B2D4B; color: #FFFFFF; border: none; cursor: pointer;
+    box-shadow: 0 10px 24px -10px rgba(27, 45, 75, 0.55);
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    display: inline-flex; align-items: center; justify-content: center;
+    transition: background-color 150ms ease, transform 150ms ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .ma-float-btn:hover { background: #274268; }
+  .ma-float-btn:active { transform: scale(0.96); }
+  .ma-float-btn:focus-visible { outline: 2px solid #1B2D4B; outline-offset: 2px; }
+  .ma-float-top { width: 48px; height: 48px; border-radius: 999px; }
+</style>
+<div class="ma-float-stack" id="maFloatStack">
+  <button type="button" class="ma-float-btn ma-float-top" id="maTopBtn" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+  </button>
+</div>
+<script>
+  (function () {
+    var stack = document.getElementById('maFloatStack');
+    if (!stack) return;
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var behavior = reduceMotion ? 'auto' : 'smooth';
+    function onScroll() {
+      if (window.scrollY > 400) { stack.classList.add('ma-show'); }
+      else { stack.classList.remove('ma-show'); }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    document.getElementById('maTopBtn').addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: behavior });
+    });
+  })();
+</script>"""
+
+
 def _page(winter: list[dict], deals: list[dict], payload: dict, retailer_names: list[str]) -> str:
     tracked_count = len(payload.get("products") or [])
     updated_label = html.escape(str(payload.get("last_updated_label", "")))
@@ -338,6 +384,7 @@ def _page(winter: list[dict], deals: list[dict], payload: dict, retailer_names: 
     </div>
   </footer>
 
+{FLOAT_BUTTONS_HTML}
 <script type="text/javascript" src="https://s.skimresources.com/js/315575X1804470.skimlinks.js"></script>
 </body>
 </html>
