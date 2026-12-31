@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-31T07:00:02Z",
+  "last_updated_iso": "2026-12-31T07:30:02Z",
   "last_updated_label": "Dec 31, 2026",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 17,
+    "verified": 14,
     "changed": 0,
-    "failed": 87,
+    "failed": 90,
     "no_product_url": 8,
-    "run_iso": "2026-12-31T07:00:02Z",
+    "run_iso": "2026-12-31T07:30:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -896,7 +896,7 @@
       "priceSource": "https://www.homehardware.ca/en/high-performance-ice-melter-20-kg/p/5548555",
       "priceChecked": "2026-12-31",
       "priceCheckAttempted": "2026-12-31",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1177,7 +1177,7 @@
       "priceHistoryDays": 3,
       "priceChecked": "2026-12-31",
       "priceCheckAttempted": "2026-12-31",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 46,
       "interestDelta": 5,
       "whyTrending": "52 extra-small GLAD easy-tie bags with Febreze freshness - $8.49 at Home Hardware.",
@@ -1786,7 +1786,7 @@
       "priceSource": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615",
       "priceChecked": "2026-12-31",
       "priceCheckAttempted": "2026-12-31",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
