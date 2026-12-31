@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-31T06:30:02Z",
+  "last_updated_iso": "2026-12-31T07:00:02Z",
   "last_updated_label": "Dec 31, 2026",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 20,
+    "verified": 17,
     "changed": 0,
-    "failed": 84,
+    "failed": 87,
     "no_product_url": 8,
-    "run_iso": "2026-12-31T06:30:02Z",
+    "run_iso": "2026-12-31T07:00:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -1177,7 +1177,7 @@
       "priceHistoryDays": 3,
       "priceChecked": "2026-12-31",
       "priceCheckAttempted": "2026-12-31",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 46,
       "interestDelta": 5,
       "whyTrending": "52 extra-small GLAD easy-tie bags with Febreze freshness - $8.49 at Home Hardware.",
@@ -1239,7 +1239,7 @@
       "priceSource": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
       "priceChecked": "2026-12-31",
       "priceCheckAttempted": "2026-12-31",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1300,7 +1300,7 @@
       "priceSource": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452",
       "priceChecked": "2026-12-31",
       "priceCheckAttempted": "2026-12-31",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1578,7 +1578,7 @@
       "priceSource": "https://www.homehardware.ca/en/p/1170471",
       "priceChecked": "2026-12-31",
       "priceCheckAttempted": "2026-12-31",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -2116,7 +2116,7 @@
       "priceSource": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501",
       "priceChecked": "2026-12-31",
       "priceCheckAttempted": "2026-12-31",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
