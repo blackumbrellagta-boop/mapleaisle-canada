@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-31T08:00:03Z",
+  "last_updated_iso": "2026-12-31T08:30:02Z",
   "last_updated_label": "Dec 31, 2026",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 25,
+    "verified": 26,
     "changed": 0,
-    "failed": 79,
+    "failed": 78,
     "no_product_url": 8,
-    "run_iso": "2026-12-31T08:00:03Z",
+    "run_iso": "2026-12-31T08:30:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -1578,7 +1578,7 @@
       "priceSource": "https://www.homehardware.ca/en/p/1170471",
       "priceChecked": "2026-12-31",
       "priceCheckAttempted": "2026-12-31",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
