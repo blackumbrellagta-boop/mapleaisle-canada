@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2027-01-01T09:00:02Z",
+  "last_updated_iso": "2027-01-01T09:30:02Z",
   "last_updated_label": "Jan 1, 2027",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 26,
+    "verified": 24,
     "changed": 0,
-    "failed": 78,
+    "failed": 80,
     "no_product_url": 8,
-    "run_iso": "2027-01-01T09:00:02Z",
+    "run_iso": "2027-01-01T09:30:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -1263,7 +1263,7 @@
       "priceSource": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1690,7 +1690,7 @@
       "priceSource": "https://www.homehardware.ca/en/p/1170471",
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "verified",
+      "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
