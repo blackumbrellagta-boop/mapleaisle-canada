@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2027-01-01T16:00:01Z",
+  "last_updated_iso": "2027-01-01T16:30:02Z",
   "last_updated_label": "Jan 1, 2027",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 13,
+    "verified": 16,
     "changed": 0,
-    "failed": 91,
+    "failed": 88,
     "no_product_url": 8,
-    "run_iso": "2027-01-01T16:00:01Z",
+    "run_iso": "2027-01-01T16:30:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -1392,7 +1392,7 @@
       "priceSource": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452",
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -2196,7 +2196,7 @@
       "priceSource": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501",
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -2441,7 +2441,7 @@
       "priceSource": "https://www.homehardware.ca/en/fatmax-heavy-duty-tape-measure-25/p/1048878",
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
