@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2026-12-31T23:30:03Z",
-  "last_updated_label": "Dec 31, 2026",
+  "last_updated_iso": "2027-01-01T00:00:03Z",
+  "last_updated_label": "Jan 1, 2027",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
@@ -11,7 +11,7 @@
     "changed": 0,
     "failed": 78,
     "no_product_url": 8,
-    "run_iso": "2026-12-31T23:30:03Z",
+    "run_iso": "2027-01-01T00:00:03Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -29,7 +29,7 @@
       "name": "GE 33\" 25 Cu. Ft. French Door Refrigerator (GNE25DYRKFS) - Stainless Steel",
       "previousPrice": 1599.99,
       "price": 1599.99,
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
@@ -82,7 +82,7 @@
       "name": "Insignia 30\" 18 Cu. Ft. Energy Star Top Freezer Refrigerator(NS-RTM18SS7)- Fingerprint-resistant Stainless Steel- Only at Best Buy",
       "previousPrice": 599.99,
       "price": 599.99,
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
@@ -144,7 +144,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 1,
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 67,
       "interestDelta": 5,
@@ -187,7 +187,7 @@
       "name": "LG 36\" 31.7 Cu. Ft. Max Capacity Energy Star French Door Refrigerator w/ Internal Water Dispenser & Automatic Ice Maker - Stainless Steel",
       "previousPrice": 1799.99,
       "price": 1799.99,
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
@@ -249,7 +249,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 1,
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 58,
       "interestDelta": 5,
@@ -301,7 +301,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 1,
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 57,
       "interestDelta": 5,
@@ -353,7 +353,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 1,
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 56,
       "interestDelta": 5,
@@ -396,7 +396,7 @@
       "name": "Hisense 32\" 19 Cu. Ft. Fingerprint Resistant Energy Star French Door Refrigerator w/ Wifi and Ajustable Glass Shelves- Stainless Steel",
       "previousPrice": 999.99,
       "price": 999.99,
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
@@ -458,7 +458,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 1,
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 54,
       "interestDelta": 5,
@@ -501,7 +501,7 @@
       "name": "Samsung 36\" 25.5 Cu. Ft. Counter Depth French Door Refrigerator with External Water & Ice Dispenser - Stainless",
       "previousPrice": 1674.99,
       "price": 1674.99,
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
@@ -563,7 +563,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 1,
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 51,
       "interestDelta": 5,
@@ -615,7 +615,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 1,
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 50,
       "interestDelta": 5,
@@ -658,7 +658,7 @@
       "name": "Samsung 36\" 28 Cu. Ft. 4-Door French Door Refrigerator with FlexZone Drawer, Ice & Water Dispenser - Stainless Steel",
       "previousPrice": 1699.99,
       "price": 1699.99,
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
@@ -711,7 +711,7 @@
       "name": "Frigidaire 30\" 18.4 Cu. Ft. French Door Refrigerator (FRFN1801AF) - Stainless Steel",
       "previousPrice": 1299.99,
       "price": 1299.99,
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
@@ -773,7 +773,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 1,
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 48,
       "interestDelta": 5,
@@ -823,6 +823,10 @@
         {
           "date": "2026-12-31",
           "price": 27.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 27.99
         }
       ],
       "lowestPrice30d": 27.99,
@@ -831,9 +835,9 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceHistoryDays": 4,
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "trendScore": 46,
       "interestDelta": 5,
@@ -894,8 +898,8 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/high-performance-ice-melter-20-kg/p/5548555",
       "priceSource": "https://www.homehardware.ca/en/high-performance-ice-melter-20-kg/p/5548555",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -910,6 +914,10 @@
         {
           "date": "2026-12-31",
           "price": 9.97
+        },
+        {
+          "date": "2027-01-01",
+          "price": 9.97
         }
       ],
       "lowestPrice30d": 9.97,
@@ -917,7 +925,7 @@
       "previousPrice": 9.97,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "A 20 kg bag of high-performance ice melter with calcium chloride and CMA, effective down to -30C, with a blue tint so you can see exactly where it has been spread.",
       "season": "winter",
       "boxingWeek": false,
@@ -937,7 +945,7 @@
       "name": "Frigidaire 33\" 22.3 Cu. Ft. Side-By-Side Refrigerator with Ice & Water Dispenser (FRSS2323AS) - Stainless Steel",
       "previousPrice": 1495.99,
       "price": 1495.99,
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceChecked": "2026-12-29",
       "priceDelta": 0.0,
@@ -997,6 +1005,10 @@
         {
           "date": "2026-12-31",
           "price": 19.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 19.99
         }
       ],
       "lowestPrice30d": 19.99,
@@ -1005,9 +1017,9 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceHistoryDays": 4,
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "trendScore": 44,
       "interestDelta": 5,
@@ -1068,8 +1080,8 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/18-poly-blade-snow-shovel-with-fiberglass-d-grip-handle/p/5550106",
       "priceSource": "https://www.homehardware.ca/en/18-poly-blade-snow-shovel-with-fiberglass-d-grip-handle/p/5550106",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -1084,6 +1096,10 @@
         {
           "date": "2026-12-31",
           "price": 37.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 37.99
         }
       ],
       "lowestPrice30d": 37.99,
@@ -1091,7 +1107,7 @@
       "previousPrice": 37.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "An 18-inch poly-blade snow shovel with a lightweight fiberglass shaft, oversized D-grip and an aluminum wear strip - built for driveway after driveway of Canadian snow.",
       "season": "winter",
       "boxingWeek": false,
@@ -1128,7 +1144,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 3,
       "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 43,
       "interestDelta": 5,
@@ -1166,6 +1182,10 @@
         {
           "date": "2026-12-31",
           "price": 8.49
+        },
+        {
+          "date": "2027-01-01",
+          "price": 8.49
         }
       ],
       "lowestPrice30d": 8.49,
@@ -1174,9 +1194,9 @@
       "priceDelta": 0.0,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceHistoryDays": 4,
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "trendScore": 42,
       "interestDelta": 5,
@@ -1237,8 +1257,8 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
       "priceSource": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -1253,6 +1273,10 @@
         {
           "date": "2026-12-31",
           "price": 39.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 39.99
         }
       ],
       "lowestPrice30d": 39.99,
@@ -1260,7 +1284,7 @@
       "previousPrice": 39.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "A compact ceramic heater with 950W/1500W settings, wide-angle oscillation and an adjustable thermostat - steady warmth for rooms up to 200 sq ft, with tip-over and overheat protection.",
       "season": "winter",
       "boxingWeek": false,
@@ -1298,8 +1322,8 @@
       ],
       "priceUrl": "https://kent.ca/en/rechargeable-led-work-light-3000-lumen-1913102",
       "priceSource": "https://kent.ca/en/rechargeable-led-work-light-3000-lumen-1913102",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -1314,6 +1338,10 @@
         {
           "date": "2026-12-31",
           "price": 34.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 34.99
         }
       ],
       "lowestPrice30d": 34.99,
@@ -1321,7 +1349,7 @@
       "previousPrice": 34.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Rechargeable 3,000-lumen LED work light — cordless light for the garage, basement or jobsite, no outlet needed.",
       "boxingWeek": false,
       "boxingWeekChecked": "2026-12-31",
@@ -1358,8 +1386,8 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452",
       "priceSource": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -1374,6 +1402,10 @@
         {
           "date": "2026-12-31",
           "price": 39.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 39.99
         }
       ],
       "lowestPrice30d": 39.99,
@@ -1381,7 +1413,7 @@
       "previousPrice": 39.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "A 20W rechargeable COB work light putting out 1,500 lumens on high, on a flexible stand, with a USB power-bank function - cordless light for the garage, the jobsite or a power outage.",
       "boxingWeek": false,
       "boxingWeekChecked": "2026-12-31",
@@ -1418,8 +1450,8 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101",
       "priceSource": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -1434,6 +1466,10 @@
         {
           "date": "2026-12-31",
           "price": 24.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 24.99
         }
       ],
       "lowestPrice30d": 24.99,
@@ -1441,7 +1477,7 @@
       "previousPrice": 24.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Garant's 21-inch poly-blade snow pusher on a stained ash handle - clears a wide path in one pass without the lifting, easy on the back after a storm.",
       "season": "winter",
       "boxingWeek": false,
@@ -1478,7 +1514,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 3,
       "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 40,
       "interestDelta": 5,
@@ -1527,8 +1563,8 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/64-x-210-insulation-window-kit/p/2396188",
       "priceSource": "https://www.homehardware.ca/en/64-x-210-insulation-window-kit/p/2396188",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -1543,6 +1579,10 @@
         {
           "date": "2026-12-31",
           "price": 13.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 13.99
         }
       ],
       "lowestPrice30d": 13.99,
@@ -1550,7 +1590,7 @@
       "previousPrice": 13.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Climaloc's indoor window insulation kit - clear film and double-sided tape for five standard windows, shrink-sealed with a hair dryer to cut drafts, frost and condensation.",
       "season": "winter",
       "boxingWeek": false,
@@ -1587,7 +1627,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 3,
       "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 38,
       "interestDelta": 5,
@@ -1636,8 +1676,8 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/p/1170471",
       "priceSource": "https://www.homehardware.ca/en/p/1170471",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -1652,6 +1692,10 @@
         {
           "date": "2026-12-31",
           "price": 79.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 79.99
         }
       ],
       "lowestPrice30d": 79.99,
@@ -1659,7 +1703,7 @@
       "previousPrice": 79.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "STANLEY's 40-piece mechanic's socket set in a blow-moulded carry case - 1/4\" and 3/8\" drive sockets with a 72-tooth ratchet, built for garage, auto and around-the-house repairs.",
       "boxingWeek": false,
       "boxingWeekChecked": "2026-12-31",
@@ -1695,7 +1739,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 3,
       "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 37,
       "interestDelta": 5,
@@ -1743,7 +1787,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 3,
       "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 36,
       "interestDelta": 5,
@@ -1793,7 +1837,7 @@
       "priceUrl": "https://kent.ca/en/20v-compact-brushless-drill-driver-kit-1817892",
       "priceSource": "Kent Building Supplies",
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -1844,8 +1888,8 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615",
       "priceSource": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -1860,6 +1904,10 @@
         {
           "date": "2026-12-31",
           "price": 7.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 7.99
         }
       ],
       "lowestPrice30d": 7.99,
@@ -1867,7 +1915,7 @@
       "previousPrice": 7.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "A Canadian-made 25\" x 14\" boot tray in grey recycled plastic - corrals melting snow, salt and mud at the door and keeps entry floors dry all winter.",
       "season": "winter",
       "boxingWeek": false,
@@ -1904,7 +1952,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 3,
       "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 35,
       "interestDelta": 5,
@@ -1952,7 +2000,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 3,
       "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 35,
       "interestDelta": 5,
@@ -2001,8 +2049,8 @@
       ],
       "priceUrl": "https://kent.ca/en/parabolic-space-heater-1853845",
       "priceSource": "https://kent.ca/en/parabolic-space-heater-1853845",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2017,6 +2065,10 @@
         {
           "date": "2026-12-31",
           "price": 69.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 69.99
         }
       ],
       "lowestPrice30d": 69.99,
@@ -2024,7 +2076,7 @@
       "previousPrice": 69.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Parabolic dish space heater that throws instant radiant warmth at a desk, workshop bench or chilly corner room.",
       "season": "winter",
       "boxingWeek": false,
@@ -2063,7 +2115,7 @@
       "priceUrl": "https://kent.ca/en/craftsman-20v-max-impact-driver-brushless-kit-1511671",
       "priceSource": "Kent Building Supplies",
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2114,8 +2166,8 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501",
       "priceSource": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2130,6 +2182,10 @@
         {
           "date": "2026-12-31",
           "price": 52.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 52.99
         }
       ],
       "lowestPrice30d": 52.99,
@@ -2137,7 +2193,7 @@
       "previousPrice": 52.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "STANLEY's 28-inch FATMAX structural-foam tool box with a water-resistant seal, soft-grip handle and a portable half tray - room for power tools and gear, built to be carried daily.",
       "boxingWeek": false,
       "boxingWeekChecked": "2026-12-31",
@@ -2173,7 +2229,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 3,
       "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 35,
       "interestDelta": 5,
@@ -2222,8 +2278,8 @@
       ],
       "priceUrl": "https://kent.ca/en/19-5-x-55-5-polyethylene-snow-shovel-1020625",
       "priceSource": "https://kent.ca/en/19-5-x-55-5-polyethylene-snow-shovel-1020625",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2238,6 +2294,10 @@
         {
           "date": "2026-12-31",
           "price": 55.59
+        },
+        {
+          "date": "2027-01-01",
+          "price": 55.59
         }
       ],
       "lowestPrice30d": 55.59,
@@ -2245,7 +2305,7 @@
       "previousPrice": 55.59,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Garant 19.5-inch polyethylene snow shovel, 55.5 inches long overall — a Canadian winter staple for driveways and walks.",
       "season": "winter",
       "boxingWeek": false,
@@ -2283,8 +2343,8 @@
       ],
       "priceUrl": "https://kent.ca/en/dewalt-1-4-and-3-8-drive-mechanics-tool-set-108-piece-1231746",
       "priceSource": "https://kent.ca/en/dewalt-1-4-and-3-8-drive-mechanics-tool-set-108-piece-1231746",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2299,6 +2359,10 @@
         {
           "date": "2026-12-31",
           "price": 169.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 169.99
         }
       ],
       "lowestPrice30d": 169.99,
@@ -2306,7 +2370,7 @@
       "previousPrice": 169.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "108-piece DEWALT mechanics set with 1/4-inch and 3/8-inch drive ratchets and sockets — the garage staple for car and home repairs.",
       "boxingWeek": false,
       "boxingWeekChecked": "2026-12-31",
@@ -2343,8 +2407,8 @@
       ],
       "priceUrl": "https://www.homehardware.ca/en/fatmax-heavy-duty-tape-measure-25/p/1048878",
       "priceSource": "https://www.homehardware.ca/en/fatmax-heavy-duty-tape-measure-25/p/1048878",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2359,6 +2423,10 @@
         {
           "date": "2026-12-31",
           "price": 31.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 31.99
         }
       ],
       "lowestPrice30d": 31.99,
@@ -2366,7 +2434,7 @@
       "previousPrice": 31.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "STANLEY's FatMax 25 ft tape with an extra-wide 1-1/4\" blade, 11 ft of standout and BladeArmor coating at the hook - the jobsite standard for measuring solo.",
       "boxingWeek": false,
       "boxingWeekChecked": "2026-12-31",
@@ -2402,7 +2470,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 3,
       "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 35,
       "interestDelta": 5,
@@ -2451,8 +2519,8 @@
       ],
       "priceUrl": "https://kent.ca/en/alaskan-premium-ice-melter-bag-9kg-1341016",
       "priceSource": "https://kent.ca/en/alaskan-premium-ice-melter-bag-9kg-1341016",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2467,6 +2535,10 @@
         {
           "date": "2026-12-31",
           "price": 10.92
+        },
+        {
+          "date": "2027-01-01",
+          "price": 10.92
         }
       ],
       "lowestPrice30d": 10.92,
@@ -2474,7 +2546,7 @@
       "previousPrice": 10.92,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Alaskan Premium ice melter, 9 kg bag — melts ice in deep-winter temperatures and is gentler on concrete than rock salt.",
       "season": "winter",
       "boxingWeek": false,
@@ -2511,7 +2583,7 @@
       "atLowest30d": true,
       "priceHistoryDays": 3,
       "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "trendScore": 35,
       "interestDelta": 5,
@@ -2561,7 +2633,7 @@
       "priceUrl": "https://kent.ca/en/dewalt-20v-max-oscillating-tool-brushless-1228288",
       "priceSource": "Kent Building Supplies",
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2612,8 +2684,8 @@
       ],
       "priceUrl": "https://kent.ca/en/stanley-50-gallon-mobile-tool-chest-black-1023194",
       "priceSource": "https://kent.ca/en/stanley-50-gallon-mobile-tool-chest-black-1023194",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2628,6 +2700,10 @@
         {
           "date": "2026-12-31",
           "price": 199.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 199.99
         }
       ],
       "lowestPrice30d": 199.99,
@@ -2635,7 +2711,7 @@
       "previousPrice": 199.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Stanley 50-gallon mobile tool chest with wheels and a pull handle — rolls the whole tool collection to the job.",
       "boxingWeek": false,
       "boxingWeekChecked": "2026-12-31",
@@ -2673,7 +2749,7 @@
       "priceUrl": "https://kent.ca/en/dewalt-7-1-4-corded-circular-saw-1022677",
       "priceSource": "Kent Building Supplies",
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2725,7 +2801,7 @@
       "priceUrl": "https://kent.ca/en/dewalt-100-laser-distance-measurer-1895471",
       "priceSource": "Kent Building Supplies",
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2776,8 +2852,8 @@
       ],
       "priceUrl": "https://kent.ca/en/interior-window-insulation-kit-1-2-x-90-1131239",
       "priceSource": "https://kent.ca/en/interior-window-insulation-kit-1-2-x-90-1131239",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2792,6 +2868,10 @@
         {
           "date": "2026-12-31",
           "price": 9.29
+        },
+        {
+          "date": "2027-01-01",
+          "price": 9.29
         }
       ],
       "lowestPrice30d": 9.29,
@@ -2799,7 +2879,7 @@
       "previousPrice": 9.29,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Self-adhesive interior window insulation foam, 1/2 inch by 90 feet — seals the gaps around windows and doors where winter air leaks in.",
       "season": "winter",
       "boxingWeek": false,
@@ -2837,8 +2917,8 @@
       ],
       "priceUrl": "https://kent.ca/en/stanley-stud-sensor-200-1040993",
       "priceSource": "https://kent.ca/en/stanley-stud-sensor-200-1040993",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2853,6 +2933,10 @@
         {
           "date": "2026-12-31",
           "price": 49.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 49.99
         }
       ],
       "lowestPrice30d": 49.99,
@@ -2860,7 +2944,7 @@
       "previousPrice": 49.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Stanley electronic stud sensor that finds stud centres and warns of live AC wiring — the safe way to hang anything heavy.",
       "boxingWeek": false,
       "boxingWeekChecked": "2026-12-31",
@@ -2891,7 +2975,7 @@
           "url": "https://www.amazon.ca/s?k=Tru+Earth+Laundry+Detergent+Eco-Strips&tag=mapleaisle1019-20"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0,
       "priceHistory": [
@@ -2942,8 +3026,8 @@
       ],
       "priceUrl": "https://kent.ca/en/600v-manual-ranging-digital-multimeter-1619294",
       "priceSource": "https://kent.ca/en/600v-manual-ranging-digital-multimeter-1619294",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -2958,6 +3042,10 @@
         {
           "date": "2026-12-31",
           "price": 49.97
+        },
+        {
+          "date": "2027-01-01",
+          "price": 49.97
         }
       ],
       "lowestPrice30d": 49.97,
@@ -2965,7 +3053,7 @@
       "previousPrice": 49.97,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Klein Tools digital multimeter rated to 600V — measures voltage, current and resistance for electrical troubleshooting at home.",
       "boxingWeek": false,
       "boxingWeekChecked": "2026-12-31",
@@ -3002,8 +3090,8 @@
       ],
       "priceUrl": "https://kent.ca/en/technoboots-classic-23-75-x-15-75-x-1-boot-tray-1436891",
       "priceSource": "https://kent.ca/en/technoboots-classic-23-75-x-15-75-x-1-boot-tray-1436891",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -3018,6 +3106,10 @@
         {
           "date": "2026-12-31",
           "price": 4.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 4.99
         }
       ],
       "lowestPrice30d": 4.99,
@@ -3025,7 +3117,7 @@
       "previousPrice": 4.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Low-profile boot tray that catches meltwater and grit from winter boots — sized for two pairs at the entryway.",
       "season": "winter",
       "boxingWeek": false,
@@ -3064,7 +3156,7 @@
       "priceUrl": "https://kent.ca/en/stabila-48-16-level-set-type-196-1080648",
       "priceSource": "Kent Building Supplies",
       "priceChecked": "2026-12-29",
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -3115,8 +3207,8 @@
       ],
       "priceUrl": "https://kent.ca/en/9-x-7-weatherstripping-kit-for-garage-door-1021829",
       "priceSource": "https://kent.ca/en/9-x-7-weatherstripping-kit-for-garage-door-1021829",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -3131,6 +3223,10 @@
         {
           "date": "2026-12-31",
           "price": 82.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 82.99
         }
       ],
       "lowestPrice30d": 82.99,
@@ -3138,7 +3234,7 @@
       "previousPrice": 82.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Garaga weatherstripping kit for a 9 ft x 7 ft garage door — seals the perimeter against drafts, snow and pests.",
       "season": "winter",
       "boxingWeek": false,
@@ -3176,8 +3272,8 @@
       ],
       "priceUrl": "https://kent.ca/en/stanley-25-tylon-tape-measure-1857708",
       "priceSource": "https://kent.ca/en/stanley-25-tylon-tape-measure-1857708",
-      "priceChecked": "2026-12-31",
-      "priceCheckAttempted": "2026-12-31",
+      "priceChecked": "2027-01-01",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
@@ -3192,6 +3288,10 @@
         {
           "date": "2026-12-31",
           "price": 15.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 15.99
         }
       ],
       "lowestPrice30d": 15.99,
@@ -3199,7 +3299,7 @@
       "previousPrice": 15.99,
       "priceDrop": false,
       "atLowest30d": true,
-      "priceHistoryDays": 3,
+      "priceHistoryDays": 4,
       "description": "Stanley Tylon 25 ft tape measure with a cushioned-grip case and easy-read blade — the everyday measure for home projects.",
       "boxingWeek": false,
       "boxingWeekChecked": "2026-12-31",
@@ -3234,7 +3334,7 @@
           "url": "https://www.bestbuy.ca/en-ca/search?search=bissell+little+green"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "no_product_url",
       "priceDelta": 0,
       "priceHistory": [
@@ -3282,7 +3382,7 @@
           "url": "https://www.canadiantire.ca/en/search-results.html?q=ninja+air+fryer"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "no_product_url",
       "priceDelta": 0,
       "priceHistory": [
@@ -3326,7 +3426,7 @@
           "url": "https://www.amazon.ca/s?k=Vileda+EasyWring+RinseClean+Spin+Mop&tag=mapleaisle1019-20"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "no_product_url",
       "priceDelta": 0,
       "priceHistory": [
@@ -3374,7 +3474,7 @@
           "url": "https://www.costco.ca/CatalogSearch?dept=All&keyword=ecobee"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "no_product_url",
       "priceDelta": 0,
       "priceHistory": [
@@ -3419,7 +3519,7 @@
           "url": "https://www.bestbuy.ca/en-ca/shop/appliances/levoit-air-purifier"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "no_product_url",
       "priceDelta": 0,
       "priceHistory": [
@@ -3468,7 +3568,7 @@
           "url": "https://well.ca/searchresult.html?keyword=pink+stuff"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0,
       "priceHistory": [
@@ -3510,7 +3610,7 @@
           "url": "https://www.ikea.com/ca/en/p/hallbar-bin-with-lid-light-gray-20420203/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -3562,7 +3662,7 @@
           "url": "https://www.ikea.com/ca/en/p/korken-jar-with-lid-clear-glass-20227984/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -3609,7 +3709,7 @@
           "url": "https://www.ikea.com/ca/en/p/nissafors-utility-cart-black-20399777/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceDelta": 0.0,
       "priceChecked": "2026-12-31",
       "priceSource": "https://www.ikea.com/ca/en/p/nissafors-utility-cart-black-20399777/",
@@ -3665,7 +3765,7 @@
           "url": "https://www.ikea.com/ca/en/p/vardagen-jar-with-lid-clear-glass-70584211/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -3716,7 +3816,7 @@
           "url": "https://www.amazon.ca/s?k=Moss+Creek+Wool+Dryer+Balls&tag=mapleaisle1019-20"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0,
       "priceHistory": [
@@ -3761,7 +3861,7 @@
           "url": "https://www.amazon.ca/s?k=TP-Link+Tapo+Mini+Smart+Plug+4+pack&tag=mapleaisle1019-20"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0,
       "priceHistory": [
@@ -3803,7 +3903,7 @@
           "url": "https://www.ikea.com/ca/en/p/skubb-box-set-of-6-white-00428549/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -3855,7 +3955,7 @@
           "url": "https://www.ikea.com/ca/en/p/annons-5-piece-cookware-set-glass-stainless-steel-30577854/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -3910,7 +4010,7 @@
           "url": "https://www.canadiantire.ca/en/search-results.html?q=bar+keepers+friend"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
       "priceDelta": 0,
       "priceHistory": [
@@ -3952,7 +4052,7 @@
           "url": "https://www.ikea.com/ca/en/p/nojig-organizer-plastic-beige-20468105/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4004,7 +4104,7 @@
           "url": "https://www.ikea.com/ca/en/p/ikea-365-frying-pan-stainless-steel-non-stick-coating-20580705/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4056,7 +4156,7 @@
           "url": "https://www.ikea.com/ca/en/p/tisken-hook-with-suction-cup-white-70381275/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4108,7 +4208,7 @@
           "url": "https://www.ikea.com/ca/en/p/koppla-5-outlet-power-strip-2-usb-ports-white-10280825/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4160,7 +4260,7 @@
           "url": "https://www.ikea.com/ca/en/p/jaell-laundry-bag-with-stand-white-30553607/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4215,7 +4315,7 @@
           "url": "https://www.bestbuy.ca/en-ca/search?search=nespresso+vertuo+next"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "no_product_url",
       "priceDelta": 0,
       "priceHistory": [
@@ -4256,7 +4356,7 @@
           "url": "https://www.ikea.com/ca/en/p/bekvaem-step-stool-beech-50484670/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4308,7 +4408,7 @@
           "url": "https://www.ikea.com/ca/en/p/upphetta-french-press-coffee-maker-glass-stainless-steel-00297850/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4360,7 +4460,7 @@
           "url": "https://www.ikea.com/ca/en/p/vesken-cart-white-00471222/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4412,7 +4512,7 @@
           "url": "https://www.ikea.com/ca/en/p/riklig-teapot-glass-90150071/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4459,7 +4559,7 @@
           "url": "https://www.ikea.com/ca/en/p/raskog-utility-cart-white-00586789/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceDelta": 0.0,
       "priceChecked": "2026-12-31",
       "priceSource": "https://www.ikea.com/ca/en/p/raskog-utility-cart-white-00586789/",
@@ -4515,7 +4615,7 @@
           "url": "https://www.ikea.com/ca/en/p/fniss-trash-can-white-40295439/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4567,7 +4667,7 @@
           "url": "https://www.ikea.com/ca/en/p/ikea-365-food-container-with-lid-rectangular-glass-20625252/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4619,7 +4719,7 @@
           "url": "https://www.ikea.com/ca/en/p/grillplats-plug-smart-70624740/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4671,7 +4771,7 @@
           "url": "https://www.ikea.com/ca/en/p/aptitlig-chopping-board-bamboo-60233426/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4726,9 +4826,9 @@
           "url": "https://ca.govee.com/products/govee-uplighter-floor-lamp"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceDelta": 0.0,
-      "priceChecked": "2026-12-31",
+      "priceChecked": "2027-01-01",
       "priceSource": "https://ca.govee.com/products/govee-uplighter-floor-lamp",
       "priceCheckStatus": "verified",
       "priceHistory": [
@@ -4747,6 +4847,10 @@
         {
           "date": "2026-12-31",
           "price": 179.99
+        },
+        {
+          "date": "2027-01-01",
+          "price": 179.99
         }
       ],
       "lowestPrice30d": 169.99,
@@ -4754,7 +4858,7 @@
       "previousPrice": 179.99,
       "priceDrop": false,
       "atLowest30d": false,
-      "priceHistoryDays": 4,
+      "priceHistoryDays": 5,
       "description": "A smart floor lamp from Govee that washes walls and ceilings with uplight while offering app and voice control. It supports Matter for smart-home setups, with adjustable brightness and colour scenes for living rooms and bedrooms.",
       "boxingWeek": true,
       "boxingWeekChecked": "2026-12-31",
@@ -4782,7 +4886,7 @@
           "url": "https://www.ikea.com/ca/en/p/foernuftig-air-purifier-white-50461961/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4837,7 +4941,7 @@
           "url": "https://www.amazon.ca/s?k=Sunbeam+Connected+Heated+Blanket&tag=mapleaisle1019-20"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "no_product_url",
       "priceDelta": 0,
       "priceHistory": [
@@ -4879,7 +4983,7 @@
           "url": "https://www.ikea.com/ca/en/p/uppatvind-air-purifier-beige-10641318/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4931,7 +5035,7 @@
           "url": "https://www.ikea.com/ca/en/p/aendlig-3-piece-knife-set-light-gray-white-80578342/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4986,7 +5090,7 @@
           "url": "https://www.walmart.ca/en/search?q=dyson+v8"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "no_product_url",
       "priceDelta": 0,
       "priceHistory": [
@@ -5027,7 +5131,7 @@
           "url": "https://www.ikea.com/ca/en/p/solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal-white-30583925/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5079,7 +5183,7 @@
           "url": "https://www.ikea.com/ca/en/p/genomsnitt-scale-40480494/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5131,7 +5235,7 @@
           "url": "https://www.ikea.com/ca/en/p/kajplats-led-bulb-e26-1100-lumen-smart-color-and-white-spectrum-globe-opal-white-10611463/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5183,7 +5287,7 @@
           "url": "https://www.ikea.com/ca/en/p/mixtur-oven-serving-dish-clear-glass-60058762/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5235,7 +5339,7 @@
           "url": "https://www.ikea.com/ca/en/p/hornmal-throw-off-white-20529095/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5288,7 +5392,7 @@
           "url": "https://www.ikea.com/ca/en/p/flundra-dish-drainer-white-40176950/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5340,7 +5444,7 @@
           "url": "https://www.ikea.com/ca/en/p/vitmossa-throw-gray-90304889/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5393,7 +5497,7 @@
           "url": "https://www.ikea.com/ca/en/p/rinnig-dish-brush-gray-30407814/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5445,7 +5549,7 @@
           "url": "https://www.ikea.com/ca/en/p/pepprig-dust-pan-and-brush-gray-10527087/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5497,7 +5601,7 @@
           "url": "https://www.ikea.com/ca/en/p/pepprig-microfibre-cloth-20575638/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5549,7 +5653,7 @@
           "url": "https://www.ikea.com/ca/en/p/bolmen-toilet-brush-holder-black-90574433/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5601,7 +5705,7 @@
           "url": "https://www.ikea.com/ca/en/p/baestis-lint-roller-gray-90425626/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5653,7 +5757,7 @@
           "url": "https://www.ikea.com/ca/en/p/frost-drying-rack-indoor-outdoor-white-40244831/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5705,7 +5809,7 @@
           "url": "https://www.ikea.com/ca/en/p/mulig-drying-rack-indoor-outdoor-white-50228755/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5757,7 +5861,7 @@
           "url": "https://www.ikea.com/ca/en/p/pressa-hanging-dryer-with-16-clothes-clips-green-90579157/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5809,7 +5913,7 @@
           "url": "https://www.ikea.com/ca/en/p/slibb-flexible-laundry-basket-green-20567723/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5861,7 +5965,7 @@
           "url": "https://www.ikea.com/ca/en/p/dimpa-storage-bag-transparent-10056770/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -5913,7 +6017,7 @@
           "url": "https://www.ikea.com/ca/en/p/kuggis-box-white-10568520/"
         }
       ],
-      "priceCheckAttempted": "2026-12-31",
+      "priceCheckAttempted": "2027-01-01",
       "priceHistory": [
         {
           "date": "2026-12-28",
