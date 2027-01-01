@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2027-01-01T17:00:02Z",
+  "last_updated_iso": "2027-01-01T17:30:02Z",
   "last_updated_label": "Jan 1, 2027",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 23,
+    "verified": 26,
     "changed": 0,
-    "failed": 81,
+    "failed": 78,
     "no_product_url": 8,
-    "run_iso": "2027-01-01T17:00:02Z",
+    "run_iso": "2027-01-01T17:30:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -1082,7 +1082,7 @@
       "priceSource": "https://www.homehardware.ca/en/18-poly-blade-snow-shovel-with-fiberglass-d-grip-handle/p/5550106",
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1690,7 +1690,7 @@
       "priceSource": "https://www.homehardware.ca/en/p/1170471",
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1910,7 +1910,7 @@
       "priceSource": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615",
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
