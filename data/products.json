@@ -2,18 +2,17 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2027-01-01T18:30:02Z",
+  "last_updated_iso": "2027-01-01T18:41:28Z",
   "last_updated_label": "Jan 1, 2027",
-  "source_mode": "vultr_scanner_price_run",
+  "source_mode": "live_rss_enriched",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 26,
+    "verified": 77,
     "changed": 0,
-    "failed": 78,
+    "failed": 27,
     "no_product_url": 8,
-    "run_iso": "2027-01-01T18:30:02Z",
-    "mode": "price_only",
-    "runner": "vultr-scanner"
+    "run_iso": "2027-01-01T18:41:28Z",
+    "mode": "full"
   },
   "products": [
     {
@@ -23,7 +22,7 @@
       "description": "GE's 33-inch French door refrigerator with a generous 25 cu. ft. interior, a Quick Space shelf, humidity-controlled drawers and adjustable door storage in stainless steel.",
       "id": "ge-33-25-french-door-refrigerator",
       "image": "assets/products/ge-33-25-french-door-refrigerator.jpg",
-      "interestDelta": 49,
+      "interestDelta": 33,
       "lowestPrice30d": 1599.99,
       "lowestPrice30dDate": "2026-12-29",
       "name": "GE 33\" 25 Cu. Ft. French Door Refrigerator (GNE25DYRKFS) - Stainless Steel",
@@ -62,7 +61,7 @@
           "url": "https://www.walmart.ca/en/c/kp/ge-french-door-refrigerator"
         }
       ],
-      "trendScore": 89,
+      "trendScore": 85,
       "whyTrending": "GE's 25 cu. ft. French door is a Boxing Week staple - big capacity, a quick-space shelf, and $200 off.",
       "boxingWeek": true,
       "boxingWeekChecked": "2027-01-01",
@@ -115,7 +114,7 @@
           "url": "https://www.walmart.ca/en/c/kp/insignia-18-cu-ft-top-freezer-refrigerator"
         }
       ],
-      "trendScore": 68,
+      "trendScore": 64,
       "whyTrending": "A full-size 18 cu. ft. fridge under $600 - the Boxing Week price makes this the budget pick for rentals, basements and first homes.",
       "boxingWeek": true,
       "boxingWeekChecked": "2027-01-01",
@@ -146,7 +145,7 @@
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 67,
+      "trendScore": 63,
       "interestDelta": 5,
       "whyTrending": "Half price - $150 off Ninja's 1400-watt kitchen system with Auto-iQ presets.",
       "priceNote": "Best Buy Canada posted price",
@@ -220,8 +219,61 @@
           "url": "https://www.walmart.ca/en/c/kp/lg-36-french-door-refrigerator"
         }
       ],
-      "trendScore": 65,
+      "trendScore": 61,
       "whyTrending": "The deepest fridge discount we tracked this Boxing Week - $1,400 off a maximum-capacity LG French door.",
+      "boxingWeek": true,
+      "boxingWeekChecked": "2027-01-01",
+      "boxingWeekSource": "override",
+      "boxingWeekOverrideEnds": "2027-01-07"
+    },
+    {
+      "atLowest30d": true,
+      "brand": "Samsung",
+      "category": "Appliances",
+      "description": "Samsung's 36-inch counter-depth French door refrigerator with 25.5 cu. ft. of roomy storage, all-around cooling for even temperatures, and an external water and ice dispenser in stainless steel.",
+      "id": "samsung-36-25-5-counter-depth-french-door-refrigerator",
+      "image": "assets/products/samsung-36-25-5-counter-depth-french-door-refrigerator.jpg",
+      "interestDelta": 17,
+      "lowestPrice30d": 1674.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "name": "Samsung 36\" 25.5 Cu. Ft. Counter Depth French Door Refrigerator with External Water & Ice Dispenser - Stainless",
+      "previousPrice": 1674.99,
+      "price": 1674.99,
+      "priceCheckAttempted": "2027-01-01",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceChecked": "2026-12-29",
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 1674.99
+        }
+      ],
+      "priceHistoryDays": 1,
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/samsung-36-25-5-cu-ft-counter-depth-french-door-refrigerator-with-external-water-ice-dispenser-stainless/19352634",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/samsung-36-25-5-cu-ft-counter-depth-french-door-refrigerator-with-external-water-ice-dispenser-stainless/19352634"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Samsung+36+25.5+cu+ft+counter+depth+french+door+refrigerator&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Samsung%2036%20counter%20depth%20french%20door%20refrigerator"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/samsung-36-counter-depth-french-door-refrigerator"
+        }
+      ],
+      "trendScore": 55,
+      "whyTrending": "Boxing Week is the biggest appliance-sale week of the year - counter-depth French door fridges like this Samsung are exactly what kitchen renovators hunt for.",
       "boxingWeek": true,
       "boxingWeekChecked": "2027-01-01",
       "boxingWeekSource": "override",
@@ -251,7 +303,7 @@
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 58,
+      "trendScore": 54,
       "interestDelta": 5,
       "whyTrending": "$70 off a 2-slice stainless toaster - one of the deepest small-appliance cuts this week.",
       "priceNote": "Best Buy Canada posted price",
@@ -280,6 +332,59 @@
       "boxingWeekSource": "scan"
     },
     {
+      "atLowest30d": true,
+      "brand": "Samsung",
+      "category": "Appliances",
+      "description": "Samsung's 36-inch 4-door French door refrigerator with a spacious 28 cu. ft. capacity, a FlexZone drawer that adjusts to what you store, and an ice and water dispenser in stainless steel.",
+      "id": "samsung-36-28-4-door-french-door-refrigerator",
+      "image": "assets/products/samsung-36-28-4-door-french-door-refrigerator.jpg",
+      "interestDelta": 17,
+      "lowestPrice30d": 1699.99,
+      "lowestPrice30dDate": "2026-12-29",
+      "name": "Samsung 36\" 28 Cu. Ft. 4-Door French Door Refrigerator with FlexZone Drawer, Ice & Water Dispenser - Stainless Steel",
+      "previousPrice": 1699.99,
+      "price": 1699.99,
+      "priceCheckAttempted": "2027-01-01",
+      "priceCheckStatus": "failed_kept_last_verified",
+      "priceChecked": "2026-12-29",
+      "priceDelta": 0.0,
+      "priceDrop": false,
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 1699.99
+        }
+      ],
+      "priceHistoryDays": 1,
+      "priceNote": "Best Buy Canada posted price",
+      "priceSource": "Best Buy Canada",
+      "priceUrl": "https://www.bestbuy.ca/en-ca/product/samsung-36-28-cu-ft-4-door-french-door-refrigerator-with-flexzone-drawer-ice-water-dispenser-stainless-steel/13366568",
+      "stores": [
+        {
+          "name": "Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/product/samsung-36-28-cu-ft-4-door-french-door-refrigerator-with-flexzone-drawer-ice-water-dispenser-stainless-steel/13366568"
+        },
+        {
+          "name": "Amazon.ca",
+          "url": "https://www.amazon.ca/s?k=Samsung+36+28+cu+ft+4-door+french+door+refrigerator+FlexZone&tag=mapleaisle1019-20"
+        },
+        {
+          "name": "Canadian Tire",
+          "url": "https://www.canadiantire.ca/en/search-results.html?q=Samsung%204-door%20french%20door%20refrigerator"
+        },
+        {
+          "name": "Walmart Canada",
+          "url": "https://www.walmart.ca/en/c/kp/samsung-4-door-french-door-refrigerator"
+        }
+      ],
+      "trendScore": 53,
+      "whyTrending": "Four-door flexibility is the upgrade everyone wants - Samsung's FlexZone drawer fridge is marked down for Boxing Week.",
+      "boxingWeek": true,
+      "boxingWeekChecked": "2027-01-01",
+      "boxingWeekSource": "override",
+      "boxingWeekOverrideEnds": "2027-01-07"
+    },
+    {
       "id": "frigidaire-24-built-in-dishwasher",
       "name": "Frigidaire 24\" 60dB Front-Control Built-In Dishwasher ENERGY STAR (FFCD2413US) - Stainless Steel",
       "brand": "Frigidaire",
@@ -303,7 +408,7 @@
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 57,
+      "trendScore": 53,
       "interestDelta": 5,
       "whyTrending": "$100 off Frigidaire's 14-place-setting built-in dishwasher for Boxing Week.",
       "priceNote": "Best Buy Canada posted price",
@@ -355,7 +460,7 @@
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 56,
+      "trendScore": 52,
       "interestDelta": 5,
       "whyTrending": "Boxing Week pricing - $60 off Breville's variable-temperature IQ kettle.",
       "priceNote": "Best Buy Canada posted price",
@@ -429,7 +534,7 @@
           "url": "https://www.walmart.ca/en/c/kp/hisense-french-door-refrigerator"
         }
       ],
-      "trendScore": 56,
+      "trendScore": 52,
       "whyTrending": "A French door fridge under $1,000 for Boxing Week - counter-depth fit with Wi-Fi, at a price that rarely survives the sale.",
       "boxingWeek": true,
       "boxingWeekChecked": "2027-01-01",
@@ -460,7 +565,7 @@
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 54,
+      "trendScore": 50,
       "interestDelta": 5,
       "whyTrending": "$60 off Insignia's compact 0.9 cu. ft. countertop microwave.",
       "priceNote": "Best Buy Canada posted price",
@@ -489,59 +594,6 @@
       "boxingWeekSource": "scan"
     },
     {
-      "atLowest30d": true,
-      "brand": "Samsung",
-      "category": "Appliances",
-      "description": "Samsung's 36-inch counter-depth French door refrigerator with 25.5 cu. ft. of roomy storage, all-around cooling for even temperatures, and an external water and ice dispenser in stainless steel.",
-      "id": "samsung-36-25-5-counter-depth-french-door-refrigerator",
-      "image": "assets/products/samsung-36-25-5-counter-depth-french-door-refrigerator.jpg",
-      "interestDelta": 5,
-      "lowestPrice30d": 1674.99,
-      "lowestPrice30dDate": "2026-12-29",
-      "name": "Samsung 36\" 25.5 Cu. Ft. Counter Depth French Door Refrigerator with External Water & Ice Dispenser - Stainless",
-      "previousPrice": 1674.99,
-      "price": 1674.99,
-      "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
-      "priceChecked": "2026-12-29",
-      "priceDelta": 0.0,
-      "priceDrop": false,
-      "priceHistory": [
-        {
-          "date": "2026-12-29",
-          "price": 1674.99
-        }
-      ],
-      "priceHistoryDays": 1,
-      "priceNote": "Best Buy Canada posted price",
-      "priceSource": "Best Buy Canada",
-      "priceUrl": "https://www.bestbuy.ca/en-ca/product/samsung-36-25-5-cu-ft-counter-depth-french-door-refrigerator-with-external-water-ice-dispenser-stainless/19352634",
-      "stores": [
-        {
-          "name": "Best Buy Canada",
-          "url": "https://www.bestbuy.ca/en-ca/product/samsung-36-25-5-cu-ft-counter-depth-french-door-refrigerator-with-external-water-ice-dispenser-stainless/19352634"
-        },
-        {
-          "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Samsung+36+25.5+cu+ft+counter+depth+french+door+refrigerator&tag=mapleaisle1019-20"
-        },
-        {
-          "name": "Canadian Tire",
-          "url": "https://www.canadiantire.ca/en/search-results.html?q=Samsung%2036%20counter%20depth%20french%20door%20refrigerator"
-        },
-        {
-          "name": "Walmart Canada",
-          "url": "https://www.walmart.ca/en/c/kp/samsung-36-counter-depth-french-door-refrigerator"
-        }
-      ],
-      "trendScore": 52,
-      "whyTrending": "Boxing Week is the biggest appliance-sale week of the year - counter-depth French door fridges like this Samsung are exactly what kitchen renovators hunt for.",
-      "boxingWeek": true,
-      "boxingWeekChecked": "2027-01-01",
-      "boxingWeekSource": "override",
-      "boxingWeekOverrideEnds": "2027-01-07"
-    },
-    {
       "id": "electrolux-6-series-front-load-washer",
       "name": "Electrolux 6 Series 5.2 Cu. Ft. (IEC) Front Load Washer with LuxCare Wash, SmartBoost, StainSoak, and Pure Rinse ENERGY STAR (ELFW7637AW) - White",
       "brand": "Electrolux",
@@ -565,7 +617,7 @@
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 51,
+      "trendScore": 47,
       "interestDelta": 5,
       "whyTrending": "Electrolux's 6 Series front-load washer, $50 off - pairs with the matching 6 Series dryer.",
       "priceNote": "Best Buy Canada posted price",
@@ -617,7 +669,7 @@
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 50,
+      "trendScore": 46,
       "interestDelta": 5,
       "whyTrending": "The matching Electrolux 6 Series dryer, $50 off - stack it with the washer to save floor space.",
       "priceNote": "Best Buy Canada posted price",
@@ -644,59 +696,6 @@
       "boxingWeek": true,
       "boxingWeekChecked": "2027-01-01",
       "boxingWeekSource": "scan"
-    },
-    {
-      "atLowest30d": true,
-      "brand": "Samsung",
-      "category": "Appliances",
-      "description": "Samsung's 36-inch 4-door French door refrigerator with a spacious 28 cu. ft. capacity, a FlexZone drawer that adjusts to what you store, and an ice and water dispenser in stainless steel.",
-      "id": "samsung-36-28-4-door-french-door-refrigerator",
-      "image": "assets/products/samsung-36-28-4-door-french-door-refrigerator.jpg",
-      "interestDelta": 5,
-      "lowestPrice30d": 1699.99,
-      "lowestPrice30dDate": "2026-12-29",
-      "name": "Samsung 36\" 28 Cu. Ft. 4-Door French Door Refrigerator with FlexZone Drawer, Ice & Water Dispenser - Stainless Steel",
-      "previousPrice": 1699.99,
-      "price": 1699.99,
-      "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
-      "priceChecked": "2026-12-29",
-      "priceDelta": 0.0,
-      "priceDrop": false,
-      "priceHistory": [
-        {
-          "date": "2026-12-29",
-          "price": 1699.99
-        }
-      ],
-      "priceHistoryDays": 1,
-      "priceNote": "Best Buy Canada posted price",
-      "priceSource": "Best Buy Canada",
-      "priceUrl": "https://www.bestbuy.ca/en-ca/product/samsung-36-28-cu-ft-4-door-french-door-refrigerator-with-flexzone-drawer-ice-water-dispenser-stainless-steel/13366568",
-      "stores": [
-        {
-          "name": "Best Buy Canada",
-          "url": "https://www.bestbuy.ca/en-ca/product/samsung-36-28-cu-ft-4-door-french-door-refrigerator-with-flexzone-drawer-ice-water-dispenser-stainless-steel/13366568"
-        },
-        {
-          "name": "Amazon.ca",
-          "url": "https://www.amazon.ca/s?k=Samsung+36+28+cu+ft+4-door+french+door+refrigerator+FlexZone&tag=mapleaisle1019-20"
-        },
-        {
-          "name": "Canadian Tire",
-          "url": "https://www.canadiantire.ca/en/search-results.html?q=Samsung%204-door%20french%20door%20refrigerator"
-        },
-        {
-          "name": "Walmart Canada",
-          "url": "https://www.walmart.ca/en/c/kp/samsung-4-door-french-door-refrigerator"
-        }
-      ],
-      "trendScore": 50,
-      "whyTrending": "Four-door flexibility is the upgrade everyone wants - Samsung's FlexZone drawer fridge is marked down for Boxing Week.",
-      "boxingWeek": true,
-      "boxingWeekChecked": "2027-01-01",
-      "boxingWeekSource": "override",
-      "boxingWeekOverrideEnds": "2027-01-07"
     },
     {
       "atLowest30d": true,
@@ -744,7 +743,7 @@
           "url": "https://www.walmart.ca/en/c/kp/frigidaire-30-french-door-refrigerator"
         }
       ],
-      "trendScore": 49,
+      "trendScore": 45,
       "whyTrending": "Apartment-size kitchens get a French door option too - this 30-inch Frigidaire is $600 off for Boxing Week.",
       "boxingWeek": true,
       "boxingWeekChecked": "2027-01-01",
@@ -775,7 +774,7 @@
       "priceChecked": "2026-12-29",
       "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 48,
+      "trendScore": 44,
       "interestDelta": 5,
       "whyTrending": "$30 off Panasonic's cordless steam iron - no cord to drag across the board.",
       "priceNote": "Best Buy Canada posted price",
@@ -839,7 +838,7 @@
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
-      "trendScore": 46,
+      "trendScore": 42,
       "interestDelta": 5,
       "whyTrending": "72 FINISH Quantum Ultramax tabs - the dishwasher staple, tracked at Home Hardware.",
       "priceNote": "Home Hardware posted price",
@@ -875,7 +874,7 @@
       "category": "Cleaning & Reset",
       "price": 9.97,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 46,
+      "trendScore": 42,
       "interestDelta": 5,
       "whyTrending": "The December restock item - driveways and steps eat a 20 kg bag fast once freeze-thaw cycles start.",
       "stores": [
@@ -978,7 +977,7 @@
           "url": "https://www.walmart.ca/en/c/kp/frigidaire-side-by-side-refrigerator"
         }
       ],
-      "trendScore": 45,
+      "trendScore": 41,
       "whyTrending": "Side-by-side storage with ice and water through the door - a family-size Frigidaire at a Boxing Week price.",
       "boxingWeek": true,
       "boxingWeekChecked": "2027-01-01",
@@ -1021,7 +1020,7 @@
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
-      "trendScore": 44,
+      "trendScore": 40,
       "interestDelta": 5,
       "whyTrending": "Vileda's One Sweep broom with a step-on dustpan that clips to the handle.",
       "priceNote": "Home Hardware posted price",
@@ -1057,7 +1056,7 @@
       "category": "Cleaning & Reset",
       "price": 37.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 44,
+      "trendScore": 40,
       "interestDelta": 5,
       "whyTrending": "Peak shovel season: the first big storms are when last year's cracked blade gets replaced.",
       "stores": [
@@ -1149,8 +1148,8 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 43,
+      "priceCheckStatus": "verified",
+      "trendScore": 39,
       "interestDelta": 5,
       "whyTrending": "On sale at IKEA until Jan 6 - $7.99 for the TOFTBO bath mat in bright blue (regular $9.99).",
       "priceNote": "IKEA Canada posted price",
@@ -1202,7 +1201,7 @@
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
       "priceCheckStatus": "verified",
-      "trendScore": 42,
+      "trendScore": 38,
       "interestDelta": 5,
       "whyTrending": "52 extra-small GLAD easy-tie bags with Febreze freshness - $8.49 at Home Hardware.",
       "priceNote": "Home Hardware posted price",
@@ -1238,7 +1237,7 @@
       "category": "Cozy Living",
       "price": 39.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 42,
+      "trendScore": 38,
       "interestDelta": 5,
       "whyTrending": "The coldest weeks of the year are still ahead - a small ceramic heater is the drafty-room fix Canadians buy every January.",
       "stores": [
@@ -1303,8 +1302,8 @@
       "category": "Tools",
       "price": 34.99,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 41,
-      "interestDelta": 29,
+      "trendScore": 37,
+      "interestDelta": 13,
       "whyTrending": "Short December days make a bright work light the most-used tool in the garage.",
       "stores": [
         {
@@ -1367,7 +1366,7 @@
       "category": "Tools",
       "price": 39.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 41,
+      "trendScore": 37,
       "interestDelta": 5,
       "whyTrending": "Short December days mean garage and reno work happens after dark - a rechargeable work light is a winter-work essential.",
       "stores": [
@@ -1431,7 +1430,7 @@
       "category": "Cleaning & Reset",
       "price": 24.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 41,
+      "trendScore": 37,
       "interestDelta": 5,
       "whyTrending": "For driveways cleared after every snowfall, a pusher beats lifting - a mid-winter staple across Canada.",
       "stores": [
@@ -1523,8 +1522,8 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 40,
+      "priceCheckStatus": "verified",
+      "trendScore": 36,
       "interestDelta": 5,
       "whyTrending": "DRAGON's 20-piece stainless set - service for four at $14.99.",
       "priceNote": "IKEA Canada posted price",
@@ -1548,7 +1547,7 @@
       "category": "Cozy Living",
       "price": 13.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 40,
+      "trendScore": 36,
       "interestDelta": 5,
       "whyTrending": "Drafty windows show themselves the first cold week - film kits are the cheapest heat-saver in the house.",
       "stores": [
@@ -1640,8 +1639,8 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 38,
+      "priceCheckStatus": "verified",
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "IKEA's best-selling ergonomic pillow for side and back sleepers.",
       "priceNote": "IKEA Canada posted price",
@@ -1665,7 +1664,7 @@
       "category": "Tools",
       "price": 79.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 38,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Boxing Week is when garage tool kits get upgraded - a full socket set is the staple every home mechanic reaches for first.",
       "stores": [
@@ -1756,8 +1755,8 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 37,
+      "priceCheckStatus": "verified",
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Eight solid-wood BUMERANG hangers for $7.99 - IKEA's best-selling hanger.",
       "priceNote": "IKEA Canada posted price",
@@ -1808,8 +1807,8 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
-      "trendScore": 36,
+      "priceCheckStatus": "verified",
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Six 14 oz everyday glasses for $7.99 - IKEA's GODIS set.",
       "priceNote": "IKEA Canada posted price",
@@ -1833,7 +1832,7 @@
       "category": "Tools",
       "price": 219.0,
       "priceNote": "Kent Building Supplies posted price",
-      "trendScore": 36,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "The drill kit is the first buy of every Boxing Week tool run — winter reno and repair season is exactly when Canadians upgrade to brushless.",
       "stores": [
@@ -1885,7 +1884,7 @@
       "category": "Organization",
       "price": 7.99,
       "priceNote": "Home Hardware posted price",
-      "trendScore": 36,
+      "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "Salt and slush season: a boot tray at the door is the five-minute fix that saves entry floors all winter.",
       "stores": [
@@ -1977,7 +1976,7 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "FÄRGKLAR's 18-piece matte stoneware set - service for six.",
@@ -2029,7 +2028,7 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "IKEA's sateen-woven NATTJASMIN set - the everyday bedding staple the catalogue was missing.",
@@ -2262,7 +2261,7 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "The matching NATTJASMIN duvet cover set in white, Full/Queen.",
@@ -2507,7 +2506,7 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "A matched hand and bath towel set from IKEA's VÅGSJÖN line.",
@@ -2624,7 +2623,7 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 35,
       "interestDelta": 5,
       "whyTrending": "A full-size 72x72 white shower curtain - the bathroom basic every home needs.",
@@ -3643,7 +3642,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/hallbar-bin-with-lid-light-gray-20420203/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3699,7 +3698,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/korken-jar-with-lid-clear-glass-20227984/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3761,7 +3760,7 @@
       "priceDelta": 0.0,
       "priceChecked": "2027-01-01",
       "priceSource": "https://www.ikea.com/ca/en/p/nissafors-utility-cart-black-20399777/",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -3810,7 +3809,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/vardagen-jar-with-lid-clear-glass-70584211/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -3952,7 +3951,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/skubb-box-set-of-6-white-00428549/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4008,7 +4007,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/annons-5-piece-cookware-set-glass-stainless-steel-30577854/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4109,7 +4108,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/nojig-organizer-plastic-beige-20468105/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4165,7 +4164,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/ikea-365-frying-pan-stainless-steel-non-stick-coating-20580705/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4221,7 +4220,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/tisken-hook-with-suction-cup-white-70381275/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4277,7 +4276,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/koppla-5-outlet-power-strip-2-usb-ports-white-10280825/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4333,7 +4332,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/jaell-laundry-bag-with-stand-white-30553607/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4433,7 +4432,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/bekvaem-step-stool-beech-50484670/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4489,7 +4488,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/upphetta-french-press-coffee-maker-glass-stainless-steel-00297850/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4545,7 +4544,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/vesken-cart-white-00471222/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4601,7 +4600,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/riklig-teapot-glass-90150071/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4663,7 +4662,7 @@
       "priceDelta": 0.0,
       "priceChecked": "2027-01-01",
       "priceSource": "https://www.ikea.com/ca/en/p/raskog-utility-cart-white-00586789/",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceHistory": [
         {
           "date": "2026-12-28",
@@ -4712,7 +4711,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/fniss-trash-can-white-40295439/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4768,7 +4767,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/ikea-365-food-container-with-lid-rectangular-glass-20625252/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4824,7 +4823,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/grillplats-plug-smart-70624740/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4880,7 +4879,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/aptitlig-chopping-board-bamboo-60233426/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -4999,7 +4998,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/foernuftig-air-purifier-white-50461961/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5100,7 +5099,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/uppatvind-air-purifier-beige-10641318/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5156,7 +5155,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/aendlig-3-piece-knife-set-light-gray-white-80578342/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5256,7 +5255,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal-white-30583925/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5312,7 +5311,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/genomsnitt-scale-40480494/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5368,7 +5367,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/kajplats-led-bulb-e26-1100-lumen-smart-color-and-white-spectrum-globe-opal-white-10611463/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5424,7 +5423,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/mixtur-oven-serving-dish-clear-glass-60058762/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5480,7 +5479,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/hornmal-throw-off-white-20529095/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5537,7 +5536,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/flundra-dish-drainer-white-40176950/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5593,7 +5592,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/vitmossa-throw-gray-90304889/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5650,7 +5649,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/rinnig-dish-brush-gray-30407814/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5706,7 +5705,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pepprig-dust-pan-and-brush-gray-10527087/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5762,7 +5761,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pepprig-microfibre-cloth-20575638/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5818,7 +5817,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/bolmen-toilet-brush-holder-black-90574433/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5874,7 +5873,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/baestis-lint-roller-gray-90425626/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5930,7 +5929,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/frost-drying-rack-indoor-outdoor-white-40244831/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -5986,7 +5985,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/mulig-drying-rack-indoor-outdoor-white-50228755/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -6042,7 +6041,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/pressa-hanging-dryer-with-16-clothes-clips-green-90579157/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -6098,7 +6097,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/slibb-flexible-laundry-basket-green-20567723/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -6154,7 +6153,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/dimpa-storage-bag-transparent-10056770/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
@@ -6210,7 +6209,7 @@
       "priceSource": "https://www.ikea.com/ca/en/p/kuggis-box-white-10568520/",
       "priceChecked": "2027-01-01",
       "priceDelta": 0.0,
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "stores": [
         {
           "name": "IKEA Canada",
