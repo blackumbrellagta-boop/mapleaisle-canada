@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2027-01-01T16:30:02Z",
+  "last_updated_iso": "2027-01-01T17:00:02Z",
   "last_updated_label": "Jan 1, 2027",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 16,
+    "verified": 23,
     "changed": 0,
-    "failed": 88,
+    "failed": 81,
     "no_product_url": 8,
-    "run_iso": "2027-01-01T16:30:02Z",
+    "run_iso": "2027-01-01T17:00:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -838,7 +838,7 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 46,
       "interestDelta": 5,
       "whyTrending": "72 FINISH Quantum Ultramax tabs - the dishwasher staple, tracked at Home Hardware.",
@@ -900,7 +900,7 @@
       "priceSource": "https://www.homehardware.ca/en/high-performance-ice-melter-20-kg/p/5548555",
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1020,7 +1020,7 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 44,
       "interestDelta": 5,
       "whyTrending": "Vileda's One Sweep broom with a step-on dustpan that clips to the handle.",
@@ -1201,7 +1201,7 @@
       "priceHistoryDays": 4,
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 42,
       "interestDelta": 5,
       "whyTrending": "52 extra-small GLAD easy-tie bags with Febreze freshness - $8.49 at Home Hardware.",
@@ -1263,7 +1263,7 @@
       "priceSource": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1456,7 +1456,7 @@
       "priceSource": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101",
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1573,7 +1573,7 @@
       "priceSource": "https://www.homehardware.ca/en/64-x-210-insulation-window-kit/p/2396188",
       "priceChecked": "2027-01-01",
       "priceCheckAttempted": "2027-01-01",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
