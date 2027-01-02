@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2027-01-02T05:30:03Z",
+  "last_updated_iso": "2027-01-02T06:00:02Z",
   "last_updated_label": "Jan 2, 2027",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 17,
+    "verified": 25,
     "changed": 0,
-    "failed": 87,
+    "failed": 79,
     "no_product_url": 8,
-    "run_iso": "2027-01-02T05:30:03Z",
+    "run_iso": "2027-01-02T06:00:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -1032,7 +1032,7 @@
       "priceHistoryDays": 5,
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 40,
       "interestDelta": 5,
       "whyTrending": "Vileda's One Sweep broom with a step-on dustpan that clips to the handle.",
@@ -1094,7 +1094,7 @@
       "priceSource": "https://www.homehardware.ca/en/18-poly-blade-snow-shovel-with-fiberglass-d-grip-handle/p/5550106",
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1225,7 +1225,7 @@
       "priceHistoryDays": 5,
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 38,
       "interestDelta": 5,
       "whyTrending": "52 extra-small GLAD easy-tie bags with Febreze freshness - $8.49 at Home Hardware.",
@@ -1287,7 +1287,7 @@
       "priceSource": "https://www.homehardware.ca/en/950w-1500w-ceramic-heater-with-oscillation-thermostat-black/p/3836005",
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1424,7 +1424,7 @@
       "priceSource": "https://www.homehardware.ca/en/20w-led-rechargeable-work-light-with-flexible-stand/p/3649452",
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1492,7 +1492,7 @@
       "priceSource": "https://www.homehardware.ca/en/21-poly-blade-snow-pusher-with-stained-ash-handle/p/5550101",
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1617,7 +1617,7 @@
       "priceSource": "https://www.homehardware.ca/en/64-x-210-insulation-window-kit/p/2396188",
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -2276,7 +2276,7 @@
       "priceSource": "https://www.homehardware.ca/en/28-fatmax-structural-foam-tool-box/p/1112501",
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
