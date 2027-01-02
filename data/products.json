@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2027-01-02T02:30:02Z",
+  "last_updated_iso": "2027-01-02T03:00:03Z",
   "last_updated_label": "Jan 2, 2027",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
@@ -11,7 +11,7 @@
     "changed": 0,
     "failed": 91,
     "no_product_url": 8,
-    "run_iso": "2027-01-02T02:30:02Z",
+    "run_iso": "2027-01-02T03:00:03Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
