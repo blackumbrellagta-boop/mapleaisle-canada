@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2027-01-02T06:00:02Z",
+  "last_updated_iso": "2027-01-02T06:30:02Z",
   "last_updated_label": "Jan 2, 2027",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 25,
+    "verified": 26,
     "changed": 0,
-    "failed": 79,
+    "failed": 78,
     "no_product_url": 8,
-    "run_iso": "2027-01-02T06:00:02Z",
+    "run_iso": "2027-01-02T06:30:02Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -2537,7 +2537,7 @@
       "priceSource": "https://www.homehardware.ca/en/fatmax-heavy-duty-tape-measure-25/p/1048878",
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
