@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "region": "CA",
   "currency": "CAD",
-  "last_updated_iso": "2027-01-02T05:00:02Z",
+  "last_updated_iso": "2027-01-02T05:30:03Z",
   "last_updated_label": "Jan 2, 2027",
   "source_mode": "vultr_scanner_price_run",
   "price_check_summary": {
     "attempted": 112,
-    "verified": 13,
+    "verified": 17,
     "changed": 0,
-    "failed": 91,
+    "failed": 87,
     "no_product_url": 8,
-    "run_iso": "2027-01-02T05:00:02Z",
+    "run_iso": "2027-01-02T05:30:03Z",
     "mode": "price_only",
     "runner": "vultr-scanner"
   },
@@ -842,7 +842,7 @@
       "priceHistoryDays": 5,
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "trendScore": 42,
       "interestDelta": 5,
       "whyTrending": "72 FINISH Quantum Ultramax tabs - the dishwasher staple, tracked at Home Hardware.",
@@ -904,7 +904,7 @@
       "priceSource": "https://www.homehardware.ca/en/high-performance-ice-melter-20-kg/p/5548555",
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1742,7 +1742,7 @@
       "priceSource": "https://www.homehardware.ca/en/p/1170471",
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
@@ -1974,7 +1974,7 @@
       "priceSource": "https://www.homehardware.ca/en/grey-boot-tray-25-x-14/p/4433615",
       "priceChecked": "2027-01-02",
       "priceCheckAttempted": "2027-01-02",
-      "priceCheckStatus": "failed_kept_last_verified",
+      "priceCheckStatus": "verified",
       "priceDelta": 0.0,
       "priceHistory": [
         {
